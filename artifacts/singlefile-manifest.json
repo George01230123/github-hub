@@ -1,0 +1,15 @@
+{
+    "schemaVersion":  1,
+    "version":  "0.10.1",
+    "file":  "GitHubHub-0.10.1-win-x64.exe",
+    "bytes":  69382002,
+    "sha256":  "6337e98874eb1ca7ae88221f3040b6f1bd93f0fb00a92646ff7d2f9d502e5947",
+    "runtimeIdentifier":  "win-x64",
+    "selfContained":  true,
+    "publishSingleFile":  true,
+    "manualExtractionRequired":  false,
+    "externalAppsettingsRequired":  false,
+    "nativeDependencies":  "automatically extracted by .NET to its cache",
+    "authenticodeStatus":  "NotSigned",
+    "buildSourceCommit":  "e2a41f966b524e377cb269024b922849b018325f"
+}

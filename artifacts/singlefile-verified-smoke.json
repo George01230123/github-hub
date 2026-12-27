@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "version": "0.10.1",
+  "utc": "2026-12-27T04:02:03.6167389+00:00",
+  "executable": "GitHubHub-0.10.1-win-x64.exe",
+  "bytes": 69382002,
+  "sha256": "6337e98874eb1ca7ae88221f3040b6f1bd93f0fb00a92646ff7d2f9d502e5947",
+  "buildSourceCommit": "e2a41f966b524e377cb269024b922849b018325f",
+  "localTests": {
+    "passed": 289,
+    "failed": 0
+  },
+  "probes": [
+    {
+      "mode": "isolated-cache",
+      "standaloneDirectoryFileCount": 1,
+      "sidecarConfigurationOrDlls": false,
+      "emptyWorkingDirectory": true,
+      "unicodeAndSpaceExecutablePathVerified": true,
+      "globalDotnetRootDisabled": true,
+      "nativeWpfAndSqliteLoadedFromBundleCache": true,
+      "runs": [
+        {
+          "phase": "cold",
+          "startupMilliseconds": 2369,
+          "windowOpened": true,
+          "windowTitle": "GitHub Hub",
+          "workingSetBytes": 309882880,
+          "privateMemoryBytes": 196096000,
+          "coreRuntimeMode": "static-singlefilehost-DotNetRuntimeInfo-export",
+          "gracefulExit": true,
+          "exitCode": 0
+        },
+        {
+          "phase": "warm",
+          "startupMilliseconds": 1458,
+          "windowOpened": true,
+          "windowTitle": "GitHub Hub",
+          "workingSetBytes": 301248512,
+          "privateMemoryBytes": 183914496,
+          "coreRuntimeMode": "static-singlefilehost-DotNetRuntimeInfo-export",
+          "gracefulExit": true,
+          "exitCode": 0
+        }
+      ],
+      "databaseIntegrity": "ok",
+      "foreignKeyViolations": 0,
+      "appliedMigrations": 7,
+      "initialBusinessRecordCounts": {
+        "Repositories": 0,
+        "DownloadTasks": 0,
+        "Installations": 0,
+        "LocalProjects": 0,
+        "Subscriptions": 0,
+        "Collections": 0
+      },
+      "passed": true
+    },
+    {
+      "mode": "default-cache",
+      "standaloneDirectoryFileCount": 1,
+      "sidecarConfigurationOrDlls": false,
+      "emptyWorkingDirectory": true,
+      "unicodeAndSpaceExecutablePathVerified": true,
+      "globalDotnetRootDisabled": true,
+      "nativeWpfAndSqliteLoadedFromBundleCache": true,
+      "runs": [
+        {
+          "phase": "cold",
+          "startupMilliseconds": 1804,
+          "windowOpened": true,
+          "windowTitle": "GitHub Hub",
+          "workingSetBytes": 310108160,
+          "privateMemoryBytes": 197386240,
+          "coreRuntimeMode": "static-singlefilehost-DotNetRuntimeInfo-export",
+          "gracefulExit": true,
+          "exitCode": 0
+        },
+        {
+          "phase": "warm",
+          "startupMilliseconds": 1489,
+          "windowOpened": true,
+          "windowTitle": "GitHub Hub",
+          "workingSetBytes": 301060096,
+          "privateMemoryBytes": 187523072,
+          "coreRuntimeMode": "static-singlefilehost-DotNetRuntimeInfo-export",
+          "gracefulExit": true,
+          "exitCode": 0
+        }
+      ],
+      "databaseIntegrity": "ok",
+      "foreignKeyViolations": 0,
+      "appliedMigrations": 7,
+      "initialBusinessRecordCounts": {
+        "Repositories": 0,
+        "DownloadTasks": 0,
+        "Installations": 0,
+        "LocalProjects": 0,
+        "Subscriptions": 0,
+        "Collections": 0
+      },
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "manualExtractionRequired": false,
+  "separateDotnetInstallationRequired": false,
+  "cleanWindowsVerified": false,
+  "authenticodeStatus": "NotSigned",
+  "scope": "single EXE shell-open on current Windows host, fresh isolated data, custom and default native caches; not clean-VM certification or all-project compatibility"
+}

@@ -8,7 +8,7 @@ Windows 桌面 GitHub 工作台，当前版本 **0.10.1**。使用 C#、.NET 10�
 
 程序会自动在临时缓存目录加载随包原生依赖；数据库、下载和备份仍存于用户数据目录。当前单文件版未做数字签名。
 
-[单文件构建与验证说明](docs/single-file.md)。原 v0.10.0 分目录/MSI 交付仍保留在 [旧版 Release](https://github.com/George01230123/github-hub/releases/tag/v0.10.0)：
+[单文件构建说明](docs/single-file.md) · [本机实际测试报告](docs/single-file-test-report.md)：289项本地测试通过，独立/默认缓存下共4次单EXE启动、数据库初始化与正常退出通过；干净Windows仍未实测。原 v0.10.0 分目录/MSI 交付仍保留在 [旧版 Release](https://github.com/George01230123/github-hub/releases/tag/v0.10.0)：
 
 - **Setup.zip**：正式每用户 MSI、安装说明、干净 Windows/Sandbox 验收脚本和验证证据。
 - **Portable-win-x64.zip**：解压后运行 `GitHubHub.App.exe`。

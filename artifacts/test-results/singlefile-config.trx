@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="153cbbda-48a1-43a7-8c87-c6e884d8181e" name="Admin@GEORGE0123 2026-12-27 11:51:07" runUser="GEORGE0123\Admin" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-27T11:51:07.6064501+08:00" queuing="2026-12-27T11:51:07.6064503+08:00" start="2026-12-27T11:51:06.9694653+08:00" finish="2026-12-27T11:51:07.6094834+08:00" />
+  <TestSettings name="default" id="90e79159-4c33-4a81-81a2-6429d962742e">
+    <Deployment runDeploymentRoot="Admin_GEORGE0123_2026-12-27_11_51_07" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="22711837-17f8-4b86-9ac5-b279b5782761" testId="32bef56e-53a7-8310-382d-f120764423cf" testName="GitHubHub.Tests.AppConfigurationTests.ExistingSidecarCanOverrideDefaultsWithoutLosingOtherValues" computerName="GEORGE0123" duration="00:00:00.0024101" startTime="2026-12-27T11:51:07.5489889+08:00" endTime="2026-12-27T11:51:07.5490257+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="22711837-17f8-4b86-9ac5-b279b5782761" />
+    <UnitTestResult executionId="448c729e-01f7-4191-adc7-8b869c19ffa1" testId="1e515fbb-1b4e-5994-3d48-8e813a3b04a0" testName="GitHubHub.Tests.AppConfigurationTests.MalformedExistingSidecarStillFailsExplicitly" computerName="GEORGE0123" duration="00:00:00.0174134" startTime="2026-12-27T11:51:07.5228728+08:00" endTime="2026-12-27T11:51:07.5438156+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="448c729e-01f7-4191-adc7-8b869c19ffa1" />
+    <UnitTestResult executionId="b44d5893-fa6e-44c9-97b3-b531ddae3f2b" testId="27f3c7c9-1220-3598-4e6d-b4f24fcd1545" testName="GitHubHub.Tests.AppConfigurationTests.EmbeddedDefaultsWorkWhenNoSidecarConfigurationExists" computerName="GEORGE0123" duration="00:00:00.0022506" startTime="2026-12-27T11:51:07.5493346+08:00" endTime="2026-12-27T11:51:07.5493577+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b44d5893-fa6e-44c9-97b3-b531ddae3f2b" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="GitHubHub.Tests.AppConfigurationTests.ExistingSidecarCanOverrideDefaultsWithoutLosingOtherValues" storage="d:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\githubhub\tests\githubhub.tests\bin\release\net10.0-windows\githubhub.tests.dll" id="32bef56e-53a7-8310-382d-f120764423cf">
+      <Execution id="22711837-17f8-4b86-9ac5-b279b5782761" />
+      <TestMethod codeBase="D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="GitHubHub.Tests.AppConfigurationTests" name="ExistingSidecarCanOverrideDefaultsWithoutLosingOtherValues" />
+    </UnitTest>
+    <UnitTest name="GitHubHub.Tests.AppConfigurationTests.EmbeddedDefaultsWorkWhenNoSidecarConfigurationExists" storage="d:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\githubhub\tests\githubhub.tests\bin\release\net10.0-windows\githubhub.tests.dll" id="27f3c7c9-1220-3598-4e6d-b4f24fcd1545">
+      <Execution id="b44d5893-fa6e-44c9-97b3-b531ddae3f2b" />
+      <TestMethod codeBase="D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="GitHubHub.Tests.AppConfigurationTests" name="EmbeddedDefaultsWorkWhenNoSidecarConfigurationExists" />
+    </UnitTest>
+    <UnitTest name="GitHubHub.Tests.AppConfigurationTests.MalformedExistingSidecarStillFailsExplicitly" storage="d:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\githubhub\tests\githubhub.tests\bin\release\net10.0-windows\githubhub.tests.dll" id="1e515fbb-1b4e-5994-3d48-8e813a3b04a0">
+      <Execution id="448c729e-01f7-4191-adc7-8b869c19ffa1" />
+      <TestMethod codeBase="D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="GitHubHub.Tests.AppConfigurationTests" name="MalformedExistingSidecarStillFailsExplicitly" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="32bef56e-53a7-8310-382d-f120764423cf" executionId="22711837-17f8-4b86-9ac5-b279b5782761" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1e515fbb-1b4e-5994-3d48-8e813a3b04a0" executionId="448c729e-01f7-4191-adc7-8b869c19ffa1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="27f3c7c9-1220-3598-4e6d-b4f24fcd1545" executionId="b44d5893-fa6e-44c9-97b3-b531ddae3f2b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="列表中未列出的结果" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="所有已加载的结果" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="3" executed="3" passed="3" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.12)&#xD;
+[xUnit.net 00:00:00.07]   Discovering: GitHubHub.Tests&#xD;
+[xUnit.net 00:00:00.13]   Discovered:  GitHubHub.Tests&#xD;
+[xUnit.net 00:00:00.14]   Starting:    GitHubHub.Tests&#xD;
+[xUnit.net 00:00:00.18]   Finished:    GitHubHub.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

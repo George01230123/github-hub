@@ -1,0 +1,6 @@
+GitHubHub.App -> GitHubHub.Application, GitHubHub.Infrastructure
+GitHubHub.Application -> GitHubHub.Core
+GitHubHub.Core -> 
+GitHubHub.Infrastructure -> GitHubHub.Core, GitHubHub.Application
+GitHubHub.Tests -> GitHubHub.App, GitHubHub.Core, GitHubHub.Application, GitHubHub.Infrastructure
+PASS: five projects; dependency directions valid; no cycles.
