@@ -24,7 +24,7 @@ public partial class App : System.Windows.Application
         base.OnStartup(e);
         try
         {
-            var config = new ConfigurationBuilder().SetBasePath(AppContext.BaseDirectory).AddJsonFile("appsettings.json", optional: false).Build();
+            var config = AppConfiguration.Load();
             var registry = new ServiceCollection().AddApplication().AddInfrastructure(new GitHubApiOptions
             {
                 ApiVersion = config["GitHub:ApiVersion"] ?? "2026-03-10",

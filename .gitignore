@@ -22,3 +22,6 @@ outputs/
 *.msi
 *.wixpdb
 artifacts/
+
+# Single-file release artifacts
+*.exe

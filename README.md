@@ -1,10 +1,14 @@
 # GitHub Hub
 
-Windows 桌面 GitHub 工作台，当前版本 **0.10.0**。使用 C#、.NET 10、WPF、MVVM、SQLite / EF Core，核心功能不依赖 AI。
+Windows 桌面 GitHub 工作台，当前版本 **0.10.1**。使用 C#、.NET 10、WPF、MVVM、SQLite / EF Core，核心功能不依赖 AI。
 
 ## 下载
 
-在 [Releases](https://github.com/George01230123/github-hub/releases) 下载：
+直接下载 [Windows x64 单文件 EXE](https://github.com/George01230123/github-hub/releases/download/v0.10.1/GitHubHub-0.10.1-win-x64.exe)，双击运行，无需手动解压或另装 .NET。
+
+程序会自动在临时缓存目录加载随包原生依赖；数据库、下载和备份仍存于用户数据目录。当前单文件版未做数字签名。
+
+[单文件构建与验证说明](docs/single-file.md)。原 v0.10.0 分目录/MSI 交付仍保留在 [旧版 Release](https://github.com/George01230123/github-hub/releases/tag/v0.10.0)：
 
 - **Setup.zip**：正式每用户 MSI、安装说明、干净 Windows/Sandbox 验收脚本和验证证据。
 - **Portable-win-x64.zip**：解压后运行 `GitHubHub.App.exe`。
@@ -24,7 +28,7 @@ Windows 桌面 GitHub 工作台，当前版本 **0.10.0**。使用 C#、.NET 10�
 
 下载不等于执行，订阅不自动下载安装。未知可执行类型拒绝执行。更新、恢复和清理保护用户文件，不自动 reset、clean 或覆盖未提交修改。
 
-## 实际验证状态
+## 原 v0.10.0 实际验证状态（保留历史记录）
 
 - 最新全量本地回归：**286/286 通过**。
 - 原验收轮次：6 个真实 GitHub 公网用例通过。
