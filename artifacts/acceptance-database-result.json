@@ -1,0 +1,89 @@
+{
+  "migrationCount": 7,
+  "businessTableCount": 17,
+  "integrity": "ok",
+  "foreignKeyViolations": [],
+  "preservation": {
+    "AppSettings": {
+      "rowsBefore": 0,
+      "rowsAfter": 0,
+      "originalValuesPreserved": true
+    },
+    "Categories": {
+      "rowsBefore": 0,
+      "rowsAfter": 0,
+      "originalValuesPreserved": true
+    },
+    "Collections": {
+      "rowsBefore": 0,
+      "rowsAfter": 0,
+      "originalValuesPreserved": true
+    },
+    "Repositories": {
+      "rowsBefore": 1,
+      "rowsAfter": 1,
+      "originalValuesPreserved": true
+    },
+    "CollectionItems": {
+      "rowsBefore": 0,
+      "rowsAfter": 0,
+      "originalValuesPreserved": true
+    },
+    "Favorites": {
+      "rowsBefore": 1,
+      "rowsAfter": 1,
+      "originalValuesPreserved": true
+    },
+    "Releases": {
+      "rowsBefore": 0,
+      "rowsAfter": 0,
+      "originalValuesPreserved": true
+    },
+    "Subscriptions": {
+      "rowsBefore": 0,
+      "rowsAfter": 0,
+      "originalValuesPreserved": true
+    },
+    "ProjectVersions": {
+      "rowsBefore": 0,
+      "rowsAfter": 0,
+      "originalValuesPreserved": true
+    },
+    "ReleaseAssets": {
+      "rowsBefore": 0,
+      "rowsAfter": 0,
+      "originalValuesPreserved": true
+    },
+    "DownloadTasks": {
+      "rowsBefore": 3,
+      "rowsAfter": 3,
+      "originalValuesPreserved": true
+    },
+    "DownloadHistory": {
+      "rowsBefore": 3,
+      "rowsAfter": 3,
+      "originalValuesPreserved": true
+    },
+    "SearchHistory": {
+      "rowsBefore": 1,
+      "rowsAfter": 1,
+      "originalValuesPreserved": true
+    },
+    "Installations": {
+      "rowsBefore": 0,
+      "rowsAfter": 0,
+      "originalValuesPreserved": true
+    },
+    "ProjectOperations": {
+      "rowsBefore": 1,
+      "rowsAfter": 1,
+      "originalValuesPreserved": true
+    },
+    "LocalProjects": {
+      "rowsBefore": 3,
+      "rowsAfter": 3,
+      "originalValuesPreserved": true
+    }
+  },
+  "releaseNoticeCount": 0
+}

@@ -1,0 +1,13 @@
+  正在确定要还原的项目…
+  所有项目均是最新的，无法还原。
+  GitHubHub.Core -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Core\bin\Release\net10.0\GitHubHub.Core.dll
+  GitHubHub.Application -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Application\bin\Release\net10.0\GitHubHub.Application.dll
+  GitHubHub.Infrastructure -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Infrastructure\bin\Release\net10.0\GitHubHub.Infrastructure.dll
+  GitHubHub.App -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.App\bin\Release\net10.0-windows\GitHubHub.App.dll
+  GitHubHub.Tests -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll
+D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll (.NETCoreApp,Version=v10.0)的测试运行
+总共 1 个测试文件与指定模式相匹配。
+警告: 正在覆盖结果文件: D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\artifacts\test-results\acceptance-portable-live.trx
+结果文件: D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\artifacts\test-results\acceptance-portable-live.trx
+
+已通过! - 失败:     0，通过:     1，已跳过:     0，总计:     1，持续时间: 14 s - GitHubHub.Tests.dll (net10.0)

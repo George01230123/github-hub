@@ -1,0 +1,81 @@
+<UserControl x:Class="GitHubHub.App.Views.DownloadQueueView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="clr-namespace:GitHubHub.App.Controls">
+<ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="32,26">
+<TextBlock Text="DOWNLOADS / PERSISTENT QUEUE" Foreground="#60D9BD" FontSize="11"/>
+<TextBlock Text="批量下载" FontSize="29" FontWeight="SemiBold" Margin="0,9,0,14"/>
+<TextBlock Text="选择真实 Release 资源，或在下方输入明确仓库来源。ZIP 和单文件固定到解析时的提交；Git 使用独立进程。不会执行下载内容。" TextWrapping="Wrap" Foreground="{StaticResource Muted}" Margin="0,0,0,16"/>
+<TextBlock Text="新任务下载目录（不改变已有任务路径）" Margin="0,0,0,8"/>
+<TextBox Text="{Binding DownloadDirectory,UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="下载目录" ToolTip="输入绝对路径；任务保存时会分配未占用的文件名"/>
+<Expander Header="添加仓库 ZIP / Git Clone / 单文件" IsExpanded="True" Margin="0,16,0,8"><StackPanel Margin="0,12">
+<TextBlock Text="仓库 owner/repo（每行一个，最多 100 个；全部来源验证成功后加入）"/>
+<TextBox Text="{Binding Repositories,UpdateSourceTrigger=PropertyChanged}" AcceptsReturn="True" Height="56" VerticalScrollBarVisibility="Auto" AutomationProperties.Name="批量仓库来源"/>
+<WrapPanel Margin="0,10">
+<TextBlock Text="类型" VerticalAlignment="Center"/><ComboBox ItemsSource="{Binding SourceKinds}" SelectedItem="{Binding SourceKind}" Width="160" Margin="8,0,20,0" Foreground="#152031" AutomationProperties.Name="下载类型"><ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding}" Foreground="#152031"/></DataTemplate></ComboBox.ItemTemplate></ComboBox>
+<TextBlock Text="分支 / Tag（留空默认分支）" VerticalAlignment="Center"/><TextBox Text="{Binding Reference,UpdateSourceTrigger=PropertyChanged}" Width="180" Margin="8,0,0,0"/>
+</WrapPanel>
+<TextBlock Text="单文件路径（相对仓库）；Git 不递归子模块，不执行 hooks / LFS 过滤器"/>
+<TextBox Text="{Binding FilePath,UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="仓库文件路径"/>
+<WrapPanel Margin="0,10">
+<TextBlock Text="Clone 深度（0 完整）" VerticalAlignment="Center"/><TextBox Text="{Binding CloneDepth}" Width="65" Margin="8,0,20,0"/>
+<TextBlock Text="优先级（-100..100）" VerticalAlignment="Center"/><TextBox Text="{Binding Priority}" Width="65" Margin="8,0,0,0"/>
+</WrapPanel>
+<TextBlock Text="可选 SHA256（ZIP / 单文件）；空值仅记录本地哈希，不验证来源真实性"/>
+<TextBox Text="{Binding ExpectedSha256,UpdateSourceTrigger=PropertyChanged}"/>
+<WrapPanel Margin="0,12,0,0"><CheckBox Content="添加后立即启动" IsChecked="{Binding StartImmediately}" VerticalAlignment="Center"/>
+<Button Content="验证来源并批量添加" Command="{Binding AddSourcesCommand}" Margin="16,0,0,0"/><Button Content="取消解析" Command="{Binding AddSourcesCancelCommand}" Margin="8,0,0,0"/></WrapPanel>
+</StackPanel></Expander>
+<WrapPanel Margin="0,10"><TextBlock Text="并发上限（1..8）" VerticalAlignment="Center"/><TextBox Text="{Binding Concurrency}" Width="60" Margin="8,0"/><Button Content="应用" Command="{Binding ApplyConcurrencyCommand}"/>
+<Button Content="打开目录" Command="{Binding OpenDirectoryCommand}" Margin="12,0,0,0"/></WrapPanel>
+<TextBlock Text="{Binding SpeedSummary}" TextWrapping="Wrap" Margin="0,6"/>
+<TextBlock Text="最近 120 次实际速度采样 · 横轴时间 / 纵轴相对速率；无样本时留空" Foreground="{StaticResource Muted}" FontSize="11"/>
+<controls:SpeedChart Samples="{Binding SpeedSamples}" Height="76" Margin="0,8"/>
+<WrapPanel Margin="0,8"><Button Content="启动选中" Command="{Binding StartSelectedCommand}"/><Button Content="暂停选中" Command="{Binding PauseSelectedCommand}" Margin="8,0"/>
+<Button Content="取消选中" Command="{Binding CancelSelectedCommand}"/><Button Content="删除选中任务" Command="{Binding DeleteSelectedCommand}" Margin="8,0"/></WrapPanel>
+<WrapPanel Margin="0,14,0,12"><Button Content="全部暂停" Command="{Binding PauseAllCommand}"/><Button Content="恢复暂停任务" Command="{Binding ResumeAllCommand}" Margin="12,0,0,0"/><TextBlock Text="{Binding Summary}" Margin="16,0,0,0" VerticalAlignment="Center" TextWrapping="Wrap"/></WrapPanel>
+<TextBlock Text="{Binding Message}" TextWrapping="Wrap" Foreground="#60D9BD" Margin="0,0,0,18"/>
+<ItemsControl ItemsSource="{Binding Tasks}"><ItemsControl.ItemTemplate><DataTemplate>
+<Border Background="#172334" CornerRadius="10" Padding="19" Margin="0,0,0,13"><StackPanel>
+<DockPanel><CheckBox IsChecked="{Binding IsSelected}" Content="选择" Margin="0,0,10,0" DockPanel.Dock="Left"/><TextBlock Text="{Binding Item.StatusText}" Foreground="#60D9BD" DockPanel.Dock="Right" Margin="12,0,0,0"/><TextBlock Text="{Binding Item.FileName}" FontSize="17" FontWeight="SemiBold" TextWrapping="Wrap"/></DockPanel>
+<WrapPanel><TextBlock Text="{Binding Item.KindText}" Margin="0,6,16,0"/><TextBlock Text="{Binding Item.Priority,StringFormat=优先级 {0}}" Margin="0,6,16,0"/><TextBlock Text="{Binding Item.EtaText}" Margin="0,6,16,0"/><TextBlock Text="{Binding Item.RemainingText}" Margin="0,6,0,0"/></WrapPanel>
+<TextBlock Text="{Binding Item.TargetPath}" Foreground="{StaticResource Muted}" TextWrapping="Wrap" FontSize="11" Margin="0,10,0,10"/>
+<ProgressBar Value="{Binding Item.Percent,Mode=OneWay}" IsIndeterminate="{Binding IsIndeterminate}" Maximum="100" Height="7" Foreground="#60D9BD" Background="#26394E"/>
+<WrapPanel Margin="0,10,0,8"><TextBlock Text="{Binding Item.ProgressText}" Margin="0,0,20,0"/><TextBlock Text="{Binding Item.SpeedText}" Foreground="{StaticResource Muted}"/></WrapPanel>
+<TextBlock Text="{Binding Item.Detail}" Foreground="{StaticResource Muted}" TextWrapping="Wrap"/>
+<TextBlock Text="{Binding Item.Error}" Foreground="#FFAC9B" TextWrapping="Wrap" Margin="0,5,0,0"/>
+<WrapPanel Margin="0,12,0,0">
+<Button Content="暂停" Command="{Binding DataContext.Downloads.PauseTaskCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding Item.Id}" IsEnabled="{Binding CanPause}"/>
+<Button Content="恢复 / 重试" Command="{Binding DataContext.Downloads.ResumeTaskCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding Item.Id}" IsEnabled="{Binding CanResume}" Margin="10,0,0,0"/>
+<Button Content="从头重试" Command="{Binding DataContext.Downloads.RestartTaskCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding Item.Id}" IsEnabled="{Binding CanResume}" Margin="10,0,0,0" ToolTip="仅清除本任务临时文件，重新下载；不会覆盖已有完整文件"/>
+</WrapPanel>
+<WrapPanel Margin="0,10,0,0">
+<Button Content="取消" Command="{Binding DataContext.Downloads.CancelTaskCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding Item.Id}"/>
+<Button Content="删除任务" Command="{Binding DataContext.Downloads.DeleteTaskCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding Item.Id}" Margin="8,0"/>
+<Button Content="优先级 +" Command="{Binding DataContext.Downloads.RaisePriorityCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding Item.Id}"/>
+<Button Content="优先级 −" Command="{Binding DataContext.Downloads.LowerPriorityCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding Item.Id}" Margin="8,0"/>
+</WrapPanel>
+<Expander Header="任务详情 / 校验结果" Margin="0,12,0,0"><StackPanel>
+<TextBlock Text="{Binding Item.SourceUrl}" TextWrapping="Wrap"/><TextBlock Text="{Binding Item.Reference}" TextWrapping="Wrap"/>
+<TextBlock Text="{Binding Item.Sha256,StringFormat=SHA256: {0}}" TextWrapping="Wrap"/>
+<TextBlock Text="{Binding Item.Verification}" TextWrapping="Wrap"/><TextBlock Text="{Binding Item.Attempts,StringFormat=累计执行次数: {0}}"/>
+<controls:SpeedChart Samples="{Binding Item.SpeedSamples}" Height="60" Margin="0,8"/>
+</StackPanel></Expander>
+</StackPanel></Border></DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+<TextBlock Text="Git 进程日志（最后 32 KiB）" FontSize="18" Margin="0,18,0,8"/>
+<ComboBox ItemsSource="{Binding Tasks}" SelectedItem="{Binding SelectedTask}" Foreground="#152031" AutomationProperties.Name="日志任务"><ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding Item.FileName}" Foreground="#152031"/></DataTemplate></ComboBox.ItemTemplate></ComboBox>
+<Button Content="读取所选任务日志" Command="{Binding ReadLogCommand}" HorizontalAlignment="Left" Margin="0,8"/>
+<TextBox Text="{Binding LogText,Mode=OneWay}" IsReadOnly="True" AcceptsReturn="True" Height="110" VerticalScrollBarVisibility="Auto" FontFamily="Consolas"/>
+<TextBlock Text="下载历史" FontSize="23" FontWeight="SemiBold" Margin="0,22,0,12"/>
+<TextBlock Text="记录成功、失败及取消结果，保留 SHA256 与校验说明；暂停不生成历史。关闭应用会暂停任务，重启后重新检查状态并由用户恢复。" Foreground="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,0,0,12"/>
+<DataGrid ItemsSource="{Binding History}" IsReadOnly="True" AutoGenerateColumns="False" CanUserAddRows="False" MaxHeight="420" MinHeight="130" Background="#172334" RowBackground="#172334" AlternatingRowBackground="#1B2B3C" Foreground="#E7EDF5" BorderBrush="#35465D" GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="#2A394E" HeadersVisibility="Column">
+<DataGrid.Resources><Style TargetType="DataGridColumnHeader"><Setter Property="Background" Value="#24364B"/><Setter Property="Foreground" Value="#E7EDF5"/><Setter Property="Padding" Value="10"/></Style></DataGrid.Resources>
+<DataGrid.Columns>
+<DataGridTextColumn Header="资源" Binding="{Binding FileName,Mode=OneWay}" Width="180"/>
+<DataGridTextColumn Header="结果" Binding="{Binding Result,Mode=OneWay}" Width="65"/>
+<DataGridTextColumn Header="字节数" Binding="{Binding Bytes,Mode=OneWay,StringFormat={}{0:N0}}" Width="100"/>
+<DataGridTextColumn Header="完成时间（UTC）" Binding="{Binding CompletedAtUtc,Mode=OneWay,StringFormat={}{0:yyyy-MM-dd HH:mm:ss}}" Width="160"/>
+<DataGridTextColumn Header="目标路径" Binding="{Binding TargetPath,Mode=OneWay}" Width="260"/>
+<DataGridTextColumn Header="SHA256" Binding="{Binding Sha256,Mode=OneWay}" Width="230"/>
+<DataGridTextColumn Header="校验说明" Binding="{Binding Verification,Mode=OneWay}" Width="260"/>
+<DataGridTextColumn Header="错误" Binding="{Binding Error,Mode=OneWay}" Width="250"/>
+</DataGrid.Columns></DataGrid>
+<TextBlock Text="恢复时会校验服务器断点响应；不支持可靠续传时自动从头下载。下载器不会执行文件，也不会覆盖已有完整文件。" Foreground="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,18,0,0" FontSize="12"/>
+</StackPanel></ScrollViewer></UserControl>

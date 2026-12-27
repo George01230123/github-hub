@@ -1,0 +1,1 @@
+namespace GitHubHub.Core.Entities; public sealed class ProjectVersion : Entity { public long LocalProjectId { get; set; } public long? ReleaseId { get; set; } public string Version { get; set; } = ""; public string? CommitSha { get; set; } public DateTime InstalledAtUtc { get; set; } }

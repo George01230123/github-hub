@@ -1,0 +1,1 @@
+namespace GitHubHub.Core.Entities; public sealed class Release : Entity { public long RepositoryId { get; set; } public string TagName { get; set; } = ""; public string Name { get; set; } = ""; public DateTime? PublishedAtUtc { get; set; } public bool IsPrerelease { get; set; } }

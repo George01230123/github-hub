@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "passed": true,
+  "utc": "2026-12-26T12:33:09.4382302+00:00",
+  "repository": "sharkdp/fd",
+  "previousRelease": {
+    "id": 433721436,
+    "tag": "v10.5.1",
+    "assetId": 708926352,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.1/fd-v10.5.1-x86_64-pc-windows-msvc.zip",
+    "bytes": 1564314,
+    "sha256": "E52306A600E60B7BA92019C81DC753E6EA6665379D005867D38215FFD14CF5C2"
+  },
+  "latestRelease": {
+    "id": 437412398,
+    "tag": "v10.5.2",
+    "assetId": 719974267,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-pc-windows-msvc.zip",
+    "bytes": 1564536,
+    "sha256": "7EDAC75EF96B7E9A01EBB251A21EE86EA365A09ADCFB865F1EC3346A906153B6"
+  },
+  "projectId": 2,
+  "upgradedVersion": "v10.5.2",
+  "rolledBackVersion": "v10.5.1",
+  "oldDirectorySha256": "4DE056DE5F7244C679C482374E39C548B2123AC75E3A68157A6022C8010F4CDF",
+  "newDirectorySha256": "51D8BDC6CF4DE7798D50DA6CA64C18A7D3E905E0945987C1EF8756CFF385101A",
+  "configSha256": "13DEFB74220B6AD73523B5729C98389A480E243D99D606460683612F8963AFA3",
+  "backupManifestSha256": "DD0EBA0CC501A94BFCD7807E609D8AC2FF0EB03341427DC42272AED53763F1BF",
+  "backupRestoredToNewDirectoryAndVerified": true,
+  "oldAndNewDirectoriesUnchangedAfterRollback": true,
+  "originalDownloadAndPackageRegistrationRestored": true,
+  "sqliteIntegrity": "ok",
+  "foreignKeyViolations": 0,
+  "thirdPartyProgramsExecuted": 0,
+  "scope": "portable ZIP extraction and registration switch/rollback; not system installer rollback"
+}

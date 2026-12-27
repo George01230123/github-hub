@@ -1,0 +1,30 @@
+  正在确定要还原的项目…
+  已还原 D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Core\GitHubHub.Core.csproj (用时 63 毫秒)。
+  已还原 D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Application\GitHubHub.Application.csproj (用时 164 毫秒)。
+  已还原 D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.App\GitHubHub.App.csproj (用时 192 毫秒)。
+  已还原 D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Infrastructure\GitHubHub.Infrastructure.csproj (用时 198 毫秒)。
+  1 个项目(共 5 个)是最新的，无法还原。
+  GitHubHub.Core -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Core\bin\Release\net10.0\GitHubHub.Core.dll
+  GitHubHub.Application -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Application\bin\Release\net10.0\GitHubHub.Application.dll
+  GitHubHub.Infrastructure -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Infrastructure\bin\Release\net10.0\GitHubHub.Infrastructure.dll
+  GitHubHub.App -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.App\bin\Release\net10.0-windows\GitHubHub.App.dll
+  GitHubHub.Tests -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll
+D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll (.NETCoreApp,Version=v10.0)的测试运行
+总共 1 个测试文件与指定模式相匹配。
+[xUnit.net 00:00:01.09]     GitHubHub.Tests.LivePortableUpgradeAcceptanceTests.ActualPublicPortableReleasesUpgradeAndRollbackWithoutOverwritingOldConfiguration [FAIL]
+  失败 GitHubHub.Tests.LivePortableUpgradeAcceptanceTests.ActualPublicPortableReleasesUpgradeAndRollbackWithoutOverwritingOldConfiguration [924 ms]
+  错误消息:
+   GitHubHub.Application.Catalog.GitHubApiException : GitHub API 已限流，可于 2026-12-26 20:29:53 后重试。
+  堆栈跟踪:
+     at GitHubHub.Infrastructure.GitHub.GitHubApiTransport.<>c__DisplayClass9_0.<<GetAsync>b__0>d.MoveNext() in D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Infrastructure\GitHub\GitHubApiTransport.cs:line 89
+--- End of stack trace from previous location ---
+   at GitHubHub.Infrastructure.GitHub.ApiRequestQueue.<>c__DisplayClass9_0`1.<<ExecuteAsync>b__1>d.MoveNext() in D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Infrastructure\GitHub\ApiRequestInfrastructure.cs:line 62
+--- End of stack trace from previous location ---
+   at GitHubHub.Infrastructure.GitHub.ApiRequestQueue.ExecuteAsync[T](Func`2 action, CancellationToken cancellationToken) in D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Infrastructure\GitHub\ApiRequestInfrastructure.cs:line 69
+   at GitHubHub.Infrastructure.GitHub.GitHubApiClient.GetLatestReleaseAsync(String owner, String name, CancellationToken cancellationToken) in D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Infrastructure\GitHub\GitHubApiClient.cs:line 94
+   at GitHubHub.Tests.LivePortableUpgradeAcceptanceTests.ActualPublicPortableReleasesUpgradeAndRollbackWithoutOverwritingOldConfiguration() in D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\LivePortableUpgradeAcceptanceTests.cs:line 25
+   at GitHubHub.Tests.LivePortableUpgradeAcceptanceTests.ActualPublicPortableReleasesUpgradeAndRollbackWithoutOverwritingOldConfiguration() in D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\LivePortableUpgradeAcceptanceTests.cs:line 43
+--- End of stack trace from previous location ---
+结果文件: D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\artifacts\test-results\acceptance-portable-live.trx
+
+失败!  - 失败:     1，通过:     0，已跳过:     0，总计:     1，持续时间: 936 ms - GitHubHub.Tests.dll (net10.0)

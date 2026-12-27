@@ -1,0 +1,1 @@
+namespace GitHubHub.Core.Entities; public sealed class Favorite : Entity { public long RepositoryId { get; set; } public long? CategoryId { get; set; } public DateTime CreatedAtUtc { get; set; } }

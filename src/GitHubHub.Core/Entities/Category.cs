@@ -1,0 +1,1 @@
+namespace GitHubHub.Core.Entities; public sealed class Category : Entity { public string Name { get; set; } = ""; public string? Description { get; set; } }

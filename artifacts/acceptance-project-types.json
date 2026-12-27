@@ -1,0 +1,32 @@
+{
+  "Path": "D:\\codex work\\2026-12-25\\windows-c-github-hub-windows-github\\outputs\\GitHubHub",
+  "CheckedAtUtc": "2026-12-26T12:33:33.3510102+00:00",
+  "Types": [
+    {
+      "Type": "Visual Studio \u89E3\u51B3\u65B9\u6848",
+      "Evidence": "D:\\codex work\\2026-12-25\\windows-c-github-hub-windows-github\\outputs\\GitHubHub\\GitHubHub.sln"
+    },
+    {
+      "Type": ".NET / C# / F# / VB",
+      "Evidence": "D:\\codex work\\2026-12-25\\windows-c-github-hub-windows-github\\outputs\\GitHubHub\\src\\GitHubHub.App\\GitHubHub.App.csproj"
+    },
+    {
+      "Type": ".NET / C# / F# / VB",
+      "Evidence": "D:\\codex work\\2026-12-25\\windows-c-github-hub-windows-github\\outputs\\GitHubHub\\src\\GitHubHub.Application\\GitHubHub.Application.csproj"
+    },
+    {
+      "Type": ".NET / C# / F# / VB",
+      "Evidence": "D:\\codex work\\2026-12-25\\windows-c-github-hub-windows-github\\outputs\\GitHubHub\\src\\GitHubHub.Core\\GitHubHub.Core.csproj"
+    },
+    {
+      "Type": ".NET / C# / F# / VB",
+      "Evidence": "D:\\codex work\\2026-12-25\\windows-c-github-hub-windows-github\\outputs\\GitHubHub\\src\\GitHubHub.Infrastructure\\GitHubHub.Infrastructure.csproj"
+    },
+    {
+      "Type": ".NET / C# / F# / VB",
+      "Evidence": "D:\\codex work\\2026-12-25\\windows-c-github-hub-windows-github\\outputs\\GitHubHub\\tests\\GitHubHub.Tests\\GitHubHub.Tests.csproj"
+    }
+  ],
+  "Warnings": [],
+  "Complete": true
+}

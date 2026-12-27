@@ -1,0 +1,1 @@
+namespace GitHubHub.Core.Entities; public sealed class AppSetting : Entity { public string Key { get; set; } = ""; public string Value { get; set; } = ""; }

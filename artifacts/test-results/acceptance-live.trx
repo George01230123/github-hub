@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="12a76932-9ef2-4172-84ca-9bd490647baa" name="Admin@GEORGE0123 2026-12-26 20:07:19" runUser="GEORGE0123\Admin" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-26T20:07:19.5476924+08:00" queuing="2026-12-26T20:07:19.5476928+08:00" start="2026-12-26T20:07:14.6994003+08:00" finish="2026-12-26T20:07:32.7844141+08:00" />
+  <TestSettings name="default" id="536ee5c3-dbf6-46d4-9395-16319d9b3bc3">
+    <Deployment runDeploymentRoot="Admin_GEORGE0123_2026-12-26_20_07_19" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="9af81d7b-db06-476b-8b08-7d7ca8975b89" testId="b1cbaac1-d0cb-8f3a-3e69-dfbdb103eecb" testName="GitHubHub.Tests.LiveProjectUpdateTests.RealGitHubFetchReadsActualRemoteWithoutChangingWorktree" computerName="GEORGE0123" duration="00:00:06.7874407" startTime="2026-12-26T20:07:15.1874255+08:00" endTime="2026-12-26T20:07:21.9778812+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9af81d7b-db06-476b-8b08-7d7ca8975b89">
+      <Output>
+        <StdOut>UTC=2026-12-26T12:07:21.9621500+00:00; remote=https://github.com/octocat/Hello-World.git; branch=master; HEAD=7fd1a60b01f91b314f59955a4e4d4e80d8edf11d; tracking=7fd1a60b01f91b314f59955a4e4d4e80d8edf11d; clean=True; worktree unchanged.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0fc43022-0e71-456f-a1d9-84a661210276" testId="552bfc98-3a2d-b1d9-d088-26c38a1cebb7" testName="GitHubHub.Tests.LiveDownloadEngineTests.PublicZipSingleFileAndShallowCloneUseRealGitHubAndPinnedCommit" computerName="GEORGE0123" duration="00:00:04.5173380" startTime="2026-12-26T20:07:15.1873844+08:00" endTime="2026-12-26T20:07:19.7081463+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0fc43022-0e71-456f-a1d9-84a661210276">
+      <Output>
+        <StdOut>GitClone: https://github.com/octocat/Hello-World.git; bytes=322; SHA256=1F42ACECEF00B6C9D29756DA47FC3B5857F8D4B30411F788F42C3827B6CC1666; Git HEAD/对象检查通过；本地工作树清单 SHA256，未验证发布者身份&#xD;
+RepositoryFile: https://github.com/octocat/Hello-World/blob/7fd1a60b01f91b314f59955a4e4d4e80d8edf11d/README; bytes=13; SHA256=03BA204E50D126E4674C005E04D82E84C21366780AF1F43BD54A37816B6AB340; 仅记录本地 SHA256；无官方哈希，未验证来源真实性&#xD;
+RepositoryZip: https://github.com/octocat/Hello-World; bytes=387; SHA256=1D00CA0C50603BFC454289BE251E2F1D53437D3F2AC463AC3CF01A6A0DB93CE2; 仅记录本地 SHA256；无官方哈希，未验证来源真实性&#xD;
+UTC=2026-12-26T12:07:19.6877657+00:00; pinned commit=7fd1a60b01f91b314f59955a4e4d4e80d8edf11d; anonymous credentials</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="de60f740-069a-4bc6-8b84-7139419c3e42" testId="c623be42-fc86-d623-adca-e3f64ae2ecff" testName="GitHubHub.Tests.LiveDiscoveryCenterTests.EveryEndpointAndRealPaginationIsVerifiedAgainstGitHub" computerName="GEORGE0123" duration="00:00:10.7126644" startTime="2026-12-26T20:07:15.1874365+08:00" endTime="2026-12-26T20:07:25.9029967+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="de60f740-069a-4bc6-8b84-7139419c3e42">
+      <Output>
+        <StdOut>Search: real pages 1/2, total=158, repo=dotnet/aspnetcore&#xD;
+Repository: cli/cli, default=trunk&#xD;
+Release=v2.108.0; Tags=v2.108.0/v2.107.0; Branch=1119-support-for-owner-based-queries&#xD;
+Contents=28; README path=README.md, chars=6292; Languages=6&#xD;
+UTC: 2026-12-26T12:07:25.9017017+00:00&#xD;
+HTTP 200 GET /search/repositories?q=user%3Adotnet%20stars%3A%3E%3D100%20is%3Apublic&amp;page=1&amp;per_page=1&amp;sort=stars&amp;order=desc conditional=False&#xD;
+HTTP 200 GET /search/repositories?q=user%3Adotnet%20stars%3A%3E%3D100%20is%3Apublic&amp;page=2&amp;per_page=1&amp;sort=stars&amp;order=desc conditional=False&#xD;
+HTTP 200 GET /repos/cli/cli conditional=False&#xD;
+HTTP 200 GET /repos/cli/cli/releases?page=1&amp;per_page=1 conditional=False&#xD;
+HTTP 200 GET /repos/cli/cli/tags?page=1&amp;per_page=1 conditional=False&#xD;
+HTTP 200 GET /repos/cli/cli/tags?page=2&amp;per_page=1 conditional=False&#xD;
+HTTP 200 GET /repos/cli/cli/branches?page=1&amp;per_page=1 conditional=False&#xD;
+HTTP 200 GET /repos/cli/cli/branches?page=2&amp;per_page=1 conditional=False&#xD;
+HTTP 200 GET /repos/cli/cli/contents?ref=trunk conditional=False&#xD;
+HTTP 200 GET /repos/cli/cli/readme?ref=trunk conditional=False&#xD;
+HTTP 200 GET /repos/cli/cli/contents/README.md?ref=trunk conditional=False&#xD;
+HTTP 200 GET /repos/cli/cli/languages conditional=False&#xD;
+HTTP 304 GET /repos/cli/cli conditional=True&#xD;
+Quota: core, remaining=41, limit=60, reset=2026-12-26T12:46:33.0000000+00:00&#xD;
+Quota: search, remaining=6, limit=10, reset=2026-12-26T12:07:43.0000000+00:00&#xD;
+Final source: 304 条件请求已验证</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="40e52569-6f8c-4991-9966-d53bab79ab85" testId="0f4ba952-aa6e-29bc-d241-8d137b7477fd" testName="GitHubHub.Tests.LiveProjectUpdateTests.RealLatestReleaseComparesWithActualOldDownloadAndBacksUpBeforeNewDownload" computerName="GEORGE0123" duration="00:00:10.7480258" startTime="2026-12-26T20:07:21.9780773+08:00" endTime="2026-12-26T20:07:32.7262978+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="40e52569-6f8c-4991-9966-d53bab79ab85">
+      <Output>
+        <StdOut>UTC=2026-12-26T12:07:32.7180163+00:00
+Official latest=v10.5.2; old actual release=v10.5.1
+Old source=https://github.com/sharkdp/fd/releases/download/v10.5.1/fd-v10.5.1-x86_64-pc-windows-msvc.zip; bytes=1564314; SHA256=E52306A600E60B7BA92019C81DC753E6EA6665379D005867D38215FFD14CF5C2
+New source=https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-pc-windows-msvc.zip; bytes=1564536; SHA256=7EDAC75EF96B7E9A01EBB251A21EE86EA365A09ADCFB865F1EC3346A906153B6
+Backup manifest=528AFBB28577DB89F38B0039A05E3EFDA6AB7B92E4C6FCF257BA78770617C1BE; status=ReadyToInstall; installed/executed=0; old version retained.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="fef2df74-38ae-4e02-bb3c-67aa4818061f" testId="ae9817f7-48ed-edab-c936-5959ab7ba3b4" testName="GitHubHub.Tests.LiveAcceptanceTests.TenActualGitHubFilesAreEnqueuedTogetherAndDownloadedWithRealBytes" computerName="GEORGE0123" duration="00:00:09.7580381" startTime="2026-12-26T20:07:15.1874123+08:00" endTime="2026-12-26T20:07:24.9484275+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fef2df74-38ae-4e02-bb3c-67aa4818061f">
+      <Output>
+        <StdOut>https://github.com/cli/cli/blob/0c8853fe5d5b5ec65e967daaf026b1f8ea130771/README.md; bytes=6294; SHA256=840224F6BE5A70CAE5BF32739DE3E5995D8898E8D0ECD03FF53D281058493791&#xD;
+https://github.com/cli/cli/blob/0c8853fe5d5b5ec65e967daaf026b1f8ea130771/Makefile; bytes=4141; SHA256=F9FDBD7186EB3ACA34CB1F2DF78206C4BBF98C89F3E5E4A6A32B1A33CCF2F8AB&#xD;
+https://github.com/cli/cli/blob/0c8853fe5d5b5ec65e967daaf026b1f8ea130771/LICENSE; bytes=1068; SHA256=6DA4ADC42392C8485E40B4251C7E332FC3352DF1947C9FFADE71DD60B14A7A4F&#xD;
+https://github.com/cli/cli/blob/0c8853fe5d5b5ec65e967daaf026b1f8ea130771/go.sum; bytes=57725; SHA256=9A080FD9F2DEBDFE80E130E4970DB1E9512C0586E8CC3C2DE4F41B0CB8638095&#xD;
+https://github.com/cli/cli/blob/0c8853fe5d5b5ec65e967daaf026b1f8ea130771/go.mod; bytes=8512; SHA256=B43BDA84793E50FC843DFBDAA5DF4497958786B8181FD808B2B307D1BE060619&#xD;
+https://github.com/cli/cli/blob/0c8853fe5d5b5ec65e967daaf026b1f8ea130771/AGENTS.md; bytes=5980; SHA256=6E235B0E6BB1841E994A18ED6074FD8202645B83B9195A0A254EF0C58E1E4104&#xD;
+https://github.com/cli/cli/blob/0c8853fe5d5b5ec65e967daaf026b1f8ea130771/.goreleaser.yml; bytes=3850; SHA256=D532E46B3427799DCBAB58BB4C64B2B4E70F5A07331F483DA0BA447D88DAA8DD&#xD;
+https://github.com/cli/cli/blob/0c8853fe5d5b5ec65e967daaf026b1f8ea130771/.golangci.yml; bytes=2327; SHA256=CF9895D5D227E64436CE8B490B9FFF45EB6E83FB5B5644AAEF4523C9066B2255&#xD;
+https://github.com/cli/cli/blob/0c8853fe5d5b5ec65e967daaf026b1f8ea130771/.gitignore; bytes=684; SHA256=44617537544391913869FC2C2D5C7E8FEEB0ED51C922E3A92C5E54504C1C2D47&#xD;
+https://github.com/cli/cli/blob/0c8853fe5d5b5ec65e967daaf026b1f8ea130771/.gitattributes; bytes=96; SHA256=FBA54B33301B28648D42D49AE2EAB20C8072990BFE790A4FB3034D6937F2CF6B&#xD;
+UTC=2026-12-26T12:07:24.9326620+00:00; enqueued in one call=10; real completed=10; max concurrency=2; installed/executed=0.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="70abbbff-e5b1-4960-94cc-5c681b2d459d" testId="3dc2863f-6952-8eb3-45c7-b50a4e41b984" testName="GitHubHub.Tests.LiveCollectionTests.RealRepositoryImportExportAndSubscriptionBaselineNeverDownloadOrInstall" computerName="GEORGE0123" duration="00:00:04.0728466" startTime="2026-12-26T20:07:15.1865622+08:00" endTime="2026-12-26T20:07:19.2659219+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="70abbbff-e5b1-4960-94cc-5c681b2d459d">
+      <Output>
+        <StdOut>UTC=2026-12-26T12:07:19.2445745+00:00; source=https://api.github.com/repos/sharkdp/fd; actual GitHub ID=90793418; collection=1; baselined release events=47; newest tag=v10.5.2; source=https://github.com/sharkdp/fd/releases/tag/v10.5.2; notices=0; download tasks=0; installations=0.</StdOut>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="GitHubHub.Tests.LiveDownloadEngineTests.PublicZipSingleFileAndShallowCloneUseRealGitHubAndPinnedCommit" storage="d:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\githubhub\tests\githubhub.tests\bin\release\net10.0-windows\githubhub.tests.dll" id="552bfc98-3a2d-b1d9-d088-26c38a1cebb7">
+      <Execution id="0fc43022-0e71-456f-a1d9-84a661210276" />
+      <TestMethod codeBase="D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="GitHubHub.Tests.LiveDownloadEngineTests" name="PublicZipSingleFileAndShallowCloneUseRealGitHubAndPinnedCommit" />
+    </UnitTest>
+    <UnitTest name="GitHubHub.Tests.LiveCollectionTests.RealRepositoryImportExportAndSubscriptionBaselineNeverDownloadOrInstall" storage="d:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\githubhub\tests\githubhub.tests\bin\release\net10.0-windows\githubhub.tests.dll" id="3dc2863f-6952-8eb3-45c7-b50a4e41b984">
+      <Execution id="70abbbff-e5b1-4960-94cc-5c681b2d459d" />
+      <TestMethod codeBase="D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="GitHubHub.Tests.LiveCollectionTests" name="RealRepositoryImportExportAndSubscriptionBaselineNeverDownloadOrInstall" />
+    </UnitTest>
+    <UnitTest name="GitHubHub.Tests.LiveProjectUpdateTests.RealGitHubFetchReadsActualRemoteWithoutChangingWorktree" storage="d:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\githubhub\tests\githubhub.tests\bin\release\net10.0-windows\githubhub.tests.dll" id="b1cbaac1-d0cb-8f3a-3e69-dfbdb103eecb">
+      <Execution id="9af81d7b-db06-476b-8b08-7d7ca8975b89" />
+      <TestMethod codeBase="D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="GitHubHub.Tests.LiveProjectUpdateTests" name="RealGitHubFetchReadsActualRemoteWithoutChangingWorktree" />
+    </UnitTest>
+    <UnitTest name="GitHubHub.Tests.LiveAcceptanceTests.TenActualGitHubFilesAreEnqueuedTogetherAndDownloadedWithRealBytes" storage="d:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\githubhub\tests\githubhub.tests\bin\release\net10.0-windows\githubhub.tests.dll" id="ae9817f7-48ed-edab-c936-5959ab7ba3b4">
+      <Execution id="fef2df74-38ae-4e02-bb3c-67aa4818061f" />
+      <TestMethod codeBase="D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="GitHubHub.Tests.LiveAcceptanceTests" name="TenActualGitHubFilesAreEnqueuedTogetherAndDownloadedWithRealBytes" />
+    </UnitTest>
+    <UnitTest name="GitHubHub.Tests.LiveDiscoveryCenterTests.EveryEndpointAndRealPaginationIsVerifiedAgainstGitHub" storage="d:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\githubhub\tests\githubhub.tests\bin\release\net10.0-windows\githubhub.tests.dll" id="c623be42-fc86-d623-adca-e3f64ae2ecff">
+      <Execution id="de60f740-069a-4bc6-8b84-7139419c3e42" />
+      <TestMethod codeBase="D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="GitHubHub.Tests.LiveDiscoveryCenterTests" name="EveryEndpointAndRealPaginationIsVerifiedAgainstGitHub" />
+    </UnitTest>
+    <UnitTest name="GitHubHub.Tests.LiveProjectUpdateTests.RealLatestReleaseComparesWithActualOldDownloadAndBacksUpBeforeNewDownload" storage="d:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\githubhub\tests\githubhub.tests\bin\release\net10.0-windows\githubhub.tests.dll" id="0f4ba952-aa6e-29bc-d241-8d137b7477fd">
+      <Execution id="40e52569-6f8c-4991-9966-d53bab79ab85" />
+      <TestMethod codeBase="D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="GitHubHub.Tests.LiveProjectUpdateTests" name="RealLatestReleaseComparesWithActualOldDownloadAndBacksUpBeforeNewDownload" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="b1cbaac1-d0cb-8f3a-3e69-dfbdb103eecb" executionId="9af81d7b-db06-476b-8b08-7d7ca8975b89" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="552bfc98-3a2d-b1d9-d088-26c38a1cebb7" executionId="0fc43022-0e71-456f-a1d9-84a661210276" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c623be42-fc86-d623-adca-e3f64ae2ecff" executionId="de60f740-069a-4bc6-8b84-7139419c3e42" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0f4ba952-aa6e-29bc-d241-8d137b7477fd" executionId="40e52569-6f8c-4991-9966-d53bab79ab85" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ae9817f7-48ed-edab-c936-5959ab7ba3b4" executionId="fef2df74-38ae-4e02-bb3c-67aa4818061f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3dc2863f-6952-8eb3-45c7-b50a4e41b984" executionId="70abbbff-e5b1-4960-94cc-5c681b2d459d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="列表中未列出的结果" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="所有已加载的结果" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="6" executed="6" passed="6" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.12)&#xD;
+[xUnit.net 00:00:00.06]   Discovering: GitHubHub.Tests&#xD;
+[xUnit.net 00:00:00.12]   Discovered:  GitHubHub.Tests&#xD;
+[xUnit.net 00:00:00.14]   Starting:    GitHubHub.Tests&#xD;
+[xUnit.net 00:00:17.70]   Finished:    GitHubHub.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

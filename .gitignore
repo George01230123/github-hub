@@ -1,0 +1,24 @@
+**/bin/
+**/obj/
+.vs/
+TestResults/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# User data, credentials and generated artifacts
+.env
+.env.*
+*.pfx
+*.p12
+*.user
+*.suo
+**/__pycache__/
+*.pyc
+work/
+outputs/
+*.zip
+*.msi
+*.wixpdb
+artifacts/

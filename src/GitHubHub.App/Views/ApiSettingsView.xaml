@@ -1,0 +1,18 @@
+<UserControl x:Class="GitHubHub.App.Views.ApiSettingsView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="clr-namespace:GitHubHub.App.Controls">
+<ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="32,26">
+<TextBlock Text="API / 安全凭据" Foreground="#60D9BD" FontSize="12"/>
+<TextBlock Text="GitHub API 设置" FontSize="29" FontWeight="SemiBold" Margin="0,10,0,20"/>
+<TextBlock Text="{Binding ApiVersion,StringFormat=明确 API 版本：{0}}" Margin="0,0,0,12"/>
+<TextBlock Text="{Binding StatusText}" Foreground="#60D9BD" TextWrapping="Wrap" Margin="0,0,0,20"/>
+<Border Background="#172334" Padding="22" CornerRadius="10"><StackPanel>
+<TextBlock Text="{Binding CredentialStatus}" FontSize="17" TextWrapping="Wrap"/>
+<TextBlock Text="公开仓库可匿名访问。可选 Token 仅保存在当前 Windows 用户的凭据管理器中，不写入 SQLite、配置或日志。保存后不会回显。" TextWrapping="Wrap" Foreground="{StaticResource Muted}" LineHeight="24" Margin="0,12,0,16"/>
+<StackPanel><StackPanel.Style><Style TargetType="StackPanel"><Setter Property="IsEnabled" Value="True"/><Style.Triggers><DataTrigger Binding="{Binding IsBusy}" Value="True"><Setter Property="IsEnabled" Value="False"/></DataTrigger></Style.Triggers></Style></StackPanel.Style>
+<PasswordBox controls:SecurePasswordBinding.Value="{Binding TokenInput,Mode=TwoWay}" Background="#1B283B" Foreground="#E7EDF5" BorderBrush="#35465D" Padding="12" AutomationProperties.Name="GitHub Token 安全输入"/>
+<WrapPanel Margin="0,13,0,0"><Button Content="安全保存 Token" Command="{Binding SaveTokenCommand}"/><Button Content="删除 Token" Command="{Binding DeleteTokenCommand}" Margin="12,0,0,0"/></WrapPanel>
+</StackPanel>
+<TextBlock Text="{Binding Message}" TextWrapping="Wrap" Margin="0,15,0,0" Foreground="#60D9BD"/>
+</StackPanel></Border>
+<Button Content="清空 API 内存缓存" Command="{Binding ClearCacheCommand}" Margin="0,20,0,0"/>
+<TextBlock Text="缓存仅保存在内存中，按身份、API 版本和请求参数隔离。过期后使用 ETag / Last-Modified 条件请求。长时间限流会显示恢复时间，不会持续请求服务器。" Foreground="{StaticResource Muted}" TextWrapping="Wrap" LineHeight="24" Margin="0,18,0,0"/>
+</StackPanel></ScrollViewer></UserControl>

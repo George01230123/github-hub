@@ -1,0 +1,13 @@
+  正在确定要还原的项目…
+  所有项目均是最新的，无法还原。
+  GitHubHub.Core -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Core\bin\Release\net10.0\GitHubHub.Core.dll
+  GitHubHub.Application -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Application\bin\Release\net10.0\GitHubHub.Application.dll
+  GitHubHub.Infrastructure -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.Infrastructure\bin\Release\net10.0\GitHubHub.Infrastructure.dll
+  GitHubHub.App -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\src\GitHubHub.App\bin\Release\net10.0-windows\GitHubHub.App.dll
+  GitHubHub.Tests -> D:\codex work\2026-12-25\windows-c-github-hub-windows-github\outputs\GitHubHub\tests\GitHubHub.Tests\bin\Release\net10.0-windows\GitHubHub.Tests.dll
+
+已成功生成。
+    0 个警告
+    0 个错误
+
+已用时间 00:00:01.65

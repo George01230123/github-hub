@@ -1,0 +1,17 @@
+{
+    "utc":  "2026-12-26T12:16:14.0863403+00:00",
+    "productCode":  "{29F7FD18-07CC-5495-A914-41A1D717E5E8}",
+    "version":  "0.10.0",
+    "msiSha256":  "a37e5f8b1d0b3c6de8ad2d27898e0f0b34c84086f7b89ba94e6c2595f7fde62a",
+    "cleanMachineChecksRequested":  false,
+    "installExitCode":  0,
+    "windowOpened":  true,
+    "bundledCoreClr":  true,
+    "uninstallExitCode":  0,
+    "filesRemoved":  true,
+    "shortcutRemoved":  true,
+    "userDataPreserved":  true,
+    "dataDirectory":  "D:\\codex work\\2026-12-26\\md-github-hub\\work\\installer-smoke-final\\run-db02521e7f9b4a99b32f1f455f2c2549\\isolated-user-data",
+    "passed":  true,
+    "installerRegistryRemoved":  true
+}

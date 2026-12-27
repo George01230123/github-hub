@@ -1,0 +1,1 @@
+namespace GitHubHub.Core.Entities; public sealed class CollectionItem : Entity { public long CollectionId { get; set; } public long RepositoryId { get; set; } public int SortOrder { get; set; } }

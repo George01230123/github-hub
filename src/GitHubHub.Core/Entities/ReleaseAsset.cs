@@ -1,0 +1,1 @@
+namespace GitHubHub.Core.Entities; public sealed class ReleaseAsset : Entity { public long ReleaseId { get; set; } public string Name { get; set; } = ""; public string DownloadUrl { get; set; } = ""; public long SizeBytes { get; set; } }
