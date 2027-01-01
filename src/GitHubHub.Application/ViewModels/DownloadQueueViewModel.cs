@@ -11,10 +11,13 @@ namespace GitHubHub.Application.ViewModels;
 public sealed partial class DownloadItemViewModel(DownloadItem item) : ObservableObject
 {
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(CanReview))]
     [NotifyPropertyChangedFor(nameof(CanPause))]
     [NotifyPropertyChangedFor(nameof(CanResume))]
     [NotifyPropertyChangedFor(nameof(IsIndeterminate))]
     private DownloadItem item = item;
+    public bool CanReview => Item.Status == DownloadStatus.Completed && Item.Kind == DownloadKind.ReleaseAsset
+        && Path.GetExtension(Item.FileName).ToLowerInvariant() is ".zip" or ".exe" or ".msi";
     public bool CanPause => Item.Status is DownloadStatus.Pending or DownloadStatus.Running or DownloadStatus.RetryWaiting or DownloadStatus.Verifying;
     [ObservableProperty] private bool isSelected;
     public bool CanResume => Item.Status is DownloadStatus.Paused or DownloadStatus.Failed or DownloadStatus.Cancelled;
@@ -40,6 +43,30 @@ public sealed partial class DownloadQueueViewModel : ObservableObject, IDisposab
     [ObservableProperty] private string expectedSha256 = "";
     [ObservableProperty] private bool startImmediately;
     [ObservableProperty] private DownloadItemViewModel? selectedTask;
+    [ObservableProperty] private DownloadItemViewModel? storeTask;
+    private (string Url,string Directory)? storeSelection;
+    public void FocusStoreDownload(ReleaseAssetInfo asset, string directory)
+    {
+        dismissed.Clear();
+        storeSelection=(asset.DownloadUrl,Path.TrimEndingDirectorySeparator(Path.GetFullPath(directory)));
+        UpdateStoreTask();
+    }
+    [ObservableProperty] private DownloadItemViewModel? floatingTask;
+    private readonly HashSet<long> dismissed=[];
+    [RelayCommand]
+    private void DismissTransfer()
+    {
+        if(FloatingTask is {} row)dismissed.Add(row.Item.Id);
+        UpdateStoreTask();
+    }
+    private void UpdateStoreTask()
+    {
+        if(storeSelection is {} selection)
+            StoreTask=Tasks.FirstOrDefault(t=>t.Item.SourceUrl==selection.Url &&
+            string.Equals(Path.GetDirectoryName(t.Item.TargetPath),selection.Directory,StringComparison.OrdinalIgnoreCase));
+        FloatingTask=StoreTask is { } focus && !dismissed.Contains(focus.Item.Id) ? focus :
+            Tasks.FirstOrDefault(t=>t.CanPause && !dismissed.Contains(t.Item.Id));
+    }
     [ObservableProperty] private string logText = "";
     [ObservableProperty] private IReadOnlyList<SpeedSample> speedSamples = [];
     [ObservableProperty] private string speedSummary = "尚无传输采样";
@@ -153,6 +180,8 @@ public sealed partial class DownloadQueueViewModel : ObservableObject, IDisposab
             else Tasks.Insert(index, new DownloadItemViewModel(item));
         }
         foreach (var obsolete in Tasks.Where(x => !snapshot.Tasks.Any(t => t.Id == x.Item.Id)).ToArray()) Tasks.Remove(obsolete);
+        dismissed.RemoveWhere(id=>!existing.ContainsKey(id));
+        UpdateStoreTask();
         SpeedSamples = snapshot.SpeedSamples ?? [];
         SpeedSummary = $"总采样速率 {snapshot.TotalSpeed / 1024:F1} KiB/s · HTTP {snapshot.HttpSpeed / 1024:F1} · Git 对象落盘 {snapshot.GitObjectSpeed / 1024:F1}（非网络带宽）";
         if (History.Count != snapshot.History.Count) History = snapshot.History;

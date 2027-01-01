@@ -21,19 +21,22 @@ public sealed class InstallationManager(IInstallationStore store, IPackageInspec
             throw new InvalidDataException("文件已不同于下载完成时的 SHA256；不能继续安装。");
         return package;
     }
-    public async Task<Installation?> InstallAsync(long id, PackageInspection reviewedPackage, string target, CancellationToken token)
+    public async Task<Installation?> InstallAsync(long id, PackageInspection reviewedPackage, string target, CancellationToken token, Action<string>? stage = null)
     {
         if (!await operation.WaitAsync(0,token)) throw new InvalidOperationException("已有安装或解压正在进行。");
         Installation? record = null;
         try
         {
             var source = await CandidateAsync(id,token);
+            stage?.Invoke("重新检查文件和摘要");
             var actual = await InspectAsync(id,token);
             if (actual != reviewedPackage) throw new InvalidDataException("包信息已变化，请重新识别并审阅。");
             if (!actual.CanExtract && !actual.CanExecute) throw new InvalidOperationException("未知或不受信文件不能执行。");
             target = actual.CanExtract ? Path.GetFullPath(target) : "";
+            stage?.Invoke("等待本次操作授权");
             if (!await confirmation.ConfirmAsync(new(source,actual,target))) return null;
             token.ThrowIfCancellationRequested();
+            stage?.Invoke("准备临时副本并复核完整性");
             await using var staged = await workspace.StageAsync(source.Path,actual.Sha256,token);
             var stagedPackage = await inspector.InspectAsync(staged.Path,token);
             if (stagedPackage != actual) throw new InvalidDataException("确认后文件或签名发生变化，操作已阻止。");
@@ -50,7 +53,8 @@ public sealed class InstallationManager(IInstallationStore store, IPackageInspec
             var link = false;
             if (actual.CanExtract)
             {
-                var result = await extractor.ExtractAsync(staged.Path,target,actual.Sha256,token);
+                stage?.Invoke("正在解压并检查目标路径");
+            var result = await extractor.ExtractAsync(staged.Path,target,actual.Sha256,token);
                 record.TargetPath=result.TargetPath; record.ManifestSha256=result.ManifestSha256;
                 record.Status=InstallationStatus.Extracted;
                 record.Detail=$"已安全解压 {result.Files} 个文件、{result.Bytes:N0} 字节；未执行任何文件。" +
@@ -60,7 +64,8 @@ public sealed class InstallationManager(IInstallationStore store, IPackageInspec
             else
             {
                 // After launch cancellation/closing must not kill a potentially transactional installer.
-                var result = await executor.ExecuteAsync(staged.Path,actual,record.LogPath!);
+                stage?.Invoke("已请求启动安装器，等待系统返回结果");
+            var result = await executor.ExecuteAsync(staged.Path,actual,record.LogPath!);
                 record.ExitCode=result.ExitCode; record.TargetPath=result.InstallLocation;
                 record.Status=result.ExitCode is 0 or 3010 ? result.SystemVerified
                     ? result.ExitCode==3010 ? InstallationStatus.RebootRequired : InstallationStatus.VerifiedInstalled
@@ -70,6 +75,7 @@ public sealed class InstallationManager(IInstallationStore store, IPackageInspec
                 link=result.SystemVerified && result.ExitCode is 0 or 3010 && result.InstallLocation is not null;
             }
             record.FinishedAtUtc=DateTime.UtcNow;
+            stage?.Invoke("正在保存安装记录");
             await store.SaveAsync(record,link,CancellationToken.None);
             return record;
         }

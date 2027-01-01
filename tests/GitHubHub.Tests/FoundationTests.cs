@@ -9,9 +9,11 @@ namespace GitHubHub.Tests;
 public sealed class FoundationTests
 {
     [Fact]
-    public void NavigationHasTenUniqueRoutesAndRejectsUnknown()
+    public void NavigationIncludesStoreAndPreservesExistingRoutes()
     {
-        var nav = new NavigationService(); Assert.Equal(10, nav.Pages.Count); Assert.Equal(10, nav.Pages.Select(x => x.Id).Distinct().Count());
+        var nav = new NavigationService(); Assert.Equal("store", nav.Current.Id);
+        Assert.Equal(new[] { "store","home","discover","browser","downloads","library","install","updates","collections","environment","settings" },
+            nav.Pages.Select(x => x.Id));
         var changes = 0; nav.Changed += (_, _) => changes++; nav.Navigate("settings"); Assert.Equal("settings", nav.Current.Id); Assert.Equal(1, changes); Assert.Throws<ArgumentOutOfRangeException>(() => nav.Navigate("missing"));
     }
     [Fact]

@@ -1,0 +1,5 @@
+<resources>
+    <string name="load_failure">加载失败 · %1$s</string>
+    <string name="parse_failure">内容无法解析 · %1$s</string>
+    <string name="wifi_only">仅非计费网络（通常为 Wi-Fi）</string>
+</resources>

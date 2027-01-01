@@ -30,7 +30,7 @@
 <views:RepositoryExplorerView DataContext="{Binding Explorer}"/>
 <DockPanel Margin="0,24,0,13"><TextBlock Text="Release" FontSize="22" FontWeight="SemiBold" VerticalAlignment="Center"/><Button Content="刷新 Release" Command="{Binding RefreshReleasesCommand}" HorizontalAlignment="Right"/></DockPanel>
 <Border Background="#1B2B3C" CornerRadius="8" Padding="14" Margin="0,0,0,14"><StackPanel>
-<TextBlock Text="勾选下方资源，然后加入下载队列。下载完成后不会自动安装或运行。" Foreground="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,0,0,9"/>
+<TextBlock Text="推荐依据为发布渠道、发布时间和文件名，未验证签名或系统版本。请核对后勾选，下载完成不会自动安装或运行。" Foreground="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,0,0,9"/>
 <TextBox Text="{Binding DataContext.Downloads.DownloadDirectory,RelativeSource={RelativeSource AncestorType=Window},UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="Release 下载目录" ToolTip="新任务的下载目录（绝对路径）"/>
 <Button Content="将所选资源加入队列" Command="{Binding DataContext.QueueSelectedAssetsCommand,RelativeSource={RelativeSource AncestorType=Window}}" Margin="0,10,0,0"/>
 </StackPanel></Border>
@@ -41,9 +41,13 @@
 <WrapPanel Margin="0,10,0,10"><TextBlock Text="{Binding TagName}" Foreground="#60D9BD" Margin="0,0,18,0"/><TextBlock Text="{Binding Channel}" Margin="0,0,18,0"/><TextBlock Text="{Binding PublishedAt,StringFormat={}{0:yyyy-MM-dd HH:mm} UTC,TargetNullValue=尚未发布}" Foreground="{StaticResource Muted}"/></WrapPanel>
 <TextBlock Text="{Binding HtmlUrl}" Foreground="{StaticResource Muted}" FontSize="11" TextWrapping="Wrap" Margin="0,0,0,12"/>
 <Expander Header="版本说明（原始文本）" Foreground="#E7EDF5" Margin="0,0,0,10"><TextBox Text="{Binding Body,Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" MaxHeight="320" VerticalScrollBarVisibility="Auto" Margin="0,9,0,0"/></Expander>
-<Expander Foreground="#E7EDF5"><Expander.Header><TextBlock Text="{Binding Assets.Count,StringFormat=发布资源（{0}）}"/></Expander.Header><StackPanel><WrapPanel Margin="0,10,0,0"><Button Content="全选本版本" Command="{Binding SelectAllCommand}"/><Button Content="清空选择" Command="{Binding ClearSelectionCommand}" Margin="10,0,0,0"/></WrapPanel><ItemsControl ItemsSource="{Binding Assets}" Margin="0,9,0,0"><ItemsControl.ItemTemplate><DataTemplate>
+<Expander IsExpanded="{Binding HasRecommendation,Mode=OneTime}" Foreground="#E7EDF5"><Expander.Header><TextBlock Text="{Binding Assets.Count,StringFormat=发布资源（{0}）}"/></Expander.Header><StackPanel><WrapPanel Margin="0,10,0,0"><Button Content="全选本版本" Command="{Binding SelectAllCommand}"/><Button Content="清空选择" Command="{Binding ClearSelectionCommand}" Margin="10,0,0,0"/></WrapPanel><ItemsControl ItemsSource="{Binding Assets}" Margin="0,9,0,0"><ItemsControl.ItemTemplate><DataTemplate>
 <Border BorderBrush="#2A394E" BorderThickness="0,1,0,0" Padding="0,10"><StackPanel>
 <CheckBox IsChecked="{Binding IsSelected}" Content="{Binding Name}" Foreground="#E7EDF5" AutomationProperties.Name="{Binding Name}"/>
+<TextBlock Text="{Binding Guidance}" TextWrapping="Wrap" Margin="20,5,0,0"><TextBlock.Style><Style TargetType="TextBlock">
+<Setter Property="Foreground" Value="#B4C4D8"/><Style.Triggers><DataTrigger Binding="{Binding IsRecommended}" Value="True">
+<Setter Property="Foreground" Value="#60D9BD"/><Setter Property="FontWeight" Value="SemiBold"/>
+</DataTrigger></Style.Triggers></Style></TextBlock.Style></TextBlock>
 <WrapPanel Margin="0,6,0,6"><TextBlock Text="{Binding Size,StringFormat=大小：{0:N0} 字节}" Foreground="{StaticResource Muted}" Margin="0,0,18,0"/><TextBlock Text="{Binding DownloadCount,StringFormat=下载次数：{0:N0}}" Foreground="{StaticResource Muted}"/></WrapPanel>
 <TextBox Text="{Binding DownloadUrl,Mode=OneWay}" IsReadOnly="True" ToolTip="可复制资源地址；勾选后加入下载队列"/>
 </StackPanel></Border></DataTemplate></ItemsControl.ItemTemplate></ItemsControl></StackPanel></Expander>

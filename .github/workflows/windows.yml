@@ -1,0 +1,43 @@
+name: Windows verification
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-2025
+    timeout-minutes: 25
+    env:
+      GITHUBHUB_DATA_HOME: ${{ github.workspace }}\artifacts\ci-data
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      - run: ./scripts/Verify-Architecture.ps1
+      - run: dotnet build GitHubHub.sln -c Release
+      - run: dotnet test GitHubHub.sln -c Release --no-build --filter "Category!=Live" --logger trx --results-directory "$env:RUNNER_TEMP/results"
+      - name: Check single-file startup and restart
+        run: |
+          $bundle = Join-Path $env:RUNNER_TEMP 'bundle'
+          ./scripts/Publish-SingleFile.ps1 -OutputDirectory $bundle
+          $manifest = Get-Content "$bundle/singlefile-manifest.json" -Raw | ConvertFrom-Json
+          $exe = Join-Path $bundle $manifest.file
+          ./scripts/Test-SingleFile.ps1 -Executable $exe -EvidenceDirectory "$env:RUNNER_TEMP/isolated"
+          ./scripts/Test-SingleFile.ps1 -Executable $exe -EvidenceDirectory "$env:RUNNER_TEMP/default" -UseDefaultBundleCache
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-verification
+          path: |
+            ${{ runner.temp }}/results/*.trx
+            ${{ runner.temp }}/bundle/singlefile-manifest.json
+            ${{ runner.temp }}/isolated/singlefile-smoke-result.json
+            ${{ runner.temp }}/default/singlefile-smoke-result.json

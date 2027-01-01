@@ -2,10 +2,28 @@
 <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="32,26">
 <TextBlock Text="DOWNLOADS / PERSISTENT QUEUE" Foreground="#60D9BD" FontSize="11"/>
 <TextBlock Text="批量下载" FontSize="29" FontWeight="SemiBold" Margin="0,9,0,14"/>
+<Border Background="#1B3742" CornerRadius="14" Padding="18" Margin="0,0,0,16">
+    <Border.Style><Style TargetType="Border"><Style.Triggers>
+        <DataTrigger Binding="{Binding StoreTask}" Value="{x:Null}"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger>
+    </Style.Triggers></Style></Border.Style>
+    <StackPanel>
+        <DockPanel><TextBlock DockPanel.Dock="Right" Text="{Binding StoreTask.Item.StatusText}" Foreground="#78E6C7"/>
+        <TextBlock Text="来自软件商店" Foreground="#9CCECF"/></DockPanel>
+        <TextBlock Text="{Binding StoreTask.Item.FileName}" TextWrapping="Wrap" FontSize="18" FontWeight="SemiBold" Margin="0,6"/>
+        <ProgressBar Value="{Binding StoreTask.Item.Percent,Mode=OneWay}" IsIndeterminate="{Binding StoreTask.IsIndeterminate}" Maximum="100" Height="6" Foreground="#60D9BD" Background="#26394E"/>
+        <TextBlock Text="{Binding StoreTask.Item.TargetPath}" TextWrapping="Wrap" Foreground="#B0C7D9" Margin="0,8,0,0"/>
+        <TextBlock Text="{Binding StoreTask.Item.Verification}" TextWrapping="Wrap" Foreground="#9AE6C6" Margin="0,5,0,0"/>
+        <TextBlock Text="{Binding StoreTask.Item.Error}" TextWrapping="Wrap" Foreground="#FFBCA8"/>
+        <WrapPanel Margin="0,8,0,0">
+            <Button Content="检查并审阅安装" Background="#226658" Command="{Binding DataContext.ReviewDownloadCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding StoreTask}" Visibility="{Binding StoreTask.CanReview,Converter={StaticResource BoolVisibility},FallbackValue=Collapsed}" Margin="0,0,8,0"/>
+            <Button Content="返回软件商店" Command="{Binding DataContext.NavigateCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="store"/>
+        </WrapPanel>
+    </StackPanel>
+</Border>
 <TextBlock Text="选择真实 Release 资源，或在下方输入明确仓库来源。ZIP 和单文件固定到解析时的提交；Git 使用独立进程。不会执行下载内容。" TextWrapping="Wrap" Foreground="{StaticResource Muted}" Margin="0,0,0,16"/>
 <TextBlock Text="新任务下载目录（不改变已有任务路径）" Margin="0,0,0,8"/>
 <TextBox Text="{Binding DownloadDirectory,UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="下载目录" ToolTip="输入绝对路径；任务保存时会分配未占用的文件名"/>
-<Expander Header="添加仓库 ZIP / Git Clone / 单文件" IsExpanded="True" Margin="0,16,0,8"><StackPanel Margin="0,12">
+<Expander Header="添加仓库 ZIP / Git Clone / 单文件" IsExpanded="False" Foreground="#A1BBD8" Margin="0,16,0,8"><StackPanel Margin="0,12">
 <TextBlock Text="仓库 owner/repo（每行一个，最多 100 个；全部来源验证成功后加入）"/>
 <TextBox Text="{Binding Repositories,UpdateSourceTrigger=PropertyChanged}" AcceptsReturn="True" Height="56" VerticalScrollBarVisibility="Auto" AutomationProperties.Name="批量仓库来源"/>
 <WrapPanel Margin="0,10">
@@ -42,6 +60,7 @@
 <TextBlock Text="{Binding Item.Detail}" Foreground="{StaticResource Muted}" TextWrapping="Wrap"/>
 <TextBlock Text="{Binding Item.Error}" Foreground="#FFAC9B" TextWrapping="Wrap" Margin="0,5,0,0"/>
 <WrapPanel Margin="0,12,0,0">
+<Button Content="检查并审阅安装" Background="#226658" Command="{Binding DataContext.ReviewDownloadCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding}" Visibility="{Binding CanReview,Converter={StaticResource BoolVisibility}}" Margin="0,0,10,0"/>
 <Button Content="暂停" Command="{Binding DataContext.Downloads.PauseTaskCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding Item.Id}" IsEnabled="{Binding CanPause}"/>
 <Button Content="恢复 / 重试" Command="{Binding DataContext.Downloads.ResumeTaskCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding Item.Id}" IsEnabled="{Binding CanResume}" Margin="10,0,0,0"/>
 <Button Content="从头重试" Command="{Binding DataContext.Downloads.RestartTaskCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding Item.Id}" IsEnabled="{Binding CanResume}" Margin="10,0,0,0" ToolTip="仅清除本任务临时文件，重新下载；不会覆盖已有完整文件"/>

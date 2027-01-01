@@ -1,3 +1,4 @@
+using GitHubHub.Core.Distribution;
 using System.Text.RegularExpressions;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
@@ -98,11 +99,15 @@ public sealed partial class RepositoryBrowserViewModel(IGitHubClient github, IEr
             var page = await github.GetReleasesAsync(repository.Repository.Owner, repository.Repository.Name, targetPage, 20, request.Token);
             if (!IsCurrent(request)) return;
             request.Token.ThrowIfCancellationRequested();
-            Releases = page.Items.Select(x => new ReleaseSelectionViewModel(x)).ToArray();
+            Releases = ReleaseSelectionViewModel.CreatePage(page.Items);
+            var choice = Releases.FirstOrDefault(r => r.HasRecommendation);
+            var device = DeviceProfile.Current;
+            var advice = choice is null ? "本页没有能确认匹配的正式版，请核对发布说明。"
+                : $"本页最新匹配正式版 {choice.TagName} · {choice.Recommendation!.Name}。{choice.Recommendation.Assessment.Reason}。";
             ReleasePageNumber = page.Page;
             HasNextReleasePage = page.HasNextPage;
             ReleaseMessage = page.Items.Count == 0 ? "此仓库尚无可见 Release。"
-                : $"Release 第 {page.Page} 页 · 本页 {page.Items.Count} 个版本（按 GitHub 默认顺序）";
+                : $"Release 第 {page.Page} 页 · 本页 {page.Items.Count} 个版本 · 本机 {device.Platform} {device.Cpu}\n{advice}";
         }
         catch (OperationCanceledException) when (request.Token.IsCancellationRequested)
         {

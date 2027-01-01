@@ -68,6 +68,13 @@ public static class DependencyInjection
             || !DateTime.TryParseExact(apiOptions.ApiVersion, "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None, out _))
             throw new ArgumentException("GitHub API 配置无效。");
         services.AddSingleton(apiOptions);
+        services.AddHttpClient<IPublicReleaseReader, PublicReleaseReader>(c =>
+        {
+            c.Timeout = TimeSpan.FromSeconds(18);
+            c.MaxResponseContentBufferSize = 4 * 1024 * 1024;
+            c.DefaultRequestHeaders.UserAgent.ParseAdd("GitHubHub/0.13.1");
+        }).ConfigurePrimaryHttpMessageHandler(() => new SocketsHttpHandler { AllowAutoRedirect = false, UseCookies = false });
+        services.AddSingleton<IInstalledCatalog,WindowsInstalledCatalog>();
         services.AddSingleton<ApiSessionState>();
         services.AddSingleton<IApiSessionState>(sp => sp.GetRequiredService<ApiSessionState>());
         services.AddSingleton<ApiResponseCache>();

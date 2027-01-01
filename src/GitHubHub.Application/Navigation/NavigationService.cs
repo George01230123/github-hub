@@ -6,7 +6,8 @@ public interface INavigationService { IReadOnlyList<PageDefinition> Pages { get;
 public sealed class NavigationService : INavigationService
 {
     public IReadOnlyList<PageDefinition> Pages { get; } = [
-    new("home","首页","⌂","让开源项目，井然有序。","应用概览与快捷入口"),
+    new("store","软件商店","◈","发现 Windows 开源软件","分类、榜单与正式版"),
+    new("home","工作台","⌂","让开源项目，井然有序。","应用概览与快捷入口"),
 new("discover","项目发现","◇","发现值得关注的 GitHub 项目","关键词搜索、排序与分页"),
 new("browser","仓库浏览器","▤","在一个地方了解仓库","仓库元数据与 Release"),
 new("downloads","批量下载","↓","管理每一次下载","任务队列、暂停恢复与下载历史"),

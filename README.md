@@ -1,10 +1,22 @@
 # GitHub Hub
 
-Windows 桌面 GitHub 工作台，当前版本 **0.10.1**。使用 C#、.NET 10、WPF、MVVM、SQLite / EF Core，核心功能不依赖 AI。
+GitHub Hub v0.13.5 提供 Windows 与 Android 两个客户端。浏览公开仓库、查看发布附件、收藏、下载与版本检查均无需 AI。
 
-## 下载
+## 下载与验收
 
-直接下载 [Windows x64 单文件 EXE](https://github.com/George01230123/github-hub/releases/download/v0.10.1/GitHubHub-0.10.1-win-x64.exe)，双击运行，无需手动解压或另装 .NET。
+- [Windows x64 单文件 EXE](https://github.com/George01230123/github-hub/releases/download/v0.13.5/GitHubHub-0.13.5-win-x64.exe) · [Windows 验收](docs/v0.13.5-windows-acceptance.md)
+- [Android 8.0 及以上签名 APK](https://github.com/George01230123/github-hub/releases/download/v0.13.5/GitHubHub-0.13.5-universal.apk) · [Android 验收](docs/v0.13.5-android-acceptance.md)
+- [版本说明与 SHA-256](https://github.com/George01230123/github-hub/releases/tag/v0.13.5)
+
+Windows 单文件自带 .NET 10 桌面运行时，未签 Authenticode。Android 沿用 v0.12.0 的包名与签名，可覆盖升级。请核对下载文件和校验值。应用不会代替用户确认安装。
+
+## 软件商店
+
+Windows 内置 114 款精选，支持优先分类、首页置顶、已安装匹配、手动检查和可选启动更新提醒。摘要完整、架构匹配的 EXE 或 MSI 可选择下载并安装，复核后再确认。Android 内置 16 款手机精选，支持本地筛选、置顶、订阅提醒、APK 审阅与后台下载。两端数据各自保存在本机。
+
+在线搜索及版本信息依赖 GitHub。公开发布页在 API 限流时可作为部分功能的备用来源。并非所有仓库都会提供相应平台的安装包。第三方图标与预览归各项目权利人所有，[素材清单](docs/store-media.md)记录了来源。
+
+## 历史版本与构建说明
 
 程序会自动在临时缓存目录加载随包原生依赖；数据库、下载和备份仍存于用户数据目录。当前单文件版未做数字签名。
 

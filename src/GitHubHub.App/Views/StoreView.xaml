@@ -1,0 +1,315 @@
+<UserControl x:Class="GitHubHub.App.Views.StoreView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<UserControl.Resources>
+<DataTemplate x:Key="AppIcon">
+    <Grid>
+        <Border Background="{Binding Accent}" CornerRadius="12">
+            <Border.Style><Style TargetType="Border">
+                <Setter Property="Visibility" Value="Collapsed"/>
+                <Style.Triggers><DataTrigger Binding="{Binding Media.Icon,FallbackValue={x:Null}}" Value="{x:Null}"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers>
+            </Style></Border.Style>
+            <TextBlock Text="{Binding Initial}" FontSize="26" FontWeight="SemiBold" Foreground="#112A39" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+        </Border>
+        <Image Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality">
+            <Image.Style><Style TargetType="Image">
+                <Setter Property="Source" Value="{Binding Media.Icon}"/>
+                <Style.Triggers><DataTrigger Binding="{Binding Media.Key}" Value="hub"><Setter Property="Source" Value="{StaticResource HubLogo}"/></DataTrigger></Style.Triggers>
+            </Style></Image.Style>
+        </Image>
+    </Grid>
+</DataTemplate>
+<Style x:Key="Primary" TargetType="Button">
+    <Setter Property="Foreground" Value="#09291F"/><Setter Property="Background" Value="#72E3C0"/>
+    <Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Padding" Value="18,12"/>
+    <Setter Property="Cursor" Value="Hand"/><Setter Property="Template"><Setter.Value>
+    <ControlTemplate TargetType="Button">
+        <Border Background="{TemplateBinding Background}" CornerRadius="10" Padding="{TemplateBinding Padding}">
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Text="{TemplateBinding Content}" Foreground="{TemplateBinding Foreground}" FontSize="13" FontWeight="SemiBold"/></Border>
+        <ControlTemplate.Triggers>
+            <Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="#91F6D6"/></Trigger>
+            <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".46"/></Trigger>
+        </ControlTemplate.Triggers>
+    </ControlTemplate></Setter.Value></Setter>
+</Style>
+<Style TargetType="ScrollBar">
+    <Style.Triggers><Trigger Property="Orientation" Value="Vertical">
+        <Setter Property="Width" Value="10"/>
+        <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ScrollBar">
+            <Track x:Name="PART_Track" IsDirectionReversed="True">
+                <Track.DecreaseRepeatButton><RepeatButton Command="ScrollBar.PageUpCommand" Opacity="0"/></Track.DecreaseRepeatButton>
+                <Track.Thumb><Thumb><Thumb.Template><ControlTemplate TargetType="Thumb">
+                    <Border Background="#40566F" CornerRadius="3" Margin="2,1"/>
+                </ControlTemplate></Thumb.Template></Thumb></Track.Thumb>
+                <Track.IncreaseRepeatButton><RepeatButton Command="ScrollBar.PageDownCommand" Opacity="0"/></Track.IncreaseRepeatButton>
+            </Track>
+        </ControlTemplate></Setter.Value></Setter>
+    </Trigger></Style.Triggers>
+</Style>
+<Style x:Key="Chip" TargetType="ListBoxItem">
+    <Setter Property="Foreground" Value="#BED0E5"/>
+    <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem">
+        <Border x:Name="Frame" Padding="11,7" Margin="0,0,6,6" CornerRadius="8" Background="#213249">
+            <TextBlock Text="{TemplateBinding Content}" Foreground="{TemplateBinding Foreground}"/>
+        </Border>
+        <ControlTemplate.Triggers>
+            <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Frame" Property="Background" Value="#354B68"/></Trigger>
+            <Trigger Property="IsSelected" Value="True"><Setter TargetName="Frame" Property="Background" Value="#60D9BD"/><Setter Property="Foreground" Value="#0F2530"/></Trigger>
+        </ControlTemplate.Triggers>
+    </ControlTemplate></Setter.Value></Setter>
+</Style>
+<ItemsPanelTemplate x:Key="Wrap"><WrapPanel/></ItemsPanelTemplate>
+<Style TargetType="ListBox" x:Key="Chips"><Setter Property="Background" Value="Transparent"/><Setter Property="BorderThickness" Value="0"/><Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Disabled"/><Setter Property="ItemContainerStyle" Value="{StaticResource Chip}"/><Setter Property="ItemsPanel" Value="{StaticResource Wrap}"/></Style>
+<Style TargetType="ListBoxItem" x:Key="Card">
+    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+    <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem">
+        <Border x:Name="Frame" CornerRadius="11" BorderThickness="1" BorderBrush="#24364B" Background="#172436" Padding="14" Margin="0,0,6,9">
+            <ContentPresenter/>
+        </Border>
+        <ControlTemplate.Triggers>
+            <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Frame" Property="Background" Value="#233650"/></Trigger>
+            <Trigger Property="IsSelected" Value="True"><Setter TargetName="Frame" Property="Background" Value="#18363D"/><Setter TargetName="Frame" Property="BorderBrush" Value="#60D9BD"/></Trigger>
+        </ControlTemplate.Triggers>
+    </ControlTemplate></Setter.Value></Setter>
+</Style>
+</UserControl.Resources>
+<Grid Margin="24,16,20,12">
+<Grid>
+<Grid.Style><Style TargetType="Grid"><Style.Triggers><DataTrigger Binding="{Binding DetailOpen}" Value="True"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></Grid.Style>
+<Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+<DockPanel Margin="4,0,6,12">
+    <StackPanel Orientation="Horizontal" DockPanel.Dock="Right" VerticalAlignment="Center">
+        <Button Content="精选" Command="{Binding ResetCommand}" Click="ResetScroll" Padding="13,9"/>
+        <Button Content="高星榜" Command="{Binding RankCommand}" CommandParameter="高星榜" Click="ResetScroll" Padding="13,9" Margin="6,0"/>
+        <Button Content="近期活跃" Command="{Binding RankCommand}" CommandParameter="近期活跃" Click="ResetScroll" Padding="13,9"/>
+        <Button Content="{Binding UpdateNotice}" Command="{Binding CheckUpdatesCommand}" ToolTip="检查已识别软件的正式版，结果在软件管理中查看" Foreground="#8DEACE" Margin="6,0,0,0" Padding="10,9"/>
+        <Button Content="软件管理" Command="{Binding InstalledCommand}" Click="ResetScroll" Margin="6,0,0,0" Padding="13,9"/>
+    </StackPanel>
+    <TextBlock Text="软件商店" FontSize="25" FontWeight="SemiBold"/>
+</DockPanel>
+<DockPanel Grid.Row="1" Margin="3,0,5,7">
+    <Grid DockPanel.Dock="Right" Width="200" VerticalAlignment="Top">
+        <TextBox x:Name="LocalQuery" Text="{Binding Query,UpdateSourceTrigger=PropertyChanged}" TextChanged="ResetScroll" Padding="10,6" AutomationProperties.Name="搜索精选软件"/>
+        <TextBlock Margin="12,0" VerticalAlignment="Center" IsHitTestVisible="False" Text="搜索精选名称或用途" Foreground="#AABDCE">
+            <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers><DataTrigger Binding="{Binding Query}" Value=""><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers></Style></TextBlock.Style>
+        </TextBlock>
+    </Grid>
+    <ListBox Style="{StaticResource Chips}" ItemsSource="{Binding Categories}" SelectedItem="{Binding Category}" SelectionChanged="ResetScroll"/>
+</DockPanel>
+<ScrollViewer x:Name="HomeScroll" Grid.Row="2" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+<StackPanel Margin="0,0,5,0">
+<DockPanel Margin="5,0,5,6">
+    <Button DockPanel.Dock="Right" Content="停止检查" Padding="7,3" Command="{Binding CheckUpdatesCancelCommand}" Visibility="{Binding CheckUpdatesCommand.IsRunning,Converter={StaticResource BoolVisibility}}"/>
+    <TextBlock Text="{Binding CheckStatus}" Foreground="#9AE6C6" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+</DockPanel>
+<Grid x:Name="Banner" Height="196" Margin="5,0,5,14" Visibility="{Binding BrowsingCatalog,Converter={StaticResource BoolVisibility}}">
+    <Border CornerRadius="16">
+        <Border.Background><ImageBrush ImageSource="{Binding Hero.Media.Preview}" AlignmentX="Right" AlignmentY="Center" Stretch="UniformToFill" Viewport=".39,0,.61,1"/></Border.Background>
+    </Border>
+    <Border CornerRadius="16">
+        <Border.Background><LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+            <GradientStop Color="#122E41" Offset="0"/><GradientStop Color="#143A50" Offset=".39"/>
+            <GradientStop Color="#DE14364B" Offset=".44"/><GradientStop Color="#14173245" Offset=".75"/>
+        </LinearGradientBrush></Border.Background>
+    </Border>
+    <Grid Margin="23,16">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="53*"/><ColumnDefinition Width="47*"/></Grid.ColumnDefinitions>
+        <StackPanel VerticalAlignment="Center">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="{Binding Topic}" Foreground="#83F2CF" FontWeight="SemiBold"/>
+                <TextBlock Text="   /   " Foreground="#6E9BAF"/>
+                <TextBlock Text="{Binding Hero.Category}" Foreground="#C5DDEC"/>
+            </StackPanel>
+            <TextBlock Text="{Binding Hero.Name}" FontSize="29" FontWeight="Bold" Margin="0,6,0,3" TextTrimming="CharacterEllipsis"/>
+            <TextBlock Text="{Binding Hero.Description}" Foreground="#D2E5F0" FontSize="14" TextTrimming="CharacterEllipsis"/>
+            <WrapPanel Margin="0,17,0,0">
+                <Button Style="{StaticResource Primary}" Content="查看详情   ›" Command="{Binding SelectPickCommand}" Click="OpenDetail" Padding="17,9"/>
+                <Button Content="获取正式版" Command="{Binding AcquireCommand}" CommandParameter="{Binding Hero}" Click="OpenDetail" Margin="8,0" Padding="14,9"/>
+            </WrapPanel>
+        </StackPanel>
+        <Border Grid.Column="1" HorizontalAlignment="Right" VerticalAlignment="Bottom" Background="#EB101C2C" Padding="9,4" CornerRadius="11">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="{Binding SlideLabel}" VerticalAlignment="Center" Margin="3,0,9,0"/>
+                <Button Content="‹" AutomationProperties.Name="上一款" Command="{Binding PreviousPickCommand}" Padding="10,2" FontSize="17"/>
+                <Button x:Name="RotationSwitch" Content="{Binding RotationLabel}" Command="{Binding ToggleRotationCommand}" Padding="8,4" Margin="4,0"/>
+                <Button Content="›" AutomationProperties.Name="下一款" Command="{Binding NextPickCommand}" Padding="10,2" FontSize="17"/>
+            </StackPanel>
+        </Border>
+        <Border Grid.Column="1" VerticalAlignment="Top" HorizontalAlignment="Right" Background="#CC101C2C" CornerRadius="6" Padding="8,4" Visibility="{Binding Hero.Media.LinuxPreview,Converter={StaticResource BoolVisibility}}">
+            <TextBlock Text="Linux 版预览" FontSize="11"/>
+        </Border>
+    </Grid>
+</Grid>
+        <Border Background="#193848" CornerRadius="14" Padding="12" Margin="0,0,0,10" Visibility="{Binding InstalledOnly,Converter={StaticResource BoolVisibility}}">
+            <StackPanel>
+                <CheckBox Foreground="#A1EAD4" Content="启动时检查已安装软件的更新" IsChecked="{Binding AutoCheck}" Margin="6,2,0,9"/>
+                <UniformGrid Columns="4">
+                    <Button Content="下载队列" Command="{Binding ManageCommand}" CommandParameter="downloads" Margin="2" Padding="6,5"/>
+                    <Button Content="安装记录" Command="{Binding ManageCommand}" CommandParameter="install" Margin="2" Padding="6,5"/>
+                    <Button Content="本地项目" Command="{Binding ManageCommand}" CommandParameter="library" Margin="2" Padding="6,5"/>
+                    <Button Content="更新管理" Command="{Binding ManageCommand}" CommandParameter="updates" Margin="2" Padding="6,5"/>
+                </UniformGrid>
+                <TextBlock Text="{Binding Downloads.Summary}" TextWrapping="Wrap" Foreground="#A1D8D5" FontSize="11" Margin="3,7,3,0"/>
+            </StackPanel>
+        </Border>
+
+<DockPanel Margin="5,0,5,6">
+    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Visibility="{Binding BrowsingCatalog,Converter={StaticResource BoolVisibility}}">
+        <TextBlock Foreground="#91CBBE" Text="{Binding Preference}" VerticalAlignment="Center" Margin="0,0,8,0"/>
+        <Button Content="设为首页偏好" ToolTip="优先展示当前分类，选择全部可恢复默认排序" Command="{Binding PreferCategoryCommand}" Padding="9,4"/>
+    </StackPanel>
+    <Button DockPanel.Dock="Right" Content="取消查询" Padding="10,5" Command="{Binding CancelCommand}" Visibility="{Binding IsBusy,Converter={StaticResource BoolVisibility}}"/>
+    <TextBlock Text="{Binding Heading}" FontSize="19" FontWeight="SemiBold" Margin="0,0,14,0"/>
+    <TextBlock Text="{Binding ListStatus}" Foreground="#A8C6DA" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+</DockPanel>
+<ProgressBar Height="3" IsIndeterminate="True" Visibility="{Binding IsBusy,Converter={StaticResource BoolVisibility}}"/>
+<TextBlock Text="{Binding Message}" TextWrapping="Wrap" Foreground="#FFCC88" Margin="5,0">
+<TextBlock.Style><Style TargetType="TextBlock"><Style.Triggers><DataTrigger Binding="{Binding Message}" Value=""><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></TextBlock.Style>
+</TextBlock>
+<ItemsControl ItemsSource="{Binding Entries}" AutomationProperties.Name="软件卡片">
+    <ItemsControl.ItemsPanel><ItemsPanelTemplate><UniformGrid Columns="3" SizeChanged="ResizeCards"/></ItemsPanelTemplate></ItemsControl.ItemsPanel>
+    <ItemsControl.ItemTemplate><DataTemplate>
+        <Border CornerRadius="13" BorderThickness="1" Margin="5" Height="119">
+            <Border.Style><Style TargetType="Border">
+                <Setter Property="Background" Value="#182537"/><Setter Property="BorderBrush" Value="#27394F"/>
+                <Style.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="#203348"/><Setter Property="BorderBrush" Value="#478B91"/></Trigger></Style.Triggers>
+            </Style></Border.Style>
+            <Grid>
+                <Button Command="{Binding DataContext.ViewDetailsCommand,RelativeSource={RelativeSource AncestorType=ItemsControl}}" CommandParameter="{Binding}" Click="OpenDetail" AutomationProperties.Name="{Binding Name}" ToolTip="{Binding Description}">
+                    <Button.Template><ControlTemplate TargetType="Button"><Border Background="Transparent" Padding="14,13"><ContentPresenter/></Border></ControlTemplate></Button.Template>
+                    <Grid>
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="59"/><ColumnDefinition/></Grid.ColumnDefinitions>
+                        <ContentControl VerticalAlignment="Top" HorizontalAlignment="Left" Content="{Binding}" ContentTemplate="{StaticResource AppIcon}" Width="46" Height="46"/>
+                        <StackPanel Grid.Column="1">
+                            <TextBlock Text="{Binding DisplayName}" FontSize="16" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                            <TextBlock Text="{Binding Description}" Foreground="#B4C7DE" TextTrimming="CharacterEllipsis" Margin="0,6,0,0"/>
+                        </StackPanel>
+                        <TextBlock Grid.ColumnSpan="2" Text="{Binding Badge}" Foreground="{Binding Accent}" VerticalAlignment="Bottom" FontSize="12" Margin="0,0,0,5"/>
+                    </Grid>
+                </Button>
+                <Button HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,12,10" Padding="13,5" Foreground="#91EBD5" Background="#204144" Content="{Binding AcquireLabel}" Command="{Binding DataContext.AcquireCommand,RelativeSource={RelativeSource AncestorType=ItemsControl}}" CommandParameter="{Binding}" Click="OpenDetail"/>
+            </Grid>
+        </Border>
+    </DataTemplate></ItemsControl.ItemTemplate>
+</ItemsControl>
+</StackPanel>
+</ScrollViewer>
+</Grid>
+<DockPanel Visibility="{Binding DetailOpen,Converter={StaticResource BoolVisibility}}">
+    <DockPanel DockPanel.Dock="Top" Margin="0,0,0,12">
+        <Button IsVisibleChanged="FocusBack" Content="‹   返回商店" Command="{Binding BackToStoreCommand}" Padding="15,8" ToolTip="Esc"/>
+        <TextBlock Text="{Binding Device}" DockPanel.Dock="Right" Foreground="#94EAD1" VerticalAlignment="Center"/>
+        <TextBlock Text="{Binding Heading}" Foreground="#AAC0D7" VerticalAlignment="Center" Margin="14,0"/>
+    </DockPanel>
+<Border CornerRadius="16" Background="#162336" BorderBrush="#293D53" BorderThickness="1">
+<Grid>
+<StackPanel Margin="24" VerticalAlignment="Center">
+    <StackPanel.Style><Style TargetType="StackPanel"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers>
+        <DataTrigger Binding="{Binding Selected}" Value="{x:Null}"><Setter Property="Visibility" Value="Visible"/></DataTrigger>
+    </Style.Triggers></Style></StackPanel.Style>
+    <TextBlock Text="未找到匹配的软件" FontSize="21" FontWeight="SemiBold"/>
+    <TextBlock Text="{Binding ListStatus}" TextWrapping="Wrap" Foreground="#A8C6DA" Margin="0,10"/>
+    <TextBlock Text="{Binding Message}" TextWrapping="Wrap" Foreground="#FFCC88"/>
+    <Button HorizontalAlignment="Left" Command="{Binding ResetCommand}" Content="查看全部精选"/>
+</StackPanel>
+<DockPanel>
+    <DockPanel.Style><Style TargetType="DockPanel"><Style.Triggers>
+        <DataTrigger Binding="{Binding Selected}" Value="{x:Null}"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger>
+    </Style.Triggers></Style></DockPanel.Style>
+    <Border DockPanel.Dock="Top" Padding="20,18,20,14" CornerRadius="16,16,0,0">
+        <Border.Background><LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#1C3944" Offset="0"/><GradientStop Color="#1E3047" Offset=".62"/><GradientStop Color="#19283C" Offset="1"/>
+        </LinearGradientBrush></Border.Background>
+        <StackPanel>
+            <DockPanel>
+                <ContentControl Content="{Binding Selected}" ContentTemplate="{StaticResource AppIcon}" Width="62" Height="62" Margin="0,0,15,0"/>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock Text="{Binding Selected.Name,FallbackValue=请选择软件,TargetNullValue=请选择软件}" FontSize="23" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                    <TextBlock Text="{Binding Selected.Repo}" FontSize="13" Foreground="#BED2E6" Margin="0,3,0,0" TextTrimming="CharacterEllipsis"/>
+                </StackPanel>
+            </DockPanel>
+            <WrapPanel Margin="0,12,0,0">
+                <Button Content="{Binding Selected.AcquireLabel,TargetNullValue=获取正式版}" Style="{StaticResource Primary}" Click="ScrollTop" Command="{Binding InspectCommand}" Margin="0,0,7,4"/>
+                <Button Content="{Binding PinLabel}" Command="{Binding TogglePinCommand}" Margin="0,0,7,4"/>
+                <Button Content="收藏" Command="{Binding FavoriteCommand}" Margin="0,0,7,4"/>
+                <Button Content="仓库详情" Command="{Binding OpenCommand}" Margin="0,0,7,4"/>
+                <Button Content="发布页 ↗" Command="{Binding ReleasePageCommand}" Margin="0,0,0,4"/>
+            </WrapPanel>
+            <ProgressBar Height="3" Margin="0,4,0,0" IsIndeterminate="True" Visibility="{Binding IsBusy,Converter={StaticResource BoolVisibility}}"/>
+        </StackPanel>
+    </Border>
+    <ScrollViewer x:Name="DetailScroll" VerticalScrollBarVisibility="Auto">
+    <StackPanel Margin="20,12,16,18">
+        <StackPanel.Resources>
+            <Style TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}"><Style.Triggers>
+                <Trigger Property="Text" Value=""><Setter Property="Visibility" Value="Collapsed"/></Trigger>
+            </Style.Triggers></Style>
+        </StackPanel.Resources>
+        <WrapPanel Visibility="{Binding Selected.SystemManaged,FallbackValue=Collapsed,Converter={StaticResource BoolVisibility}}">
+        <Button Content="一键下载更新" Command="{Binding QuickUpdateCommand}" ToolTip="仅下载唯一匹配且带 SHA-256 的新版安装包，安装仍需确认" Margin="0,0,8,8"/>
+        <Button Content="管理卸载  ↗" Click="ManageApps" Visibility="{Binding Selected.SystemManaged,FallbackValue=Collapsed,Converter={StaticResource BoolVisibility}}" HorizontalAlignment="Left" ToolTip="打开 Windows 已安装的应用，在系统设置中确认卸载" Margin="0,0,0,8"/>
+        </WrapPanel>
+        <TextBlock Text="{Binding Selected.InstallLabel}" Foreground="#7FE3C4" FontWeight="SemiBold"/>
+        <TextBlock Text="{Binding Selected.UpdateLabel}" Foreground="#FFDC97"/>
+        <TextBlock Text="{Binding Comparison}" Foreground="#7FE3C4" FontWeight="SemiBold"/>
+        <Button Content="取消查询" Command="{Binding CancelCommand}" Visibility="{Binding IsBusy,Converter={StaticResource BoolVisibility}}"/>
+        <TextBlock Text="{Binding Message}" TextWrapping="Wrap" Foreground="#FFD58D"/>
+        <StackPanel>
+            <StackPanel.Style><Style TargetType="StackPanel"><Style.Triggers><DataTrigger Binding="{Binding Version}" Value=""><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></StackPanel.Style>
+            <TextBlock Text="{Binding Version}" FontSize="17" FontWeight="SemiBold" Margin="0,7,0,3" TextWrapping="Wrap"/>
+            <TextBlock Text="{Binding Origin}" Foreground="#84D9C3" Margin="0,0,0,8" TextWrapping="Wrap"/>
+            <ListBox Style="{StaticResource Chips}" ItemsSource="{Binding Formats}" SelectedItem="{Binding Format}"/>
+            <ListBox ItemsSource="{Binding Packages}" SelectedItem="{Binding Choice}" MaxHeight="127" ItemContainerStyle="{StaticResource Card}" Background="Transparent" BorderThickness="0" ScrollViewer.HorizontalScrollBarVisibility="Disabled" AutomationProperties.Name="正式版附件">
+                <ListBox.ItemTemplate><DataTemplate><StackPanel>
+                    <TextBlock Text="{Binding Label}" TextWrapping="Wrap" ToolTip="{Binding Asset.DownloadUrl}"/>
+                    <TextBlock Text="{Binding Detail}" Foreground="#AFC6E5" FontSize="12" Margin="0,5,0,0" TextWrapping="Wrap"/>
+                </StackPanel></DataTemplate></ListBox.ItemTemplate>
+            </ListBox>
+            <Grid Margin="0,7,0,7"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+            <TextBox Text="{Binding Downloads.DownloadDirectory,UpdateSourceTrigger=PropertyChanged}" ToolTip="下载目录" AutomationProperties.Name="商店下载目录" Margin="0,0,8,0"/>
+            <Button Grid.Column="2" Content="下载并安装" Style="{StaticResource Primary}" Margin="7,0,0,0"
+                Visibility="{Binding CanInstallChoice,Converter={StaticResource BoolVisibility}}"
+                Command="{Binding DataContext.DownloadAndInstallCommand,RelativeSource={RelativeSource AncestorType=Window}}"
+                ToolTip="下载完成后检查摘要与安装包，再由你确认。离开下载页将停止自动跟进。"/>
+            <Button Grid.Column="1" Content="{Binding DownloadLabel}" Command="{Binding DownloadCommand}">
+                <Button.Style><Style TargetType="Button" BasedOn="{StaticResource Primary}"><Style.Triggers>
+                    <DataTrigger Binding="{Binding Choice}" Value="{x:Null}"><Setter Property="IsEnabled" Value="False"/></DataTrigger>
+                </Style.Triggers></Style></Button.Style>
+            </Button></Grid>
+            <TextBlock Text="可在底部进度条暂停、继续或审阅安装。确认前不会执行或解压。" TextWrapping="Wrap" Foreground="#A6BBD2"/>
+            <Expander Header="版本说明" Foreground="#BDD6F2" Margin="0,9,0,8">
+                <Expander.Style><Style TargetType="Expander"><Style.Triggers><DataTrigger Binding="{Binding Notes}" Value=""><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></Expander.Style>
+                <TextBlock Text="{Binding Notes}" TextWrapping="Wrap" Margin="0,8,0,8"/>
+            </Expander>
+        </StackPanel>
+        <Grid Margin="0,16,0,8">
+            <Grid.ColumnDefinitions><ColumnDefinition Width="3*"/><ColumnDefinition Width="2*"/></Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="1" Margin="22,0,0,0">
+                <TextBlock Text="关于软件" FontSize="16" FontWeight="SemiBold"/>
+        <TextBlock Text="{Binding Selected.Description}" FontSize="16" FontWeight="SemiBold" Margin="0,15,0,5" TextWrapping="Wrap"/>
+        <TextBlock Text="{Binding Selected.Media.Introduction}" Foreground="#BCCEE1" TextWrapping="Wrap" LineHeight="22"/>
+                <TextBlock Text="{Binding Selected.Repo}" TextWrapping="Wrap" Foreground="#8DCAC6" Margin="0,14,0,6"/>
+                <TextBlock Text="{Binding Selected.Badge}" Foreground="#98BBD7"/>
+            </StackPanel>
+        <StackPanel>
+            <StackPanel.Style><Style TargetType="StackPanel"><Style.Triggers><DataTrigger Binding="{Binding Preview}" Value="{x:Null}"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></StackPanel.Style>
+            <DockPanel Margin="0,0,0,9">
+                <Button DockPanel.Dock="Right" Content="下一张  ›" Padding="10,5" Command="{Binding SwitchImageCommand}" Visibility="{Binding CanSwitch,Converter={StaticResource BoolVisibility}}"/>
+                <TextBlock Text="{Binding Selected.Media.PreviewTitle}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/>
+            </DockPanel>
+            <Button Click="PreviewClick" Background="#0C1626" ToolTip="点击放大截图" Padding="0" AutomationProperties.Name="放大软件截图">
+                <Button.Template><ControlTemplate TargetType="Button"><Border CornerRadius="12" Background="{TemplateBinding Background}" Padding="6"><ContentPresenter/></Border></ControlTemplate></Button.Template>
+                <Image Source="{Binding Preview}" Height="246" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+            </Button>
+        </StackPanel>
+        <Border Background="#112032" CornerRadius="12" Padding="16">
+            <Border.Style><Style TargetType="Border"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers>
+                <DataTrigger Binding="{Binding Preview}" Value="{x:Null}"><Setter Property="Visibility" Value="Visible"/></DataTrigger>
+            </Style.Triggers></Style></Border.Style>
+            <TextBlock Text="该仓库暂无精选预览，可打开仓库详情阅读 README。" TextWrapping="Wrap"/>
+        </Border>
+        </Grid>
+        <WrapPanel Margin="0,14,0,4"><Button Content="从公开网页读取附件" Click="ScrollTop" Command="{Binding PublicPageCommand}"/></WrapPanel>
+        <TextBlock Text="API 限流时会自动尝试公开发布页。网页结果缓存 5 分钟，仅提供带摘要的附件。截图可能与当前版本不同。" Foreground="#9EB3CB" TextWrapping="Wrap" LineHeight="19" Margin="0,7,0,8"/>
+        <TextBox IsReadOnly="True" Text="{Binding Selected.ReleaseUrl,Mode=OneWay}" TextWrapping="Wrap" AutomationProperties.Name="发布页地址"/>
+    </StackPanel></ScrollViewer>
+</DockPanel></Grid></Border>
+</DockPanel></Grid></UserControl>

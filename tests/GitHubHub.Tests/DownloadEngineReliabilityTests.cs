@@ -13,6 +13,97 @@ public sealed class DownloadEngineReliabilityTests
     private static readonly byte[] Body = Enumerable.Range(0, 10000).Select(x => (byte)(x % 251)).ToArray();
     private static HttpClient Client() => new(new SocketsHttpHandler { AllowAutoRedirect = false }) { Timeout = Timeout.InfiniteTimeSpan };
     private static Task Ignore(TransferProgress _) => Task.CompletedTask;
+    [Fact]
+    public async Task ImpossibleSpaceRequirementLeavesExistingPrefixIntact()
+    {
+        await using var f = new DownloadFixture();
+        var r = new TransferRequest("https://github.com/o/r/releases/download/v1/a", Path.Combine(f.Paths.DataDirectory, "full"), long.MaxValue, null, null);
+        await HttpDownloadTransferTests.PrefixAsync(r, Body, "\"v1\"");
+        using var client = new HttpClient(new Handler(_ =>
+        {
+            var response = Ok([]);
+            response.Content.Headers.ContentLength = long.MaxValue;
+            return response;
+        }));
+        var transfer = new HttpDownloadTransfer(client);
+        var error = await Assert.ThrowsAsync<IOException>(() => transfer.DownloadAsync(r, Ignore, default));
+        Assert.Equal(unchecked((int)0x80070070), error.HResult);
+        Assert.Equal(Body.Length, (await transfer.RecoverAsync(r, default)).Bytes);
+        Assert.Equal(Body, await File.ReadAllBytesAsync(DownloadArtifacts.Part(r.TargetPath)));
+        Assert.False(File.Exists(r.TargetPath));
+    }
+
+    [Theory]
+    [InlineData(true, false)]
+    [InlineData(false, false)]
+    [InlineData(true, true)]
+    public async Task CrashTailRequiresMatchingServerValidatorAndPrefix(bool matches, bool editDuringRequest)
+    {
+        await using var f = new DownloadFixture();
+        var r = new TransferRequest("https://github.com/o/r/releases/download/v1/a", Path.Combine(f.Paths.DataDirectory, "tail"), Body.Length, null, null);
+        await HttpDownloadTransferTests.PrefixAsync(r, Body[..128], "\"v1\"");
+        var part = DownloadArtifacts.Part(r.TargetPath);
+        await File.AppendAllTextAsync(part, "unconfirmed");
+        var before = await File.ReadAllBytesAsync(part);
+        using var client = new HttpClient(new Handler(message =>
+        {
+            Assert.Equal(128L, message.Headers.Range!.Ranges.Single().From);
+            if (editDuringRequest)
+            {
+                before[1] ^= 0xff;
+                File.WriteAllBytes(part, before);
+            }
+            var response = new HttpResponseMessage(HttpStatusCode.PartialContent) { Content = new ByteArrayContent(Body[128..]) };
+            response.Headers.ETag = new(matches ? "\"v1\"" : "\"v2\"");
+            response.Content.Headers.ContentRange = new(128, Body.Length - 1, Body.Length);
+            return response;
+        }));
+        var transfer = new HttpDownloadTransfer(client);
+        Assert.Equal(128, (await transfer.RecoverAsync(r, default)).Bytes);
+        Assert.Equal(before, await File.ReadAllBytesAsync(part));
+        if (!matches || editDuringRequest)
+        {
+            if (editDuringRequest)
+                await Assert.ThrowsAsync<IOException>(() => transfer.DownloadAsync(r, Ignore, default));
+            else
+                await Assert.ThrowsAsync<InvalidDataException>(() => transfer.DownloadAsync(r, Ignore, default));
+            Assert.Equal(before, await File.ReadAllBytesAsync(part));
+            Assert.False(File.Exists(r.TargetPath));
+            return;
+        }
+        await transfer.DownloadAsync(r, Ignore, default);
+        Assert.Equal(Body, await File.ReadAllBytesAsync(r.TargetPath));
+    }
+
+    [Theory]
+    [InlineData("space")]
+    [InlineData("write")]
+    [InlineData("lock")]
+    public async Task StorageProblemIsActionableAndManualResumeSucceeds(string fault)
+    {
+        await using var f = new DownloadFixture();
+        await f.MigrateAsync();
+        var target = Path.Combine(f.Storage.DefaultDirectory, "asset.bin");
+        Directory.CreateDirectory(f.Storage.DefaultDirectory);
+        using var client = new HttpClient(new Handler(_ => Ok(Body)));
+        var io = new FaultIo(fault);
+        var queue = f.CreateQueue(new HttpDownloadTransfer(client, io));
+        try
+        {
+            await queue.EnqueueAsync([DownloadFixture.Asset(size: Body.Length)], f.Storage.DefaultDirectory);
+            var failed = await DownloadFixture.WaitAsync(queue, s => s.Tasks.Any(t => t.Status == DownloadStatus.Failed));
+            var item = Assert.Single(failed.Tasks);
+            Assert.Contains(fault == "lock" ? "占用" : "释放", item.Error);
+            Assert.Equal(item.Error, Assert.Single(failed.History).Error);
+            Assert.False(File.Exists(target));
+        }
+        finally { io.Lock?.Dispose(); }
+        io.Fixed = true;
+        await queue.ResumeAsync((await queue.GetSnapshotAsync()).Tasks.Single().Id);
+        await DownloadFixture.WaitAsync(queue, s => s.Tasks.Single().Status == DownloadStatus.Completed);
+        Assert.Equal(Body, await File.ReadAllBytesAsync(target));
+    }
+
     [Theory]
     [InlineData(true)]
     [InlineData(false)]
@@ -209,12 +300,16 @@ public sealed class DownloadEngineReliabilityTests
     }
     private sealed class FaultIo(string fault) : IDownloadFileIo
     {
+        public FileStream? Lock { get; private set; }
+        public bool Fixed { get; set; }
         private readonly DownloadFileIo actual = new();
-        public Task EnsureSpaceAsync(string path,long? remaining,CancellationToken token) => fault=="space" ? Task.FromException(new IOException("磁盘空间不足",unchecked((int)0x80070070))) : actual.EnsureSpaceAsync(path,remaining,token);
+        public Task EnsureSpaceAsync(string path,long? remaining,CancellationToken token) => !Fixed && fault=="space" ? Task.FromException(new IOException("磁盘空间不足",unchecked((int)0x80070070))) : actual.EnsureSpaceAsync(path,remaining,token);
         public async Task<Stream> OpenWriteAsync(string path,bool append,CancellationToken token)
         {
+            if (!Fixed && fault == "lock") Lock = File.Open(path, FileMode.CreateNew, FileAccess.Write, FileShare.None);
             if (fault=="permission") throw new UnauthorizedAccessException("测试写权限不足");
             var inner=await actual.OpenWriteAsync(path,append,token);
+            if (Fixed) return inner;
             return fault is "write" or "corrupt" ? new FaultStream(inner,fault) : inner;
         }
     }

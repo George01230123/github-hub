@@ -1,0 +1,53 @@
+plugins { id 'com.android.application' version '8.8.2' }
+
+def generated = layout.buildDirectory.dir('generated/hub')
+def rules = file('../src/GitHubHub.Core/Distribution/ApkRules.cs')
+tasks.register('generateHubRules') {
+    inputs.file rules
+    outputs.dir generated
+    doLast {
+        def source = rules.getText('UTF-8').split('// shared-start')[1].split('// shared-end')[0]
+        def output = generated.get().file('ApkRules.java').asFile
+        output.parentFile.mkdirs()
+        output.setText('''package io.github.george01230123.githubhub;
+import java.util.Locale;
+final class ApkRules {
+    private static boolean Has(String tokens,String pattern) {
+        return java.util.regex.Pattern.compile("(^| )("+pattern+")( |$)").matcher(tokens).find();
+    }
+    private static boolean Same(String a,String b) { return a.equals(b); }
+    private static String Normalize(String f) {
+        return f.toLowerCase(Locale.ROOT).replace("x86_64","x64").replace("x86-64","x64")
+            .replace("arm64-v8a","arm64").replace("armeabi-v7a","arm").replaceAll("[^a-z0-9]+"," ");
+    }
+''' + source.replaceAll(/\bbool\b/,'boolean').replaceAll(/\bstring\b/,'String') + '}', 'UTF-8')
+    }
+}
+android {
+    namespace 'io.github.george01230123.githubhub'
+    compileSdk 35
+    testBuildType 'release'
+    defaultConfig {
+        applicationId 'io.github.george01230123.githubhub'
+        testInstrumentationRunner 'io.github.george01230123.githubhub.StoreSmoke'
+        minSdk 26
+        targetSdk 35
+        versionCode = (project.findProperty('hubCode') ?: '1350').toInteger()
+        versionName = project.findProperty('hubVersion') ?: '0.13.5'
+    }
+    sourceSets.main.java.srcDir generated
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+tasks.named('preBuild').configure { dependsOn 'generateHubRules' }
+dependencies {
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'org.jsoup:jsoup:1.22.1'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20250107'
+}
+
+
+

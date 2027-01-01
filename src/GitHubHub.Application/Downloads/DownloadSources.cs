@@ -61,6 +61,14 @@ public static class DownloadSourceRules
     }
     public static DownloadSource Release(ReleaseAssetInfo asset)
     {
+        if (asset.PublicPage)
+        {
+            var digest = Hash(asset.Digest) ?? throw new ArgumentException("公开附件缺少 SHA-256。");
+            var source = new DownloadSource(DownloadKind.ReleaseAsset, asset.DownloadUrl, asset.DownloadUrl,
+                asset.Name, asset.Size > 0 ? asset.Size : null, ExpectedSha256: digest, HashSource: "GitHub public release");
+            Validate(source);
+            return source;
+        }
         if (asset.Id <= 0 || asset.Size < 0 || !Uri.TryCreate(asset.DownloadUrl, UriKind.Absolute, out var uri)
             || uri.Scheme != "https" || uri.Host != "github.com" || !uri.IsDefaultPort || uri.UserInfo.Length != 0 || uri.Fragment.Length != 0)
             throw new ArgumentException("无效的 GitHub Release 资源。");
@@ -76,6 +84,16 @@ public static class DownloadSourceRules
         Hash(source.ExpectedSha256);
         if (!Uri.TryCreate(source.RequestUrl, UriKind.Absolute, out var uri) || uri.Scheme != "https" || !uri.IsDefaultPort || uri.UserInfo.Length != 0 || uri.Fragment.Length != 0)
             throw new ArgumentException("只接受用户选择的 GitHub HTTPS 下载源。");
+        if (source.Kind == DownloadKind.ReleaseAsset && uri.Host == "github.com")
+        {
+            var parts = uri.AbsolutePath.Split('/');
+            if (source.SourceUrl != source.RequestUrl || uri.Query.Length != 0 || parts.Length != 7 ||
+                parts[3] != "releases" || parts[4] != "download" || parts.Skip(1).Any(string.IsNullOrEmpty) ||
+                Uri.UnescapeDataString(parts[^1]) != source.FileName || source.FileName.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0 ||
+                source.FileName is "." or ".." || Hash(source.ExpectedSha256) is null || source.HashSource != "GitHub public release")
+                throw new ArgumentException("公开发布附件地址、名称或摘要无效。");
+            return;
+        }
         if (source.Kind == DownloadKind.GitClone)
         {
             if (uri.Host != "github.com" || !uri.AbsolutePath.EndsWith(".git", StringComparison.OrdinalIgnoreCase)) throw new ArgumentException("无效的 GitHub Clone 来源。");

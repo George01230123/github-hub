@@ -9,7 +9,12 @@ public sealed record RepositoryDetails(
     int OpenIssues, int Subscribers, DateTimeOffset CreatedAt, DateTimeOffset? PushedAt,
     long SizeKb, string CloneUrl, IReadOnlyList<string> Topics);
 
-public sealed record ReleaseAssetInfo(long Id, string Name, long Size, string DownloadUrl, int DownloadCount, string? Digest = null);
+public sealed record ReleaseAssetInfo(long Id, string Name, long Size, string DownloadUrl, int DownloadCount, string? Digest = null, bool PublicPage = false);
+
+public interface IPublicReleaseReader
+{
+    Task<ReleaseInfo> ReadAsync(string repository, CancellationToken token);
+}
 public sealed record ReleaseInfo(
     long Id, string Name, string TagName, string Body, bool IsPrerelease, bool IsDraft,
     DateTimeOffset? PublishedAt, string HtmlUrl, IReadOnlyList<ReleaseAssetInfo> Assets)
@@ -32,4 +37,9 @@ public sealed class GitHubApiException(
     public GitHubErrorKind Kind { get; } = kind;
     public int? StatusCode { get; } = statusCode;
     public DateTimeOffset? RetryAtUtc { get; } = retryAtUtc;
+}
+
+public interface IInstalledCatalog
+{
+    Task<IReadOnlyDictionary<string,string>> ReadAsync(CancellationToken token);
 }

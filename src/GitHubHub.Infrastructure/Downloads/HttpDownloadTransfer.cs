@@ -32,9 +32,32 @@ public sealed class HttpDownloadTransfer : IDownloadTransfer
         }
         var part = DownloadArtifacts.Part(final);
         var length = File.Exists(part) ? new FileInfo(part).Length : 0;
-        var valid = receipt?.SourceKey == DownloadArtifacts.Key(request) && receipt.Length == length && File.Exists(part)
-            && (await DownloadArtifacts.HashAsync(part, token)).Equals(receipt.Sha256, StringComparison.OrdinalIgnoreCase);
-        return new(false, valid ? length : 0, Detail: valid ? "检查点与本地临时文件 SHA256 匹配。" : "临时文件无匹配检查点；启动时不信任旧断点，恢复将从头下载。");
+        if (receipt?.SourceKey == DownloadArtifacts.Key(request) && receipt.Length > 0 && receipt.Length <= length
+            && (!receipt.Ready || receipt.Length == length))
+        {
+            await using var input = File.OpenRead(part);
+            using var hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
+            if (await MatchesPrefixAsync(input, receipt, hash, token))
+                return new(false, receipt.Length, Detail: length > receipt.Length
+                    ? $"已校验前 {receipt.Length:N0} 字节，断点之后的数据将在恢复时重新下载。"
+                    : "检查点与本地临时文件 SHA256 匹配。");
+        }
+        return new(false, 0, Detail: "临时文件无匹配检查点，恢复将从头下载。");
+    }
+
+    private static async Task<bool> MatchesPrefixAsync(Stream stream, FileCheckpoint checkpoint, IncrementalHash hash, CancellationToken token)
+    {
+        stream.Position = 0;
+        var buffer = new byte[65536];
+        var remaining = checkpoint.Length;
+        while (remaining > 0)
+        {
+            var read = await stream.ReadAsync(buffer.AsMemory(0, (int)Math.Min(buffer.Length, remaining)), token);
+            if (read == 0) return false;
+            hash.AppendData(buffer, 0, read);
+            remaining -= read;
+        }
+        return Convert.ToHexString(hash.GetCurrentHash()).Equals(checkpoint.Sha256, StringComparison.OrdinalIgnoreCase);
     }
     public Task ResetAsync(TransferRequest request, CancellationToken token) => Task.Run(() =>
     {
@@ -110,14 +133,16 @@ public sealed class HttpDownloadTransfer : IDownloadTransfer
             if (request.ExpectedBytes.HasValue && total.HasValue && total != request.ExpectedBytes) throw new InvalidDataException("文件大小与所选来源元数据不符。");
             await files.EnsureSpaceAsync(request.TargetPath, total.HasValue ? total - offset : null, cancellationToken);
             using var hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
+            await using var output = await files.OpenWriteAsync(partial, offset > 0, cancellationToken);
             if (offset > 0)
             {
-                await using var prefix = File.OpenRead(partial);
-                var buffer = new byte[65536]; int read;
-                while ((read = await prefix.ReadAsync(buffer, cancellationToken)) > 0) hash.AppendData(buffer, 0, read);
+                // Recheck under the exclusive handle before discarding an uncheckpointed crash tail.
+                if (checkpoint!.Length != offset || checkpoint.SourceKey != DownloadArtifacts.Key(request)
+                    || !await MatchesPrefixAsync(output, checkpoint, hash, cancellationToken))
+                    throw new IOException("临时文件在续传前发生变化，请重新检查后重试。");
+                cancellationToken.ThrowIfCancellationRequested();
+                if (output.Length > offset) output.SetLength(offset);
             }
-            await using var output = await files.OpenWriteAsync(partial, offset > 0, cancellationToken);
-            if (offset > 0 && output.Length != offset) throw new IOException("临时文件长度变化，请从头重试。");
             var supportsRange = response.StatusCode == HttpStatusCode.PartialContent || response.Headers.AcceptRanges.Contains("bytes", StringComparer.OrdinalIgnoreCase);
             var received = offset; var clock = Stopwatch.StartNew(); var sampleAt = clock.Elapsed; var sampleBytes = received;
             async Task CheckpointAsync(bool ready = false, string? verification = null)
@@ -139,7 +164,7 @@ public sealed class HttpDownloadTransfer : IDownloadTransfer
                     idle.CancelAfter(TimeSpan.FromSeconds(options.IdleTimeoutSeconds));
                     int read;
                     try { read = await input.ReadAsync(buffer, idle.Token); }
-                    catch (IOException ex) { throw new DownloadExecutionException("连接中断，已保留校验检查点。", true, inner: ex); }
+                    catch (IOException ex) { throw new DownloadExecutionException("连接中断，重试时将重新校验断点。", true, inner: ex); }
                     if (read == 0) break;
                     if (total.HasValue && received + read > total) throw new InvalidDataException("收到的数据超过声明长度。");
                     await output.WriteAsync(buffer.AsMemory(0, read), idle.Token);

@@ -14,7 +14,10 @@ public sealed class InstallationManagementTests
         var id=await InstallationFixtures.CompletedReleaseAsync(f,zip);
         var confirm=new TestInstallConfirmation(false);var execute=new NeverExecuteInstaller();var manager=Manager(f,confirm,execute);
         await manager.InitializeAsync();var package=await manager.InspectAsync(id,default);var target=Path.Combine(f.Paths.DataDirectory,"declined");
-        Assert.Null(await manager.InstallAsync(id,package,target,default));Assert.Equal(1,confirm.Calls);Assert.Equal(0,execute.Calls);
+        var steps=new List<string>();
+        Assert.Null(await manager.InstallAsync(id,package,target,default,steps.Add));
+        Assert.Equal(new[]{"重新检查文件和摘要","等待本次操作授权"},steps);
+        Assert.Equal(1,confirm.Calls);Assert.Equal(0,execute.Calls);
         Assert.False(Directory.Exists(target));Assert.Empty((await manager.LoadAsync()).History);
     }
     [Theory]

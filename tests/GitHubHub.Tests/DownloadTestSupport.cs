@@ -61,7 +61,7 @@ internal sealed class DownloadFixture : IAsyncDisposable
     public DownloadFixture()
     {
         Directory.CreateDirectory(Paths.DataDirectory);
-        Factory = new(new DbContextOptionsBuilder<HubDbContext>().UseSqlite($"Data Source={Paths.DatabasePath};Foreign Keys=True").Options);
+        Factory = new(new DbContextOptionsBuilder<HubDbContext>().UseSqlite($"Data Source={Paths.DatabasePath};Foreign Keys=True;Pooling=False").Options);
         Store = new(Factory); Storage = new(Paths); Lease = new(Paths);
     }
     public async Task MigrateAsync()
@@ -92,7 +92,7 @@ internal sealed class DownloadFixture : IAsyncDisposable
     {
         foreach (var queue in queues) { await queue.StopAsync(); queue.Dispose(); }
         Lease.Dispose();
-        Microsoft.Data.Sqlite.SqliteConnection.ClearAllPools();
+        // Each fixture owns a non-pooled database. Other parallel fixtures may still be active.
         var allowed = Path.GetFullPath(Path.Combine(Path.GetTempPath(), "GitHubHub.Tests")) + Path.DirectorySeparatorChar;
         if (!Path.GetFullPath(Paths.DataDirectory).StartsWith(allowed, StringComparison.OrdinalIgnoreCase)) throw new InvalidOperationException("Unsafe test cleanup path");
         foreach (var file in Directory.EnumerateFiles(Paths.DataDirectory, "*", SearchOption.AllDirectories)) File.SetAttributes(file, FileAttributes.Normal);

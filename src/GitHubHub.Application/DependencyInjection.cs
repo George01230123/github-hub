@@ -26,6 +26,7 @@ public static class DependencyInjection
             .AddSingleton<InstallationViewModel>()
             .AddSingleton<LocalLibraryViewModel>()
             .AddSingleton<DiscoveryViewModel>()
+            .AddSingleton<StoreViewModel>()
             .AddSingleton<RepositoryExplorerViewModel>()
             .AddSingleton<RepositoryBrowserViewModel>()
             .AddSingleton<ApiSettingsViewModel>()

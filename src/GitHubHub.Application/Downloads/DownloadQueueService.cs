@@ -55,11 +55,11 @@ public sealed class DownloadQueueService(
                     try
                     {
                         var r = await Task.Run(() => transfer.RecoverAsync(Request(t), cancellationToken), cancellationToken);
-                        t.DownloadedBytes = r.Bytes; t.Detail = r.Detail ?? "已重新检查文件；点击恢复继续。";
+                        t.Error = null; t.DownloadedBytes = r.Bytes; t.Detail = r.Detail ?? "已重新检查文件；点击恢复继续。";
                         if (r.Completed) { t.Status = DownloadStatus.Completed; t.Sha256 = r.Sha256; t.Verification = r.Verification; }
                     }
-                    catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or DownloadExecutionException)
-                    { t.Error = ex.Message; t.Detail = "恢复检查失败，请检查文件后手动重试。"; }
+                    catch (Exception ex) when (ex is IOException or InvalidDataException or UnauthorizedAccessException or DownloadExecutionException)
+                    { t.Error = DescribeFailure(ex); t.Detail = "恢复检查失败，请检查文件后手动重试。"; }
                     t.UpdatedAtUtc = DateTime.UtcNow;
                     var entry = t.Status == DownloadStatus.Completed && !history.Any(x => x.DownloadTaskId == t.Id && x.Succeeded) ? History(t, true) : null;
                     await store.SaveAsync(t, entry, cancellationToken); if (entry is not null) history.Add(entry);
@@ -257,13 +257,7 @@ public sealed class DownloadQueueService(
             {
                 t.Status = interrupted ? op.Cancelled ? DownloadStatus.Cancelled : DownloadStatus.Paused : DownloadStatus.Failed;
                 t.Detail = interrupted ? "传输已停止，临时数据保留；Git 恢复会重新克隆。" : "下载失败，可手动重试。";
-                t.Error = interrupted ? null : ex switch
-                {
-                    DownloadExecutionException or InvalidDataException or IOException or TimeoutException => ex.Message,
-                    UnauthorizedAccessException => "没有目标目录的写入权限。",
-                    HttpRequestException => "网络连接失败，请检查网络后重试。",
-                    _ => "下载失败，详细信息已记录日志。"
-                };
+                t.Error = interrupted ? null : DescribeFailure(ex);
                 t.UpdatedAtUtc = DateTime.UtcNow;
                 var entry = interrupted && !op.Cancelled ? null : History(t, false);
                 try { await store.SaveAsync(t, entry, CancellationToken.None); if (entry is not null) history.Add(entry); }
@@ -350,4 +344,15 @@ public sealed class DownloadQueueService(
         ++sequence; try { Changed?.Invoke(Snapshot()); } catch (Exception ex) { errors.Report(ex, "下载状态通知"); }
     }
     public void Dispose() { shutdown.Cancel(); GC.SuppressFinalize(this); }
+    private static string DescribeFailure(Exception error) => error switch
+    {
+        IOException { HResult: unchecked((int)0x80070070) or unchecked((int)0x80070027) } =>
+            "磁盘空间不足。请检查下载目录所在磁盘和应用数据盘，释放空间后点击恢复，重新校验断点。",
+        IOException { HResult: unchecked((int)0x80070020) or unchecked((int)0x80070021) } =>
+            "文件被占用。请关闭正在使用下载文件或临时文件的程序，再点击恢复。",
+        DownloadExecutionException or InvalidDataException or IOException or TimeoutException => error.Message,
+        UnauthorizedAccessException => "没有文件访问权限，请检查下载目录的读写权限后再恢复。",
+        HttpRequestException => "网络连接失败，请检查网络后重试。",
+        _ => "下载失败，详细信息已记录日志。"
+    };
 }

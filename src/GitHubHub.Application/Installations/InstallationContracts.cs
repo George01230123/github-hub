@@ -32,7 +32,7 @@ public interface IInstallationManager
     Task<IReadOnlyList<InstallCandidate>> CandidatesAsync(CancellationToken token = default);
     Task<InstallationSnapshot> LoadAsync(CancellationToken token = default);
     Task<PackageInspection> InspectAsync(long downloadId, CancellationToken token);
-    Task<Installation?> InstallAsync(long downloadId, PackageInspection reviewedPackage, string target, CancellationToken token);
+    Task<Installation?> InstallAsync(long downloadId, PackageInspection reviewedPackage, string target, CancellationToken token, Action<string>? stage = null);
     Task RegisterInstalledDirectoryAsync(long installationId, string directory, CancellationToken token);
     Task WaitForIdleAsync();
 }

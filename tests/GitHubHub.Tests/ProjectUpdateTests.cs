@@ -31,7 +31,7 @@ public sealed class ProjectUpdateTests
         public Task<IReadOnlyList<InstallCandidate>> CandidatesAsync(CancellationToken token=default)=>Task.FromResult<IReadOnlyList<InstallCandidate>>([]);
         public Task<InstallationSnapshot> LoadAsync(CancellationToken token=default)=>Task.FromResult(new InstallationSnapshot([],[]));
         public Task<PackageInspection> InspectAsync(long id,CancellationToken token)=>Task.FromResult(new PackageInspection(PackageKind.Msi,"HASH","test","2","test","test-only",false,null,0,0,"unit boundary"));
-        public Task<Installation?> InstallAsync(long id,PackageInspection reviewed,string target,CancellationToken token){Calls++;return Task.FromResult<Installation?>(new Installation{Id=777,Status=InstallationStatus.Failed,Detail="injected install failure"});}
+        public Task<Installation?> InstallAsync(long id,PackageInspection reviewed,string target,CancellationToken token, Action<string>? stage = null){Calls++;return Task.FromResult<Installation?>(new Installation{Id=777,Status=InstallationStatus.Failed,Detail="injected install failure"});}
         public Task RegisterInstalledDirectoryAsync(long id,string path,CancellationToken token)=>Task.CompletedTask;
         public Task WaitForIdleAsync()=>Task.CompletedTask;
     }

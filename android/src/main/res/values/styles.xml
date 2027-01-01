@@ -1,0 +1,4 @@
+<resources><style name="Hub" parent="android:style/Theme.Material.NoActionBar">
+<item name="android:fontFamily">sans</item><item name="android:colorAccent">#64E5BF</item>
+<item name="android:windowBackground">#0C1421</item><item name="android:navigationBarColor">#0C1421</item>
+<item name="android:statusBarColor">#0C1421</item></style></resources>

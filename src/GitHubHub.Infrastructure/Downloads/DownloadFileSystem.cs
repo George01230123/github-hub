@@ -15,7 +15,7 @@ public sealed class DownloadFileIo : IDownloadFileIo
     {
         token.ThrowIfCancellationRequested();
         if (File.Exists(path) && File.GetAttributes(path).HasFlag(FileAttributes.ReparsePoint)) throw new IOException("临时文件不能是链接。");
-        Stream stream = new FileStream(path, append ? FileMode.Open : FileMode.Create, FileAccess.Write, FileShare.None, 65536, FileOptions.Asynchronous | FileOptions.SequentialScan);
+        Stream stream = new FileStream(path, append ? FileMode.Open : FileMode.Create, append ? FileAccess.ReadWrite : FileAccess.Write, FileShare.None, 65536, FileOptions.Asynchronous | FileOptions.SequentialScan);
         if (append) stream.Position = stream.Length;
         return Task.FromResult(stream);
     }
@@ -59,6 +59,7 @@ public static class DownloadArtifacts
     }
     public static string Verification(string? expected, string hashSource) => expected is null
         ? "仅记录本地 SHA256；无官方哈希，未验证来源真实性"
+        : hashSource == "GitHub public release" ? "SHA256 与 GitHub 公开发布页一致，未验证发布者签名"
         : hashSource == "GitHub API asset.digest" ? "SHA256 与 GitHub Release digest 匹配；不是发布者签名验证" : "SHA256 与用户提供值匹配；未验证发布者身份";
     public static void CheckExpected(string actual, string? expected)
     {

@@ -25,3 +25,10 @@ artifacts/
 
 # Single-file release artifacts
 *.exe
+android/.gradle/
+android/build/
+android/local.properties
+*.jks
+*.keystore
+*.apk
+*.idsig
