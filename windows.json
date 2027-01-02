@@ -1,0 +1,2182 @@
+{
+  "date": "2027-01-02",
+  "rows": {
+    "2hjaito/davish": {
+      "added": "2027-01-02",
+      "app": [
+        "davish",
+        "2hjaito/davish",
+        "开发",
+        "终端工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 11944,
+      "published": "2026-12-31T16:55:48Z",
+      "pushed": "2027-01-02T02:46:47Z",
+      "stars": 1140,
+      "tag": "v1.21.0"
+    },
+    "7788dev/PandaTv": {
+      "added": "2027-01-02",
+      "app": [
+        "PandaTv",
+        "7788dev/PandaTv",
+        "影音",
+        "本地视频播放",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 117814,
+      "published": "2027-01-01T22:54:30Z",
+      "pushed": "2027-01-02T02:30:54Z",
+      "stars": 2249,
+      "tag": "v1.2.24"
+    },
+    "Anuken/Mindustry": {
+      "added": "",
+      "app": [
+        "Mindustry",
+        "Anuken/Mindustry",
+        "游戏",
+        "自动化工厂与塔防",
+        "#FFBCA8"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 965495,
+      "published": "2026-12-21T23:21:02Z",
+      "pushed": "2026-12-22T00:05:35Z",
+      "stars": 30318,
+      "tag": "v160.9"
+    },
+    "BlackHatDevX/openspot-music-app": {
+      "added": "2027-01-02",
+      "app": [
+        "openspot-music-app",
+        "BlackHatDevX/openspot-music-app",
+        "影音",
+        "播放音乐和管理曲库",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 112335,
+      "published": "2026-06-02T19:35:09Z",
+      "pushed": "2026-11-12T13:59:41Z",
+      "stars": 3584,
+      "tag": "v3.1.5"
+    },
+    "CKopoer/BiliSail": {
+      "added": "2027-01-02",
+      "app": [
+        "BiliSail",
+        "CKopoer/BiliSail",
+        "影音",
+        "本地视频播放",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 58917,
+      "published": "2027-01-01T17:20:16Z",
+      "pushed": "2027-01-02T03:15:40Z",
+      "stars": 1494,
+      "tag": "v1.3.5+4"
+    },
+    "CalcProgrammer1/OpenRGB": {
+      "added": "",
+      "app": [
+        "OpenRGB",
+        "CalcProgrammer1/OpenRGB",
+        "系统工具",
+        "电脑灯光控制",
+        "#96D4FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 167164,
+      "published": "2026-10-16T22:52:22Z",
+      "pushed": "2026-12-31T06:18:25Z",
+      "stars": 4890,
+      "tag": "release_1.1"
+    },
+    "Devolutions/UniGetUI": {
+      "added": "",
+      "app": [
+        "UniGetUI",
+        "Devolutions/UniGetUI",
+        "系统工具",
+        "图形化软件包管理与更新",
+        "#8FCEFF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 21479919,
+      "published": "2026-12-09T19:57:56Z",
+      "pushed": "2026-12-22T11:46:26Z",
+      "stars": 28331,
+      "tag": "v2027.1.0"
+    },
+    "Flow-Launcher/Flow.Launcher": {
+      "added": "",
+      "app": [
+        "Flow Launcher",
+        "Flow-Launcher/Flow.Launcher",
+        "效率",
+        "键盘启动器与文件搜索",
+        "#66E1C0"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 28662320,
+      "published": "2026-09-20T11:11:21Z",
+      "pushed": "2026-12-29T22:09:10Z",
+      "stars": 16536,
+      "tag": "v2.1.4"
+    },
+    "FreeCAD/FreeCAD": {
+      "added": "",
+      "app": [
+        "FreeCAD",
+        "FreeCAD/FreeCAD",
+        "开发",
+        "参数化三维建模",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 34623084,
+      "published": "2026-12-03T15:07:52Z",
+      "pushed": "2027-01-02T02:00:07Z",
+      "stars": 37250,
+      "tag": "26.3"
+    },
+    "FreeTubeApp/FreeTube": {
+      "added": "",
+      "app": [
+        "FreeTube",
+        "FreeTubeApp/FreeTube",
+        "影音",
+        "视频订阅与播放",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 9386697,
+      "published": "",
+      "pushed": "2027-01-02T03:37:05Z",
+      "stars": 22852,
+      "tag": ""
+    },
+    "GS-ZeroHook/ZeroHook": {
+      "added": "2027-01-02",
+      "app": [
+        "ZeroHook",
+        "GS-ZeroHook/ZeroHook",
+        "系统工具",
+        "Windows 11 桌面工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 133094,
+      "published": "2026-12-31T18:05:11Z",
+      "pushed": "2027-01-02T03:15:58Z",
+      "stars": 1670,
+      "tag": "v1.4.9"
+    },
+    "Gentleman-Programming/gentle-shell-gpui": {
+      "added": "2027-01-02",
+      "app": [
+        "gentle-shell-gpui",
+        "Gentleman-Programming/gentle-shell-gpui",
+        "开发",
+        "开发者工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 40394,
+      "published": "2027-01-01T00:49:30Z",
+      "pushed": "2027-01-02T02:46:25Z",
+      "stars": 912,
+      "tag": "v0.2.1"
+    },
+    "Gnucash/gnucash": {
+      "added": "",
+      "app": [
+        "GnuCash",
+        "Gnucash/gnucash",
+        "效率",
+        "家庭财务与复式记账",
+        "#88E6CB"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 504422,
+      "published": "2026-12-20T17:45:56Z",
+      "pushed": "2026-12-30T16:05:10Z",
+      "stars": 4477,
+      "tag": "5.18"
+    },
+    "HandBrake/HandBrake": {
+      "added": "",
+      "app": [
+        "HandBrake",
+        "HandBrake/HandBrake",
+        "影音",
+        "视频转码与压缩",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 63800777,
+      "published": "2026-12-20T19:02:19Z",
+      "pushed": "2027-01-01T16:25:17Z",
+      "stars": 25728,
+      "tag": "1.12.0"
+    },
+    "InukaAsith/TwinDesk": {
+      "added": "2027-01-02",
+      "app": [
+        "TwinDesk",
+        "InukaAsith/TwinDesk",
+        "效率",
+        "桌面效率工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 336418,
+      "published": "2026-12-29T13:27:21Z",
+      "pushed": "2027-01-02T03:54:15Z",
+      "stars": 8780,
+      "tag": "v3.6.5"
+    },
+    "JabRef/jabref": {
+      "added": "",
+      "app": [
+        "JabRef",
+        "JabRef/jabref",
+        "阅读",
+        "学术文献与 BibTeX 管理",
+        "#FFDB91"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 707532,
+      "published": "2026-12-14T22:45:46Z",
+      "pushed": "2027-01-01T23:02:19Z",
+      "stars": 5009,
+      "tag": "v6.0"
+    },
+    "KDE/kdenlive": {
+      "added": "",
+      "app": [
+        "Kdenlive",
+        "KDE/kdenlive",
+        "影音",
+        "视频编辑与字幕",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 0,
+      "published": "",
+      "pushed": "2027-01-02T03:48:52Z",
+      "stars": 6473,
+      "tag": ""
+    },
+    "KDE/krita": {
+      "added": "",
+      "app": [
+        "Krita",
+        "KDE/krita",
+        "影音",
+        "绘画与插画",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 0,
+      "published": "",
+      "pushed": "2027-01-01T02:15:17Z",
+      "stars": 11140,
+      "tag": ""
+    },
+    "KettuAI/Kettu": {
+      "added": "2027-01-02",
+      "app": [
+        "Kettu",
+        "KettuAI/Kettu",
+        "效率",
+        "桌面效率工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 658644,
+      "published": "2026-12-31T21:38:36Z",
+      "pushed": "2027-01-02T02:57:03Z",
+      "stars": 4182,
+      "tag": "v0.2.4"
+    },
+    "Kong/insomnia": {
+      "added": "",
+      "app": [
+        "Insomnia",
+        "Kong/insomnia",
+        "开发",
+        "接口调试",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 145998006,
+      "published": "2026-11-25T08:35:45Z",
+      "pushed": "2027-01-01T11:10:39Z",
+      "stars": 40242,
+      "tag": "core@13.5.0"
+    },
+    "Kuddev/pebrel": {
+      "added": "2027-01-02",
+      "app": [
+        "pebrel",
+        "Kuddev/pebrel",
+        "开发",
+        "终端工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 99374,
+      "published": "2026-12-31T10:43:06Z",
+      "pushed": "2027-01-01T07:21:30Z",
+      "stars": 4249,
+      "tag": "v2.7.3"
+    },
+    "LMMS/lmms": {
+      "added": "",
+      "app": [
+        "LMMS",
+        "LMMS/lmms",
+        "影音",
+        "音频编排与合成",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 15132106,
+      "published": "2020-07-04T12:35:12Z",
+      "pushed": "2026-12-31T01:36:29Z",
+      "stars": 10925,
+      "tag": "v1.2.2"
+    },
+    "Martchus/syncthingtray": {
+      "added": "",
+      "app": [
+        "Syncthing Tray",
+        "Martchus/syncthingtray",
+        "系统工具",
+        "同步任务托盘管理",
+        "#96D4FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 463373,
+      "published": "2026-12-08T20:03:53Z",
+      "pushed": "2026-12-30T22:45:07Z",
+      "stars": 3054,
+      "tag": "v2.1.10"
+    },
+    "NickeManarin/ScreenToGif": {
+      "added": "",
+      "app": [
+        "ScreenToGif",
+        "NickeManarin/ScreenToGif",
+        "影音",
+        "录屏、GIF 动图编辑和导出",
+        "#C1ABFF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 19938942,
+      "published": "2026-12-29T16:34:13Z",
+      "pushed": "2026-12-29T16:48:46Z",
+      "stars": 28162,
+      "tag": "2.43.4"
+    },
+    "ONLYOFFICE/DesktopEditors": {
+      "added": "",
+      "app": [
+        "ONLYOFFICE",
+        "ONLYOFFICE/DesktopEditors",
+        "效率",
+        "本地办公文档编辑",
+        "#88E6CB"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 19296692,
+      "published": "2026-10-13T10:18:58Z",
+      "pushed": "2026-11-13T11:50:06Z",
+      "stars": 6108,
+      "tag": "v10.0.0"
+    },
+    "OpenMW/openmw": {
+      "added": "",
+      "app": [
+        "OpenMW",
+        "OpenMW/openmw",
+        "游戏",
+        "角色扮演游戏引擎，需自备游戏数据",
+        "#FFBCA8"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 1419664,
+      "published": "2026-12-24T16:59:21Z",
+      "pushed": "2027-01-01T21:25:30Z",
+      "stars": 6908,
+      "tag": "openmw-0.52.0"
+    },
+    "OpenRA/OpenRA": {
+      "added": "",
+      "app": [
+        "OpenRA",
+        "OpenRA/OpenRA",
+        "游戏",
+        "经典即时战略游戏引擎",
+        "#FFA69C"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 4401330,
+      "published": "2025-03-30T17:36:43Z",
+      "pushed": "2026-12-29T11:23:00Z",
+      "stars": 18076,
+      "tag": "release-20250330"
+    },
+    "OpenRCT2/OpenRCT2": {
+      "added": "",
+      "app": [
+        "OpenRCT2",
+        "OpenRCT2/OpenRCT2",
+        "游戏",
+        "主题公园经营",
+        "#FFBCA8"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 3564078,
+      "published": "2026-12-06T11:51:39Z",
+      "pushed": "2027-01-01T14:45:00Z",
+      "stars": 16747,
+      "tag": "v0.5.8"
+    },
+    "OpenShot/openshot-qt": {
+      "added": "",
+      "app": [
+        "OpenShot",
+        "OpenShot/openshot-qt",
+        "影音",
+        "视频剪辑与转场制作",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 37593132,
+      "published": "2026-12-07T23:07:56Z",
+      "pushed": "2027-01-01T21:24:44Z",
+      "stars": 7016,
+      "tag": "v4.3.0"
+    },
+    "OpenTTD/OpenTTD": {
+      "added": "",
+      "app": [
+        "OpenTTD",
+        "OpenTTD/OpenTTD",
+        "游戏",
+        "运输经营模拟",
+        "#FFBCA8"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 0,
+      "published": "2026-12-19T12:21:10Z",
+      "pushed": "2027-01-01T22:45:23Z",
+      "stars": 8656,
+      "tag": "16.0"
+    },
+    "PintaProject/Pinta": {
+      "added": "",
+      "app": [
+        "Pinta",
+        "PintaProject/Pinta",
+        "影音",
+        "轻量绘图与照片编辑",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 1891632,
+      "published": "2026-04-02T17:27:39Z",
+      "pushed": "2027-01-01T00:18:41Z",
+      "stars": 4222,
+      "tag": "3.1.2"
+    },
+    "PrismLauncher/PrismLauncher": {
+      "added": "",
+      "app": [
+        "Prism Launcher",
+        "PrismLauncher/PrismLauncher",
+        "游戏",
+        "游戏实例与模组管理",
+        "#FFBCA8"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 15296921,
+      "published": "2026-12-01T10:26:30Z",
+      "pushed": "2026-12-27T00:24:06Z",
+      "stars": 11543,
+      "tag": "12.0.0"
+    },
+    "RawTherapee/RawTherapee": {
+      "added": "",
+      "app": [
+        "RawTherapee",
+        "RawTherapee/RawTherapee",
+        "影音",
+        "数码底片调色与降噪",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 324724,
+      "published": "2026-07-26T18:07:26Z",
+      "pushed": "2026-11-29T19:36:59Z",
+      "stars": 4374,
+      "tag": "5.13"
+    },
+    "Rover1218/PixelPerch": {
+      "added": "2027-01-02",
+      "app": [
+        "PixelPerch",
+        "Rover1218/PixelPerch",
+        "效率",
+        "桌面效率工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 1489107,
+      "published": "2026-12-28T15:05:49Z",
+      "pushed": "2027-01-01T21:14:20Z",
+      "stars": 3364,
+      "tag": "v1.4.2"
+    },
+    "SakiRinn/LiveCaptions-Translator": {
+      "added": "2027-01-02",
+      "app": [
+        "LiveCaptions-Translator",
+        "SakiRinn/LiveCaptions-Translator",
+        "系统工具",
+        "Windows 11 桌面工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 186995,
+      "published": "2026-01-18T23:06:05Z",
+      "pushed": "2026-08-17T16:38:13Z",
+      "stars": 4308,
+      "tag": "v1.7.1300.1822"
+    },
+    "ShareX/ShareX": {
+      "added": "",
+      "app": [
+        "ShareX",
+        "ShareX/ShareX",
+        "效率",
+        "屏幕截图、录屏和图片分享",
+        "#66E1C0"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 35835528,
+      "published": "2026-11-26T18:27:47Z",
+      "pushed": "2027-01-01T22:21:26Z",
+      "stars": 42953,
+      "tag": "v22.5.0"
+    },
+    "Sigil-Ebook/Sigil": {
+      "added": "",
+      "app": [
+        "Sigil",
+        "Sigil-Ebook/Sigil",
+        "阅读",
+        "EPUB 电子书制作",
+        "#FFDB91"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 4019310,
+      "published": "2026-12-18T14:43:14Z",
+      "pushed": "2026-12-30T16:34:05Z",
+      "stars": 7123,
+      "tag": "2.8.7"
+    },
+    "Stellarium/stellarium": {
+      "added": "",
+      "app": [
+        "Stellarium",
+        "Stellarium/stellarium",
+        "阅读",
+        "星空与天文图鉴",
+        "#FFDB91"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 13596510,
+      "published": "2026-12-28T16:17:05Z",
+      "pushed": "2027-01-01T21:17:29Z",
+      "stars": 10311,
+      "tag": "v26.4"
+    },
+    "SteveTheKiller/KillerPDF": {
+      "added": "2027-01-02",
+      "app": [
+        "KillerPDF",
+        "SteveTheKiller/KillerPDF",
+        "阅读",
+        "PDF 文档工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 342730,
+      "published": "2026-12-29T03:42:03Z",
+      "pushed": "2026-12-29T03:46:27Z",
+      "stars": 4833,
+      "tag": "v2.0.2"
+    },
+    "SuperTux/supertux": {
+      "added": "",
+      "app": [
+        "SuperTux",
+        "SuperTux/supertux",
+        "游戏",
+        "横版跳跃闯关",
+        "#FFBCA8"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 1298540,
+      "published": "2026-11-22T05:23:49Z",
+      "pushed": "2027-01-01T21:36:22Z",
+      "stars": 3264,
+      "tag": "v0.7.0.1"
+    },
+    "VSCodium/vscodium": {
+      "added": "",
+      "app": [
+        "VSCodium",
+        "VSCodium/vscodium",
+        "开发",
+        "代码编辑器",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 68570393,
+      "published": "2026-10-28T08:54:31Z",
+      "pushed": "2026-12-31T15:05:23Z",
+      "stars": 34669,
+      "tag": "1.143.17232"
+    },
+    "Warzone2100/warzone2100": {
+      "added": "",
+      "app": [
+        "Warzone 2100",
+        "Warzone2100/warzone2100",
+        "游戏",
+        "即时战略与基地建设",
+        "#FFBCA8"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 414455,
+      "published": "2026-04-07T15:47:54Z",
+      "pushed": "2027-01-02T03:32:21Z",
+      "stars": 4117,
+      "tag": "4.7.0"
+    },
+    "Zettlr/Zettlr": {
+      "added": "",
+      "app": [
+        "Zettlr",
+        "Zettlr/Zettlr",
+        "阅读",
+        "长文写作与文献管理",
+        "#FFDB91"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 3463274,
+      "published": "2026-12-11T18:06:27Z",
+      "pushed": "2027-01-01T20:04:29Z",
+      "stars": 14091,
+      "tag": "v4.11.1"
+    },
+    "aandrew-me/tgpt": {
+      "added": "2027-01-02",
+      "app": [
+        "tgpt",
+        "aandrew-me/tgpt",
+        "开发",
+        "终端工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 217072,
+      "published": "2026-12-06T18:40:25Z",
+      "pushed": "2026-12-31T15:12:12Z",
+      "stars": 3319,
+      "tag": "v2.17.0"
+    },
+    "arduino/arduino-ide": {
+      "added": "",
+      "app": [
+        "Arduino IDE",
+        "arduino/arduino-ide",
+        "开发",
+        "开发板编程与串口调试",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 2845427,
+      "published": "2026-11-12T15:27:47Z",
+      "pushed": "2026-12-24T10:16:06Z",
+      "stars": 3552,
+      "tag": "2.3.11"
+    },
+    "audacity/audacity": {
+      "added": "",
+      "app": [
+        "Audacity",
+        "audacity/audacity",
+        "影音",
+        "录音与音频剪辑",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 113287617,
+      "published": "2026-11-02T10:01:34Z",
+      "pushed": "2027-01-01T09:08:13Z",
+      "stars": 19537,
+      "tag": "Audacity-4.0.2"
+    },
+    "ayangweb/EcoPaste": {
+      "added": "2027-01-02",
+      "app": [
+        "EcoPaste",
+        "ayangweb/EcoPaste",
+        "效率",
+        "剪贴板历史和快捷粘贴",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 1325300,
+      "published": "2026-12-30T23:47:17Z",
+      "pushed": "2027-01-02T03:30:59Z",
+      "stars": 7855,
+      "tag": "v2.4.2"
+    },
+    "beekeeper-studio/beekeeper-studio": {
+      "added": "",
+      "app": [
+        "Beekeeper Studio",
+        "beekeeper-studio/beekeeper-studio",
+        "开发",
+        "SQL 查询与数据库管理",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 25878896,
+      "published": "2026-12-24T19:45:10Z",
+      "pushed": "2027-01-01T17:18:43Z",
+      "stars": 24029,
+      "tag": "v6.3.7"
+    },
+    "bitwarden/clients": {
+      "added": "",
+      "app": [
+        "Bitwarden",
+        "bitwarden/clients",
+        "系统工具",
+        "密码库与跨端同步",
+        "#96D4FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 21786529,
+      "published": "2026-12-29T16:16:47Z",
+      "pushed": "2027-01-01T00:03:23Z",
+      "stars": 14597,
+      "tag": "web-v2026.11.6"
+    },
+    "bleachbit/bleachbit": {
+      "added": "",
+      "app": [
+        "BleachBit",
+        "bleachbit/bleachbit",
+        "系统工具",
+        "磁盘清理、缓存和临时文件预览",
+        "#92C9FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 71268,
+      "published": "2026-10-22T00:44:03Z",
+      "pushed": "2027-01-01T21:46:34Z",
+      "stars": 7971,
+      "tag": "v6.0.6"
+    },
+    "cryptomator/cryptomator": {
+      "added": "",
+      "app": [
+        "Cryptomator",
+        "cryptomator/cryptomator",
+        "系统工具",
+        "云盘文件本地加密",
+        "#96D4FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 6327010,
+      "published": "2026-12-17T11:33:48Z",
+      "pushed": "2027-01-01T17:57:28Z",
+      "stars": 16812,
+      "tag": "1.20.0"
+    },
+    "darktable-org/darktable": {
+      "added": "",
+      "app": [
+        "darktable",
+        "darktable-org/darktable",
+        "影音",
+        "RAW 摄影后期处理",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 9547213,
+      "published": "2026-12-21T11:02:17Z",
+      "pushed": "2027-01-02T00:45:16Z",
+      "stars": 13917,
+      "tag": "release-5.8.0"
+    },
+    "dbeaver/dbeaver": {
+      "added": "",
+      "app": [
+        "DBeaver",
+        "dbeaver/dbeaver",
+        "开发",
+        "数据库客户端",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 51016353,
+      "published": "2026-12-20T18:45:41Z",
+      "pushed": "2027-01-01T20:54:44Z",
+      "stars": 52869,
+      "tag": "26.3.1"
+    },
+    "desktop/desktop": {
+      "added": "",
+      "app": [
+        "GitHub Desktop",
+        "desktop/desktop",
+        "开发",
+        "图形化 Git 客户端",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 534163,
+      "published": "2026-12-17T09:22:05Z",
+      "pushed": "2027-01-02T01:26:16Z",
+      "stars": 22328,
+      "tag": "release-4.0.1"
+    },
+    "dolphin-emu/dolphin": {
+      "added": "",
+      "app": [
+        "Dolphin",
+        "dolphin-emu/dolphin",
+        "游戏",
+        "主机模拟器，需自备授权游戏",
+        "#FFBCA8"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 0,
+      "published": "",
+      "pushed": "2026-12-30T23:37:08Z",
+      "stars": 16066,
+      "tag": ""
+    },
+    "dulaiduwang003/Pavise-Game": {
+      "added": "2027-01-02",
+      "app": [
+        "Pavise-Game",
+        "dulaiduwang003/Pavise-Game",
+        "系统工具",
+        "Windows 11 桌面工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 725282,
+      "published": "2026-12-28T13:00:35Z",
+      "pushed": "2026-12-28T13:00:34Z",
+      "stars": 3287,
+      "tag": "v3.4.0.2"
+    },
+    "endless-sky/endless-sky": {
+      "added": "",
+      "app": [
+        "Endless Sky",
+        "endless-sky/endless-sky",
+        "游戏",
+        "太空探索与贸易",
+        "#FFBCA8"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 265132,
+      "published": "2026-10-31T18:13:21Z",
+      "pushed": "2026-12-31T21:42:50Z",
+      "stars": 7842,
+      "tag": "v0.11.4"
+    },
+    "ferdium/ferdium-app": {
+      "added": "",
+      "app": [
+        "Ferdium",
+        "ferdium/ferdium-app",
+        "效率",
+        "多账号消息聚合",
+        "#88E6CB"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 147571893,
+      "published": "2026-09-07T16:23:40Z",
+      "pushed": "2026-12-08T10:33:34Z",
+      "stars": 4900,
+      "tag": "v7.2.3"
+    },
+    "files-community/Files": {
+      "added": "",
+      "app": [
+        "Files",
+        "files-community/Files",
+        "系统工具",
+        "多标签文件管理器与资源管理器",
+        "#8FCEFF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 90704,
+      "published": "2026-12-06T20:51:19Z",
+      "pushed": "2026-12-31T23:42:24Z",
+      "stars": 47664,
+      "tag": "v4.4"
+    },
+    "flameshot-org/flameshot": {
+      "added": "",
+      "app": [
+        "Flameshot",
+        "flameshot-org/flameshot",
+        "效率",
+        "截屏与标注",
+        "#88E6CB"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 3764353,
+      "published": "2026-11-07T16:42:38Z",
+      "pushed": "2026-12-28T11:56:56Z",
+      "stars": 32066,
+      "tag": "v15.0.0"
+    },
+    "freeplane/freeplane": {
+      "added": "",
+      "app": [
+        "Freeplane",
+        "freeplane/freeplane",
+        "效率",
+        "思维导图与知识整理",
+        "#88E6CB"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 163072,
+      "published": "2026-11-11T19:30:05Z",
+      "pushed": "2027-01-01T11:52:24Z",
+      "stars": 4623,
+      "tag": "release-1.13.5"
+    },
+    "fzn0x/mixmusic": {
+      "added": "2027-01-02",
+      "app": [
+        "mixmusic",
+        "fzn0x/mixmusic",
+        "影音",
+        "播放音乐和管理曲库",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 22403,
+      "published": "2026-12-30T16:38:47Z",
+      "pushed": "2027-01-02T03:46:57Z",
+      "stars": 566,
+      "tag": "v0.5.17"
+    },
+    "geany/geany": {
+      "added": "",
+      "app": [
+        "Geany",
+        "geany/geany",
+        "开发",
+        "轻量集成开发环境",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 122579,
+      "published": "2025-07-06T14:03:47Z",
+      "pushed": "2026-12-14T09:54:42Z",
+      "stars": 3788,
+      "tag": "2.1.0"
+    },
+    "gelenmedya/rustyfiles": {
+      "added": "2027-01-02",
+      "app": [
+        "rustyfiles",
+        "gelenmedya/rustyfiles",
+        "效率",
+        "桌面效率工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 16210646,
+      "published": "2026-12-28T08:03:19Z",
+      "pushed": "2027-01-02T03:51:49Z",
+      "stars": 29108,
+      "tag": "v1.3.5"
+    },
+    "git-cola/git-cola": {
+      "added": "",
+      "app": [
+        "Git Cola",
+        "git-cola/git-cola",
+        "开发",
+        "图形化 Git 版本控制",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 209601,
+      "published": "2026-12-28T23:10:01Z",
+      "pushed": "2027-01-01T11:58:10Z",
+      "stars": 2601,
+      "tag": "v4.21.0"
+    },
+    "gitextensions/gitextensions": {
+      "added": "",
+      "app": [
+        "Git Extensions",
+        "gitextensions/gitextensions",
+        "开发",
+        "Git 仓库管理与提交历史",
+        "#8FE4AB"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 6774038,
+      "published": "2026-12-22T22:04:20Z",
+      "pushed": "2027-01-02T01:05:55Z",
+      "stars": 8680,
+      "tag": "v7.3.0"
+    },
+    "godotengine/godot": {
+      "added": "",
+      "app": [
+        "Godot",
+        "godotengine/godot",
+        "开发",
+        "游戏开发引擎",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 34571151,
+      "published": "2026-12-10T19:16:23Z",
+      "pushed": "2026-12-27T14:14:55Z",
+      "stars": 123430,
+      "tag": "4.8-stable"
+    },
+    "hluk/CopyQ": {
+      "added": "",
+      "app": [
+        "CopyQ",
+        "hluk/CopyQ",
+        "效率",
+        "剪贴板分类管理",
+        "#88E6CB"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 1402500,
+      "published": "2026-10-06T16:46:23Z",
+      "pushed": "2027-01-01T01:04:13Z",
+      "stars": 12921,
+      "tag": "v17.0.0"
+    },
+    "hrydgard/ppsspp": {
+      "added": "",
+      "app": [
+        "PPSSPP",
+        "hrydgard/ppsspp",
+        "游戏",
+        "掌机模拟器，需自备授权游戏",
+        "#FFBCA8"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 753660,
+      "published": "2026-12-22T18:07:30Z",
+      "pushed": "2027-01-01T19:39:00Z",
+      "stars": 15458,
+      "tag": "v2.0.2"
+    },
+    "iagoesteevezz/toysRust": {
+      "added": "2027-01-02",
+      "app": [
+        "toysRust",
+        "iagoesteevezz/toysRust",
+        "效率",
+        "快速启动应用和搜索",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 5402,
+      "published": "2027-01-01T19:16:37Z",
+      "pushed": "2027-01-02T02:36:57Z",
+      "stars": 1177,
+      "tag": "v0.8.1"
+    },
+    "jgraph/drawio-desktop": {
+      "added": "",
+      "app": [
+        "draw.io",
+        "jgraph/drawio-desktop",
+        "效率",
+        "流程图与架构图绘制",
+        "#88E6CB"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 158576419,
+      "published": "2026-12-24T08:37:45Z",
+      "pushed": "2026-12-30T17:44:05Z",
+      "stars": 64707,
+      "tag": "v33.0.9"
+    },
+    "keepassxreboot/keepassxc": {
+      "added": "",
+      "app": [
+        "KeePassXC",
+        "keepassxreboot/keepassxc",
+        "效率",
+        "密码管理、加密数据库与自动填充",
+        "#80DFBD"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 23433370,
+      "published": "2026-10-21T21:57:23Z",
+      "pushed": "2026-12-27T14:05:07Z",
+      "stars": 31064,
+      "tag": "2.8.0"
+    },
+    "koodo-reader/koodo-reader": {
+      "added": "",
+      "app": [
+        "Koodo Reader",
+        "koodo-reader/koodo-reader",
+        "阅读",
+        "电子书管理、阅读与同步",
+        "#FFD38A"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 2093812,
+      "published": "2027-01-01T01:24:03Z",
+      "pushed": "2027-01-02T02:09:43Z",
+      "stars": 29420,
+      "tag": "v2.5.2"
+    },
+    "kopia/kopia": {
+      "added": "",
+      "app": [
+        "KopiaUI",
+        "kopia/kopia",
+        "系统工具",
+        "文件快照与增量备份",
+        "#96D4FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 10513906,
+      "published": "2026-06-16T01:27:33Z",
+      "pushed": "2027-01-01T23:50:24Z",
+      "stars": 15261,
+      "tag": "v0.23.1"
+    },
+    "kovidgoyal/calibre": {
+      "added": "",
+      "app": [
+        "calibre",
+        "kovidgoyal/calibre",
+        "阅读",
+        "电子书格式转换与书库",
+        "#FFDB91"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 34046,
+      "published": "2027-01-01T06:28:36Z",
+      "pushed": "2027-01-02T03:24:08Z",
+      "stars": 26932,
+      "tag": "v9.22.0"
+    },
+    "lapce/lapce": {
+      "added": "",
+      "app": [
+        "Lapce",
+        "lapce/lapce",
+        "开发",
+        "Rust 编写的代码编辑器",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 777507,
+      "published": "2026-01-21T21:44:37Z",
+      "pushed": "2027-01-02T01:12:08Z",
+      "stars": 39313,
+      "tag": "v0.4.6"
+    },
+    "laurent22/joplin": {
+      "added": "",
+      "app": [
+        "Joplin",
+        "laurent22/joplin",
+        "阅读",
+        "Markdown 笔记",
+        "#FFDB91"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 18744362,
+      "published": "2027-01-01T20:08:51Z",
+      "pushed": "2027-01-01T23:24:43Z",
+      "stars": 57915,
+      "tag": "v3.7.28"
+    },
+    "libretro/RetroArch": {
+      "added": "",
+      "app": [
+        "RetroArch",
+        "libretro/RetroArch",
+        "游戏",
+        "复古游戏前端",
+        "#FFBCA8"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 50951,
+      "published": "2025-11-20T03:12:17Z",
+      "pushed": "2027-01-02T03:37:18Z",
+      "stars": 14960,
+      "tag": "v1.22.2"
+    },
+    "localsend/localsend": {
+      "added": "",
+      "app": [
+        "LocalSend",
+        "localsend/localsend",
+        "效率",
+        "局域网文件传输与跨设备分享",
+        "#62D6C1"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 19098525,
+      "published": "2026-12-12T13:22:09Z",
+      "pushed": "2026-12-25T20:56:49Z",
+      "stars": 107882,
+      "tag": "v1.19.1"
+    },
+    "logseq/logseq": {
+      "added": "",
+      "app": [
+        "Logseq",
+        "logseq/logseq",
+        "阅读",
+        "双向链接知识笔记",
+        "#FFDB91"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 102850197,
+      "published": "2026-12-04T15:04:03Z",
+      "pushed": "2027-01-01T22:43:29Z",
+      "stars": 46127,
+      "tag": "2.0.4"
+    },
+    "luanti-org/luanti": {
+      "added": "",
+      "app": [
+        "Luanti",
+        "luanti-org/luanti",
+        "游戏",
+        "沙盒与方块世界游戏平台",
+        "#FFA69C"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 3114721,
+      "published": "2026-12-01T16:22:13Z",
+      "pushed": "2027-01-01T19:53:44Z",
+      "stars": 14046,
+      "tag": "5.18.1"
+    },
+    "marktext/marktext": {
+      "added": "",
+      "app": [
+        "MarkText",
+        "marktext/marktext",
+        "阅读",
+        "即时预览 Markdown",
+        "#FFDB91"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 4210587,
+      "published": "2026-12-01T18:08:25Z",
+      "pushed": "2027-01-01T03:31:52Z",
+      "stars": 65526,
+      "tag": "v0.24.0"
+    },
+    "mattermost/desktop": {
+      "added": "",
+      "app": [
+        "Mattermost",
+        "mattermost/desktop",
+        "效率",
+        "团队频道与协作",
+        "#88E6CB"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 1198451,
+      "published": "2026-12-16T10:25:49Z",
+      "pushed": "2027-01-01T04:10:20Z",
+      "stars": 2297,
+      "tag": "v6.4.3"
+    },
+    "mean00/avidemux2": {
+      "added": "",
+      "app": [
+        "Avidemux",
+        "mean00/avidemux2",
+        "影音",
+        "视频切割与编码",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 130320,
+      "published": "2022-09-21T05:32:13Z",
+      "pushed": "2027-01-02T02:45:12Z",
+      "stars": 1020,
+      "tag": "2.8.1"
+    },
+    "metabrainz/picard": {
+      "added": "",
+      "app": [
+        "MusicBrainz Picard",
+        "metabrainz/picard",
+        "影音",
+        "音频标签批量整理",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 255456,
+      "published": "2026-12-01T13:11:15Z",
+      "pushed": "2027-01-01T19:46:56Z",
+      "stars": 5495,
+      "tag": "release-3.0.6"
+    },
+    "metasequoiaime/msime-windows": {
+      "added": "2027-01-02",
+      "app": [
+        "msime-windows",
+        "metasequoiaime/msime-windows",
+        "系统工具",
+        "Windows 11 桌面工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 68694,
+      "published": "2026-12-27T14:15:15Z",
+      "pushed": "2027-01-01T21:19:26Z",
+      "stars": 3875,
+      "tag": "v0.16.2"
+    },
+    "microsoft/PowerToys": {
+      "added": "",
+      "app": [
+        "PowerToys",
+        "microsoft/PowerToys",
+        "效率",
+        "窗口分区、快捷启动、批量重命名",
+        "#94C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 161263581,
+      "published": "2026-12-29T08:26:51Z",
+      "pushed": "2027-01-02T03:30:05Z",
+      "stars": 143424,
+      "tag": "v0.103.3622"
+    },
+    "microsoft/terminal": {
+      "added": "",
+      "app": [
+        "Windows Terminal",
+        "microsoft/terminal",
+        "开发",
+        "多标签终端、命令行与 PowerShell",
+        "#9BC5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 46735632,
+      "published": "2026-12-22T18:00:18Z",
+      "pushed": "2026-12-31T20:25:21Z",
+      "stars": 105802,
+      "tag": "v1.25.3551.0"
+    },
+    "mifi/lossless-cut": {
+      "added": "",
+      "app": [
+        "LosslessCut",
+        "mifi/lossless-cut",
+        "影音",
+        "快速裁剪音视频",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 7751037,
+      "published": "2026-10-28T06:48:01Z",
+      "pushed": "2026-12-30T07:37:14Z",
+      "stars": 47904,
+      "tag": "v3.70.2"
+    },
+    "mixxxdj/mixxx": {
+      "added": "",
+      "app": [
+        "Mixxx",
+        "mixxxdj/mixxx",
+        "影音",
+        "现场混音与节拍同步",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 720,
+      "published": "2026-12-22T17:19:37Z",
+      "pushed": "2027-01-01T21:39:19Z",
+      "stars": 7640,
+      "tag": "2.6.1"
+    },
+    "mltframework/shotcut": {
+      "added": "",
+      "app": [
+        "Shotcut",
+        "mltframework/shotcut",
+        "影音",
+        "多轨视频剪辑",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 22912138,
+      "published": "2026-11-16T21:01:18Z",
+      "pushed": "2027-01-02T03:24:28Z",
+      "stars": 16140,
+      "tag": "v26.11.15"
+    },
+    "mozilla-firefox/firefox": {
+      "added": "",
+      "app": [
+        "Firefox",
+        "mozilla-firefox/firefox",
+        "系统工具",
+        "网页浏览与扩展",
+        "#96D4FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 0,
+      "published": "",
+      "pushed": "2027-01-02T02:15:15Z",
+      "stars": 14308,
+      "tag": ""
+    },
+    "mpv-player/mpv": {
+      "added": "",
+      "app": [
+        "mpv",
+        "mpv-player/mpv",
+        "影音",
+        "命令行视频播放器",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 328685,
+      "published": "2026-11-05T00:56:42Z",
+      "pushed": "2027-01-01T12:18:33Z",
+      "stars": 38950,
+      "tag": "v0.42.0"
+    },
+    "mpvnet-player/mpv.net": {
+      "added": "",
+      "app": [
+        "mpv.net",
+        "mpvnet-player/mpv.net",
+        "影音",
+        "视频与音频播放器",
+        "#C0ADFF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 651391,
+      "published": "2026-01-09T05:24:41Z",
+      "pushed": "2026-02-09T13:12:05Z",
+      "stars": 5686,
+      "tag": "v7.1.2.0"
+    },
+    "mumble-voip/mumble": {
+      "added": "",
+      "app": [
+        "Mumble",
+        "mumble-voip/mumble",
+        "影音",
+        "团队语音通话",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 5279828,
+      "published": "2026-10-11T11:52:37Z",
+      "pushed": "2026-12-30T17:05:14Z",
+      "stars": 8508,
+      "tag": "v1.5.939"
+    },
+    "notepad-plus-plus/notepad-plus-plus": {
+      "added": "",
+      "app": [
+        "Notepad++",
+        "notepad-plus-plus/notepad-plus-plus",
+        "开发",
+        "文本编辑器、代码高亮和插件",
+        "#8FE4AB"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 382079531,
+      "published": "2026-11-12T01:22:26Z",
+      "pushed": "2026-12-29T10:09:46Z",
+      "stars": 30338,
+      "tag": "v8.9.9.1"
+    },
+    "obsproject/obs-studio": {
+      "added": "",
+      "app": [
+        "OBS Studio",
+        "obsproject/obs-studio",
+        "影音",
+        "视频录制与直播推流",
+        "#C0ADFF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 105318042,
+      "published": "2026-12-29T23:13:14Z",
+      "pushed": "2027-01-01T00:45:43Z",
+      "stars": 82188,
+      "tag": "33.1.0"
+    },
+    "oinkvm/oink": {
+      "added": "2027-01-02",
+      "app": [
+        "oink",
+        "oinkvm/oink",
+        "效率",
+        "桌面效率工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 72270,
+      "published": "2026-12-27T00:54:41Z",
+      "pushed": "2027-01-01T11:05:50Z",
+      "stars": 5065,
+      "tag": "v0.3.8"
+    },
+    "openscad/openscad": {
+      "added": "",
+      "app": [
+        "OpenSCAD",
+        "openscad/openscad",
+        "开发",
+        "脚本化三维建模",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 97095,
+      "published": "2021-02-07T00:14:34Z",
+      "pushed": "2027-01-02T01:38:00Z",
+      "stars": 11099,
+      "tag": "openscad-2021.01"
+    },
+    "pdfarranger/pdfarranger": {
+      "added": "",
+      "app": [
+        "PDF Arranger",
+        "pdfarranger/pdfarranger",
+        "阅读",
+        "PDF 拆分与合并",
+        "#FFDB91"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 594099,
+      "published": "2026-05-23T03:47:07Z",
+      "pushed": "2027-01-01T11:09:11Z",
+      "stars": 6190,
+      "tag": "1.14.0"
+    },
+    "peazip/PeaZip": {
+      "added": "",
+      "app": [
+        "PeaZip",
+        "peazip/PeaZip",
+        "系统工具",
+        "压缩解压与归档",
+        "#96D4FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 16970006,
+      "published": "2026-12-05T08:14:24Z",
+      "pushed": "2026-12-31T14:20:22Z",
+      "stars": 8410,
+      "tag": "11.5.0"
+    },
+    "pencil2d/pencil": {
+      "added": "",
+      "app": [
+        "Pencil2D",
+        "pencil2d/pencil",
+        "影音",
+        "手绘二维动画制作",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 6941766,
+      "published": "2026-03-13T01:14:21Z",
+      "pushed": "2026-12-31T10:32:33Z",
+      "stars": 2011,
+      "tag": "v0.7.2"
+    },
+    "perfree/deskglaze": {
+      "added": "2027-01-02",
+      "app": [
+        "deskglaze",
+        "perfree/deskglaze",
+        "系统工具",
+        "Windows 11 桌面工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 7654,
+      "published": "2027-01-01T12:52:58Z",
+      "pushed": "2027-01-02T02:02:00Z",
+      "stars": 1174,
+      "tag": "v0.3.1"
+    },
+    "prusa3d/PrusaSlicer": {
+      "added": "",
+      "app": [
+        "PrusaSlicer",
+        "prusa3d/PrusaSlicer",
+        "开发",
+        "三维打印模型切片",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 6425024,
+      "published": "2026-12-10T15:10:29Z",
+      "pushed": "2026-12-16T17:27:10Z",
+      "stars": 9623,
+      "tag": "version_2.9.8"
+    },
+    "psmux/psmux": {
+      "added": "2027-01-02",
+      "app": [
+        "psmux",
+        "psmux/psmux",
+        "开发",
+        "终端工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 232373,
+      "published": "2026-10-13T09:38:51Z",
+      "pushed": "2027-01-02T03:41:37Z",
+      "stars": 4053,
+      "tag": "v3.4.0"
+    },
+    "pulsar-edit/pulsar": {
+      "added": "",
+      "app": [
+        "Pulsar",
+        "pulsar-edit/pulsar",
+        "开发",
+        "可扩展代码编辑器",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 658589,
+      "published": "2026-11-01T21:55:55Z",
+      "pushed": "2027-01-01T01:22:51Z",
+      "stars": 4235,
+      "tag": "v1.133.1"
+    },
+    "qarmin/czkawka": {
+      "added": "",
+      "app": [
+        "Czkawka",
+        "qarmin/czkawka",
+        "系统工具",
+        "重复文件与相似图片",
+        "#96D4FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 1970086,
+      "published": "2026-09-09T19:48:14Z",
+      "pushed": "2026-12-31T14:23:29Z",
+      "stars": 37001,
+      "tag": "12.0.2"
+    },
+    "qbittorrent/qBittorrent": {
+      "added": "",
+      "app": [
+        "qBittorrent",
+        "qbittorrent/qBittorrent",
+        "系统工具",
+        "BT 下载与队列管理",
+        "#96D4FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 770854,
+      "published": "2026-12-24T19:59:48Z",
+      "pushed": "2027-01-01T10:41:53Z",
+      "stars": 43385,
+      "tag": "release-5.3.2"
+    },
+    "ravachol/kew": {
+      "added": "2027-01-02",
+      "app": [
+        "kew",
+        "ravachol/kew",
+        "影音",
+        "播放音乐和管理曲库",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 3632,
+      "published": "2026-12-22T08:58:50Z",
+      "pushed": "2027-01-01T17:07:08Z",
+      "stars": 3263,
+      "tag": "v4.4.6"
+    },
+    "rustdesk/rustdesk": {
+      "added": "",
+      "app": [
+        "RustDesk",
+        "rustdesk/rustdesk",
+        "效率",
+        "远程桌面协助",
+        "#88E6CB"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 95439229,
+      "published": "2026-12-08T11:40:02Z",
+      "pushed": "2027-01-01T16:15:34Z",
+      "stars": 139133,
+      "tag": "1.5.5"
+    },
+    "rustyardorg/rustyard": {
+      "added": "2027-01-02",
+      "app": [
+        "rustyard",
+        "rustyardorg/rustyard",
+        "开发",
+        "开发者工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 63215,
+      "published": "2027-01-01T18:00:28Z",
+      "pushed": "2027-01-02T03:16:00Z",
+      "stars": 2257,
+      "tag": "v0.60.0"
+    },
+    "saga-soft/novelWriter": {
+      "added": "2027-01-02",
+      "app": [
+        "novelWriter",
+        "saga-soft/novelWriter",
+        "开发",
+        "编辑器",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 188415,
+      "published": "2026-12-31T16:48:15Z",
+      "pushed": "2026-12-31T17:10:24Z",
+      "stars": 3309,
+      "tag": "v26.3.1"
+    },
+    "scummvm/scummvm": {
+      "added": "",
+      "app": [
+        "ScummVM",
+        "scummvm/scummvm",
+        "游戏",
+        "经典冒险游戏运行平台",
+        "#FFBCA8"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 0,
+      "published": "2026-10-11T18:04:33Z",
+      "pushed": "2027-01-02T01:04:09Z",
+      "stars": 2955,
+      "tag": "v2026.4.0"
+    },
+    "shadijhade/glint": {
+      "added": "2027-01-02",
+      "app": [
+        "glint",
+        "shadijhade/glint",
+        "系统工具",
+        "文件浏览与管理",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 138792,
+      "published": "2027-01-01T17:59:47Z",
+      "pushed": "2027-01-02T02:14:15Z",
+      "stars": 852,
+      "tag": "v1.3.1"
+    },
+    "sharkdp/fd": {
+      "added": "",
+      "app": [
+        "fd",
+        "sharkdp/fd",
+        "开发",
+        "命令行文件查找工具",
+        "#8FE4AB"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 17838742,
+      "published": "2026-11-07T07:23:35Z",
+      "pushed": "2027-01-01T23:23:37Z",
+      "stars": 45714,
+      "tag": "v10.5.2"
+    },
+    "smplayer-dev/smplayer": {
+      "added": "",
+      "app": [
+        "SMPlayer",
+        "smplayer-dev/smplayer",
+        "影音",
+        "视频播放与字幕加载",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 1504044,
+      "published": "2026-08-30T07:16:23Z",
+      "pushed": "2026-12-30T07:53:33Z",
+      "stars": 1104,
+      "tag": "v26.8.29"
+    },
+    "spyder-ide/spyder": {
+      "added": "",
+      "app": [
+        "Spyder",
+        "spyder-ide/spyder",
+        "开发",
+        "Python 科学计算",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 16482851,
+      "published": "2026-11-27T02:43:21Z",
+      "pushed": "2026-12-30T18:17:44Z",
+      "stars": 9419,
+      "tag": "v6.1.9"
+    },
+    "sqlitebrowser/sqlitebrowser": {
+      "added": "",
+      "app": [
+        "DB Browser for SQLite",
+        "sqlitebrowser/sqlitebrowser",
+        "开发",
+        "SQLite 可视化编辑",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 17176577,
+      "published": "2024-10-16T08:42:55Z",
+      "pushed": "2027-01-01T00:17:59Z",
+      "stars": 24965,
+      "tag": "v3.13.1"
+    },
+    "strawberrymusicplayer/strawberry": {
+      "added": "",
+      "app": [
+        "Strawberry",
+        "strawberrymusicplayer/strawberry",
+        "影音",
+        "音乐收藏与播放",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 111364,
+      "published": "2026-10-02T23:13:52Z",
+      "pushed": "2027-01-02T03:51:16Z",
+      "stars": 4169,
+      "tag": "1.2.31"
+    },
+    "sumatrapdfreader/sumatrapdf": {
+      "added": "",
+      "app": [
+        "SumatraPDF",
+        "sumatrapdfreader/sumatrapdf",
+        "阅读",
+        "轻量 PDF 和电子书阅读器",
+        "#FFD38A"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 0,
+      "published": "2026-04-06T13:47:05Z",
+      "pushed": "2027-01-01T18:30:50Z",
+      "stars": 18424,
+      "tag": "3.6.1rel"
+    },
+    "supertuxkart/stk-code": {
+      "added": "",
+      "app": [
+        "SuperTuxKart",
+        "supertuxkart/stk-code",
+        "游戏",
+        "卡丁车竞速",
+        "#FFBCA8"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 1502190,
+      "published": "2025-10-20T16:48:01Z",
+      "pushed": "2026-12-20T22:18:28Z",
+      "stars": 5575,
+      "tag": "1.5"
+    },
+    "team-spotube/spotube": {
+      "added": "2027-01-02",
+      "app": [
+        "spotube",
+        "team-spotube/spotube",
+        "影音",
+        "播放音乐和管理曲库",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 5751416,
+      "published": "2026-12-25T16:44:32Z",
+      "pushed": "2027-01-02T02:58:44Z",
+      "stars": 51696,
+      "tag": "v6.3.0"
+    },
+    "texstudio-org/texstudio": {
+      "added": "",
+      "app": [
+        "TeXstudio",
+        "texstudio-org/texstudio",
+        "阅读",
+        "论文排版与公式编辑",
+        "#FFDB91"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 11148617,
+      "published": "2026-11-20T09:37:14Z",
+      "pushed": "2027-01-01T16:54:21Z",
+      "stars": 3768,
+      "tag": "4.9.10"
+    },
+    "thonny/thonny": {
+      "added": "",
+      "app": [
+        "Thonny",
+        "thonny/thonny",
+        "开发",
+        "Python 入门与调试",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 12065842,
+      "published": "2026-10-28T21:47:28Z",
+      "pushed": "2026-12-11T09:21:44Z",
+      "stars": 4070,
+      "tag": "v5.0.1"
+    },
+    "transmission/transmission": {
+      "added": "",
+      "app": [
+        "Transmission",
+        "transmission/transmission",
+        "系统工具",
+        "种子下载与分享",
+        "#96D4FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 12902736,
+      "published": "2026-12-08T13:42:58Z",
+      "pushed": "2027-01-01T03:14:19Z",
+      "stars": 15657,
+      "tag": "4.1.5"
+    },
+    "tranxuanthang/lrcget": {
+      "added": "2027-01-02",
+      "app": [
+        "lrcget",
+        "tranxuanthang/lrcget",
+        "影音",
+        "播放音乐和管理曲库",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 170024,
+      "published": "2026-11-04T08:54:41Z",
+      "pushed": "2026-11-20T07:41:02Z",
+      "stars": 3525,
+      "tag": "2.2.2"
+    },
+    "ungoogled-software/ungoogled-chromium": {
+      "added": "",
+      "app": [
+        "Ungoogled Chromium",
+        "ungoogled-software/ungoogled-chromium",
+        "系统工具",
+        "精简浏览器",
+        "#96D4FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 143956,
+      "published": "2026-12-17T23:35:52Z",
+      "pushed": "2026-12-31T14:21:58Z",
+      "stars": 28639,
+      "tag": "159.0.8154.112-1"
+    },
+    "usebruno/bruno": {
+      "added": "",
+      "app": [
+        "Bruno",
+        "usebruno/bruno",
+        "开发",
+        "本地 API 请求调试",
+        "#B4C5FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 83139606,
+      "published": "2026-11-24T17:37:49Z",
+      "pushed": "2027-01-01T14:14:29Z",
+      "stars": 49142,
+      "tag": "v4.4.0"
+    },
+    "ventoy/Ventoy": {
+      "added": "",
+      "app": [
+        "Ventoy",
+        "ventoy/Ventoy",
+        "系统工具",
+        "多系统启动盘与 ISO 镜像工具",
+        "#8FCEFF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 18187030,
+      "published": "2026-12-04T11:46:38Z",
+      "pushed": "2026-12-07T10:07:55Z",
+      "stars": 82814,
+      "tag": "v1.1.19"
+    },
+    "xbmc/xbmc": {
+      "added": "",
+      "app": [
+        "Kodi",
+        "xbmc/xbmc",
+        "影音",
+        "家庭影音媒体中心",
+        "#CAB3FF"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 0,
+      "published": "2025-10-31T17:21:33Z",
+      "pushed": "2027-01-01T22:53:35Z",
+      "stars": 21729,
+      "tag": "21.3-Omega"
+    },
+    "xournalpp/xournalpp": {
+      "added": "",
+      "app": [
+        "Xournal++",
+        "xournalpp/xournalpp",
+        "阅读",
+        "手写笔记与 PDF 批注",
+        "#FFDB91"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 1861001,
+      "published": "2026-09-26T06:23:53Z",
+      "pushed": "2026-12-31T01:44:43Z",
+      "stars": 15916,
+      "tag": "v1.3.8"
+    },
+    "yicheng47/runner": {
+      "added": "2027-01-02",
+      "app": [
+        "runner",
+        "yicheng47/runner",
+        "开发",
+        "开发者工具",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 28671,
+      "published": "2026-12-30T07:17:15Z",
+      "pushed": "2027-01-02T03:52:58Z",
+      "stars": 697,
+      "tag": "v0.23.1"
+    },
+    "yuan278501381/Tools3000": {
+      "added": "2027-01-02",
+      "app": [
+        "Tools3000",
+        "yuan278501381/Tools3000",
+        "影音",
+        "屏幕截图和图像分享",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 528306,
+      "published": "2026-12-26T18:16:52Z",
+      "pushed": "2027-01-02T02:33:51Z",
+      "stars": 3097,
+      "tag": "v1.7.25"
+    },
+    "yuxino/Kiri": {
+      "added": "2027-01-02",
+      "app": [
+        "Kiri",
+        "yuxino/Kiri",
+        "影音",
+        "屏幕截图和图像分享",
+        "#7FE3C4"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 9042,
+      "published": "2026-12-31T02:35:41Z",
+      "pushed": "2027-01-02T03:40:26Z",
+      "stars": 656,
+      "tag": "v1.7.8"
+    },
+    "zotero/zotero": {
+      "added": "",
+      "app": [
+        "Zotero",
+        "zotero/zotero",
+        "阅读",
+        "文献管理与引用",
+        "#FFDB91"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 0,
+      "published": "",
+      "pushed": "2027-01-01T20:40:10Z",
+      "stars": 16378,
+      "tag": ""
+    },
+    "zulip/zulip-desktop": {
+      "added": "",
+      "app": [
+        "Zulip",
+        "zulip/zulip-desktop",
+        "效率",
+        "按主题组织团队消息",
+        "#88E6CB"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 21871905,
+      "published": "2026-11-25T16:50:02Z",
+      "pushed": "2026-11-25T16:33:14Z",
+      "stars": 999,
+      "tag": "v5.14.3"
+    }
+  },
+  "schema": 1
+}
