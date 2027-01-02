@@ -1,4 +1,4 @@
-name: Daily Android catalog
+name: Daily Android and Windows catalogs
 on:
   schedule:
     - cron: "23 18 * * *"
@@ -31,5 +31,32 @@ jobs:
           git add -- catalog.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh Android discovery data"
+            git push origin HEAD:catalog-data
+          fi
+  windows:
+    needs: publish
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: catalog-data
+          path: published
+      - name: Refresh public repository metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 catalog/windows.py published/windows.json
+      - name: Publish only the validated feed
+        working-directory: published
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- windows.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh Windows discovery data"
             git push origin HEAD:catalog-data
           fi

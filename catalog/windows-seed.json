@@ -1,0 +1,786 @@
+{
+  "microsoft/PowerToys": [
+    "PowerToys",
+    "microsoft/PowerToys",
+    "效率",
+    "窗口分区、快捷启动、批量重命名",
+    "#94C5FF"
+  ],
+  "localsend/localsend": [
+    "LocalSend",
+    "localsend/localsend",
+    "效率",
+    "局域网文件传输与跨设备分享",
+    "#62D6C1"
+  ],
+  "microsoft/terminal": [
+    "Windows Terminal",
+    "microsoft/terminal",
+    "开发",
+    "多标签终端、命令行与 PowerShell",
+    "#9BC5FF"
+  ],
+  "NickeManarin/ScreenToGif": [
+    "ScreenToGif",
+    "NickeManarin/ScreenToGif",
+    "影音",
+    "录屏、GIF 动图编辑和导出",
+    "#C1ABFF"
+  ],
+  "keepassxreboot/keepassxc": [
+    "KeePassXC",
+    "keepassxreboot/keepassxc",
+    "效率",
+    "密码管理、加密数据库与自动填充",
+    "#80DFBD"
+  ],
+  "bleachbit/bleachbit": [
+    "BleachBit",
+    "bleachbit/bleachbit",
+    "系统工具",
+    "磁盘清理、缓存和临时文件预览",
+    "#92C9FF"
+  ],
+  "ShareX/ShareX": [
+    "ShareX",
+    "ShareX/ShareX",
+    "效率",
+    "屏幕截图、录屏和图片分享",
+    "#66E1C0"
+  ],
+  "sumatrapdfreader/sumatrapdf": [
+    "SumatraPDF",
+    "sumatrapdfreader/sumatrapdf",
+    "阅读",
+    "轻量 PDF 和电子书阅读器",
+    "#FFD38A"
+  ],
+  "obsproject/obs-studio": [
+    "OBS Studio",
+    "obsproject/obs-studio",
+    "影音",
+    "视频录制与直播推流",
+    "#C0ADFF"
+  ],
+  "files-community/Files": [
+    "Files",
+    "files-community/Files",
+    "系统工具",
+    "多标签文件管理器与资源管理器",
+    "#8FCEFF"
+  ],
+  "notepad-plus-plus/notepad-plus-plus": [
+    "Notepad++",
+    "notepad-plus-plus/notepad-plus-plus",
+    "开发",
+    "文本编辑器、代码高亮和插件",
+    "#8FE4AB"
+  ],
+  "OpenRA/OpenRA": [
+    "OpenRA",
+    "OpenRA/OpenRA",
+    "游戏",
+    "经典即时战略游戏引擎",
+    "#FFA69C"
+  ],
+  "koodo-reader/koodo-reader": [
+    "Koodo Reader",
+    "koodo-reader/koodo-reader",
+    "阅读",
+    "电子书管理、阅读与同步",
+    "#FFD38A"
+  ],
+  "Flow-Launcher/Flow.Launcher": [
+    "Flow Launcher",
+    "Flow-Launcher/Flow.Launcher",
+    "效率",
+    "键盘启动器与文件搜索",
+    "#66E1C0"
+  ],
+  "ventoy/Ventoy": [
+    "Ventoy",
+    "ventoy/Ventoy",
+    "系统工具",
+    "多系统启动盘与 ISO 镜像工具",
+    "#8FCEFF"
+  ],
+  "Devolutions/UniGetUI": [
+    "UniGetUI",
+    "Devolutions/UniGetUI",
+    "系统工具",
+    "图形化软件包管理与更新",
+    "#8FCEFF"
+  ],
+  "gitextensions/gitextensions": [
+    "Git Extensions",
+    "gitextensions/gitextensions",
+    "开发",
+    "Git 仓库管理与提交历史",
+    "#8FE4AB"
+  ],
+  "mpvnet-player/mpv.net": [
+    "mpv.net",
+    "mpvnet-player/mpv.net",
+    "影音",
+    "视频与音频播放器",
+    "#C0ADFF"
+  ],
+  "luanti-org/luanti": [
+    "Luanti",
+    "luanti-org/luanti",
+    "游戏",
+    "沙盒与方块世界游戏平台",
+    "#FFA69C"
+  ],
+  "sharkdp/fd": [
+    "fd",
+    "sharkdp/fd",
+    "开发",
+    "命令行文件查找工具",
+    "#8FE4AB"
+  ],
+  "hluk/CopyQ": [
+    "CopyQ",
+    "hluk/CopyQ",
+    "效率",
+    "剪贴板分类管理",
+    "#88E6CB"
+  ],
+  "qarmin/czkawka": [
+    "Czkawka",
+    "qarmin/czkawka",
+    "系统工具",
+    "重复文件与相似图片",
+    "#96D4FF"
+  ],
+  "HandBrake/HandBrake": [
+    "HandBrake",
+    "HandBrake/HandBrake",
+    "影音",
+    "视频转码与压缩",
+    "#CAB3FF"
+  ],
+  "mltframework/shotcut": [
+    "Shotcut",
+    "mltframework/shotcut",
+    "影音",
+    "多轨视频剪辑",
+    "#CAB3FF"
+  ],
+  "mifi/lossless-cut": [
+    "LosslessCut",
+    "mifi/lossless-cut",
+    "影音",
+    "快速裁剪音视频",
+    "#CAB3FF"
+  ],
+  "audacity/audacity": [
+    "Audacity",
+    "audacity/audacity",
+    "影音",
+    "录音与音频剪辑",
+    "#CAB3FF"
+  ],
+  "flameshot-org/flameshot": [
+    "Flameshot",
+    "flameshot-org/flameshot",
+    "效率",
+    "截屏与标注",
+    "#88E6CB"
+  ],
+  "laurent22/joplin": [
+    "Joplin",
+    "laurent22/joplin",
+    "阅读",
+    "Markdown 笔记",
+    "#FFDB91"
+  ],
+  "Zettlr/Zettlr": [
+    "Zettlr",
+    "Zettlr/Zettlr",
+    "阅读",
+    "长文写作与文献管理",
+    "#FFDB91"
+  ],
+  "marktext/marktext": [
+    "MarkText",
+    "marktext/marktext",
+    "阅读",
+    "即时预览 Markdown",
+    "#FFDB91"
+  ],
+  "pdfarranger/pdfarranger": [
+    "PDF Arranger",
+    "pdfarranger/pdfarranger",
+    "阅读",
+    "PDF 拆分与合并",
+    "#FFDB91"
+  ],
+  "VSCodium/vscodium": [
+    "VSCodium",
+    "VSCodium/vscodium",
+    "开发",
+    "代码编辑器",
+    "#B4C5FF"
+  ],
+  "dbeaver/dbeaver": [
+    "DBeaver",
+    "dbeaver/dbeaver",
+    "开发",
+    "数据库客户端",
+    "#B4C5FF"
+  ],
+  "sqlitebrowser/sqlitebrowser": [
+    "DB Browser for SQLite",
+    "sqlitebrowser/sqlitebrowser",
+    "开发",
+    "SQLite 可视化编辑",
+    "#B4C5FF"
+  ],
+  "desktop/desktop": [
+    "GitHub Desktop",
+    "desktop/desktop",
+    "开发",
+    "图形化 Git 客户端",
+    "#B4C5FF"
+  ],
+  "Kong/insomnia": [
+    "Insomnia",
+    "Kong/insomnia",
+    "开发",
+    "接口调试",
+    "#B4C5FF"
+  ],
+  "godotengine/godot": [
+    "Godot",
+    "godotengine/godot",
+    "开发",
+    "游戏开发引擎",
+    "#B4C5FF"
+  ],
+  "OpenTTD/OpenTTD": [
+    "OpenTTD",
+    "OpenTTD/OpenTTD",
+    "游戏",
+    "运输经营模拟",
+    "#FFBCA8"
+  ],
+  "Anuken/Mindustry": [
+    "Mindustry",
+    "Anuken/Mindustry",
+    "游戏",
+    "自动化工厂与塔防",
+    "#FFBCA8"
+  ],
+  "supertuxkart/stk-code": [
+    "SuperTuxKart",
+    "supertuxkart/stk-code",
+    "游戏",
+    "卡丁车竞速",
+    "#FFBCA8"
+  ],
+  "OpenRCT2/OpenRCT2": [
+    "OpenRCT2",
+    "OpenRCT2/OpenRCT2",
+    "游戏",
+    "主题公园经营",
+    "#FFBCA8"
+  ],
+  "Warzone2100/warzone2100": [
+    "Warzone 2100",
+    "Warzone2100/warzone2100",
+    "游戏",
+    "即时战略与基地建设",
+    "#FFBCA8"
+  ],
+  "KDE/krita": [
+    "Krita",
+    "KDE/krita",
+    "影音",
+    "绘画与插画",
+    "#CAB3FF"
+  ],
+  "xournalpp/xournalpp": [
+    "Xournal++",
+    "xournalpp/xournalpp",
+    "阅读",
+    "手写笔记与 PDF 批注",
+    "#FFDB91"
+  ],
+  "FreeCAD/FreeCAD": [
+    "FreeCAD",
+    "FreeCAD/FreeCAD",
+    "开发",
+    "参数化三维建模",
+    "#B4C5FF"
+  ],
+  "peazip/PeaZip": [
+    "PeaZip",
+    "peazip/PeaZip",
+    "系统工具",
+    "压缩解压与归档",
+    "#96D4FF"
+  ],
+  "FreeTubeApp/FreeTube": [
+    "FreeTube",
+    "FreeTubeApp/FreeTube",
+    "影音",
+    "视频订阅与播放",
+    "#CAB3FF"
+  ],
+  "rustdesk/rustdesk": [
+    "RustDesk",
+    "rustdesk/rustdesk",
+    "效率",
+    "远程桌面协助",
+    "#88E6CB"
+  ],
+  "KDE/kdenlive": [
+    "Kdenlive",
+    "KDE/kdenlive",
+    "影音",
+    "视频编辑与字幕",
+    "#CAB3FF"
+  ],
+  "transmission/transmission": [
+    "Transmission",
+    "transmission/transmission",
+    "系统工具",
+    "种子下载与分享",
+    "#96D4FF"
+  ],
+  "mumble-voip/mumble": [
+    "Mumble",
+    "mumble-voip/mumble",
+    "影音",
+    "团队语音通话",
+    "#CAB3FF"
+  ],
+  "Stellarium/stellarium": [
+    "Stellarium",
+    "Stellarium/stellarium",
+    "阅读",
+    "星空与天文图鉴",
+    "#FFDB91"
+  ],
+  "PrismLauncher/PrismLauncher": [
+    "Prism Launcher",
+    "PrismLauncher/PrismLauncher",
+    "游戏",
+    "游戏实例与模组管理",
+    "#FFBCA8"
+  ],
+  "qbittorrent/qBittorrent": [
+    "qBittorrent",
+    "qbittorrent/qBittorrent",
+    "系统工具",
+    "BT 下载与队列管理",
+    "#96D4FF"
+  ],
+  "darktable-org/darktable": [
+    "darktable",
+    "darktable-org/darktable",
+    "影音",
+    "RAW 摄影后期处理",
+    "#CAB3FF"
+  ],
+  "RawTherapee/RawTherapee": [
+    "RawTherapee",
+    "RawTherapee/RawTherapee",
+    "影音",
+    "数码底片调色与降噪",
+    "#CAB3FF"
+  ],
+  "PintaProject/Pinta": [
+    "Pinta",
+    "PintaProject/Pinta",
+    "影音",
+    "轻量绘图与照片编辑",
+    "#CAB3FF"
+  ],
+  "OpenShot/openshot-qt": [
+    "OpenShot",
+    "OpenShot/openshot-qt",
+    "影音",
+    "视频剪辑与转场制作",
+    "#CAB3FF"
+  ],
+  "pencil2d/pencil": [
+    "Pencil2D",
+    "pencil2d/pencil",
+    "影音",
+    "手绘二维动画制作",
+    "#CAB3FF"
+  ],
+  "LMMS/lmms": [
+    "LMMS",
+    "LMMS/lmms",
+    "影音",
+    "音频编排与合成",
+    "#CAB3FF"
+  ],
+  "mixxxdj/mixxx": [
+    "Mixxx",
+    "mixxxdj/mixxx",
+    "影音",
+    "现场混音与节拍同步",
+    "#CAB3FF"
+  ],
+  "strawberrymusicplayer/strawberry": [
+    "Strawberry",
+    "strawberrymusicplayer/strawberry",
+    "影音",
+    "音乐收藏与播放",
+    "#CAB3FF"
+  ],
+  "clementine-player/Clementine": [
+    "Clementine",
+    "clementine-player/Clementine",
+    "影音",
+    "音乐库与播放列表",
+    "#CAB3FF"
+  ],
+  "metabrainz/picard": [
+    "MusicBrainz Picard",
+    "metabrainz/picard",
+    "影音",
+    "音频标签批量整理",
+    "#CAB3FF"
+  ],
+  "xbmc/xbmc": [
+    "Kodi",
+    "xbmc/xbmc",
+    "影音",
+    "家庭影音媒体中心",
+    "#CAB3FF"
+  ],
+  "smplayer-dev/smplayer": [
+    "SMPlayer",
+    "smplayer-dev/smplayer",
+    "影音",
+    "视频播放与字幕加载",
+    "#CAB3FF"
+  ],
+  "mpv-player/mpv": [
+    "mpv",
+    "mpv-player/mpv",
+    "影音",
+    "命令行视频播放器",
+    "#CAB3FF"
+  ],
+  "mean00/avidemux2": [
+    "Avidemux",
+    "mean00/avidemux2",
+    "影音",
+    "视频切割与编码",
+    "#CAB3FF"
+  ],
+  "kovidgoyal/calibre": [
+    "calibre",
+    "kovidgoyal/calibre",
+    "阅读",
+    "电子书格式转换与书库",
+    "#FFDB91"
+  ],
+  "Sigil-Ebook/Sigil": [
+    "Sigil",
+    "Sigil-Ebook/Sigil",
+    "阅读",
+    "EPUB 电子书制作",
+    "#FFDB91"
+  ],
+  "zotero/zotero": [
+    "Zotero",
+    "zotero/zotero",
+    "阅读",
+    "文献管理与引用",
+    "#FFDB91"
+  ],
+  "JabRef/jabref": [
+    "JabRef",
+    "JabRef/jabref",
+    "阅读",
+    "学术文献与 BibTeX 管理",
+    "#FFDB91"
+  ],
+  "pbek/QOwnNotes": [
+    "QOwnNotes",
+    "pbek/QOwnNotes",
+    "阅读",
+    "本地 Markdown 笔记",
+    "#FFDB91"
+  ],
+  "logseq/logseq": [
+    "Logseq",
+    "logseq/logseq",
+    "阅读",
+    "双向链接知识笔记",
+    "#FFDB91"
+  ],
+  "texstudio-org/texstudio": [
+    "TeXstudio",
+    "texstudio-org/texstudio",
+    "阅读",
+    "论文排版与公式编辑",
+    "#FFDB91"
+  ],
+  "ONLYOFFICE/DesktopEditors": [
+    "ONLYOFFICE",
+    "ONLYOFFICE/DesktopEditors",
+    "效率",
+    "本地办公文档编辑",
+    "#88E6CB"
+  ],
+  "jgraph/drawio-desktop": [
+    "draw.io",
+    "jgraph/drawio-desktop",
+    "效率",
+    "流程图与架构图绘制",
+    "#88E6CB"
+  ],
+  "freeplane/freeplane": [
+    "Freeplane",
+    "freeplane/freeplane",
+    "效率",
+    "思维导图与知识整理",
+    "#88E6CB"
+  ],
+  "Gnucash/gnucash": [
+    "GnuCash",
+    "Gnucash/gnucash",
+    "效率",
+    "家庭财务与复式记账",
+    "#88E6CB"
+  ],
+  "element-hq/element-desktop": [
+    "Element",
+    "element-hq/element-desktop",
+    "效率",
+    "Matrix 团队聊天",
+    "#88E6CB"
+  ],
+  "signalapp/Signal-Desktop": [
+    "Signal",
+    "signalapp/Signal-Desktop",
+    "效率",
+    "即时通讯桌面客户端",
+    "#88E6CB"
+  ],
+  "telegramdesktop/tdesktop": [
+    "Telegram Desktop",
+    "telegramdesktop/tdesktop",
+    "效率",
+    "群组聊天与文件分享",
+    "#88E6CB"
+  ],
+  "ferdium/ferdium-app": [
+    "Ferdium",
+    "ferdium/ferdium-app",
+    "效率",
+    "多账号消息聚合",
+    "#88E6CB"
+  ],
+  "zulip/zulip-desktop": [
+    "Zulip",
+    "zulip/zulip-desktop",
+    "效率",
+    "按主题组织团队消息",
+    "#88E6CB"
+  ],
+  "mattermost/desktop": [
+    "Mattermost",
+    "mattermost/desktop",
+    "效率",
+    "团队频道与协作",
+    "#88E6CB"
+  ],
+  "bitwarden/clients": [
+    "Bitwarden",
+    "bitwarden/clients",
+    "系统工具",
+    "密码库与跨端同步",
+    "#96D4FF"
+  ],
+  "cryptomator/cryptomator": [
+    "Cryptomator",
+    "cryptomator/cryptomator",
+    "系统工具",
+    "云盘文件本地加密",
+    "#96D4FF"
+  ],
+  "kopia/kopia": [
+    "KopiaUI",
+    "kopia/kopia",
+    "系统工具",
+    "文件快照与增量备份",
+    "#96D4FF"
+  ],
+  "Martchus/syncthingtray": [
+    "Syncthing Tray",
+    "Martchus/syncthingtray",
+    "系统工具",
+    "同步任务托盘管理",
+    "#96D4FF"
+  ],
+  "CalcProgrammer1/OpenRGB": [
+    "OpenRGB",
+    "CalcProgrammer1/OpenRGB",
+    "系统工具",
+    "电脑灯光控制",
+    "#96D4FF"
+  ],
+  "ungoogled-software/ungoogled-chromium": [
+    "Ungoogled Chromium",
+    "ungoogled-software/ungoogled-chromium",
+    "系统工具",
+    "精简浏览器",
+    "#96D4FF"
+  ],
+  "brave/brave-browser": [
+    "Brave",
+    "brave/brave-browser",
+    "系统工具",
+    "隐私浏览与标签管理",
+    "#96D4FF"
+  ],
+  "mozilla-firefox/firefox": [
+    "Firefox",
+    "mozilla-firefox/firefox",
+    "系统工具",
+    "网页浏览与扩展",
+    "#96D4FF"
+  ],
+  "geany/geany": [
+    "Geany",
+    "geany/geany",
+    "开发",
+    "轻量集成开发环境",
+    "#B4C5FF"
+  ],
+  "arduino/arduino-ide": [
+    "Arduino IDE",
+    "arduino/arduino-ide",
+    "开发",
+    "开发板编程与串口调试",
+    "#B4C5FF"
+  ],
+  "thonny/thonny": [
+    "Thonny",
+    "thonny/thonny",
+    "开发",
+    "Python 入门与调试",
+    "#B4C5FF"
+  ],
+  "spyder-ide/spyder": [
+    "Spyder",
+    "spyder-ide/spyder",
+    "开发",
+    "Python 科学计算",
+    "#B4C5FF"
+  ],
+  "git-cola/git-cola": [
+    "Git Cola",
+    "git-cola/git-cola",
+    "开发",
+    "图形化 Git 版本控制",
+    "#B4C5FF"
+  ],
+  "pulsar-edit/pulsar": [
+    "Pulsar",
+    "pulsar-edit/pulsar",
+    "开发",
+    "可扩展代码编辑器",
+    "#B4C5FF"
+  ],
+  "lapce/lapce": [
+    "Lapce",
+    "lapce/lapce",
+    "开发",
+    "Rust 编写的代码编辑器",
+    "#B4C5FF"
+  ],
+  "zed-industries/zed": [
+    "Zed",
+    "zed-industries/zed",
+    "开发",
+    "协作代码编辑器",
+    "#B4C5FF"
+  ],
+  "beekeeper-studio/beekeeper-studio": [
+    "Beekeeper Studio",
+    "beekeeper-studio/beekeeper-studio",
+    "开发",
+    "SQL 查询与数据库管理",
+    "#B4C5FF"
+  ],
+  "usebruno/bruno": [
+    "Bruno",
+    "usebruno/bruno",
+    "开发",
+    "本地 API 请求调试",
+    "#B4C5FF"
+  ],
+  "openscad/openscad": [
+    "OpenSCAD",
+    "openscad/openscad",
+    "开发",
+    "脚本化三维建模",
+    "#B4C5FF"
+  ],
+  "prusa3d/PrusaSlicer": [
+    "PrusaSlicer",
+    "prusa3d/PrusaSlicer",
+    "开发",
+    "三维打印模型切片",
+    "#B4C5FF"
+  ],
+  "SuperTux/supertux": [
+    "SuperTux",
+    "SuperTux/supertux",
+    "游戏",
+    "横版跳跃闯关",
+    "#FFBCA8"
+  ],
+  "endless-sky/endless-sky": [
+    "Endless Sky",
+    "endless-sky/endless-sky",
+    "游戏",
+    "太空探索与贸易",
+    "#FFBCA8"
+  ],
+  "OpenMW/openmw": [
+    "OpenMW",
+    "OpenMW/openmw",
+    "游戏",
+    "角色扮演游戏引擎，需自备游戏数据",
+    "#FFBCA8"
+  ],
+  "dolphin-emu/dolphin": [
+    "Dolphin",
+    "dolphin-emu/dolphin",
+    "游戏",
+    "主机模拟器，需自备授权游戏",
+    "#FFBCA8"
+  ],
+  "libretro/RetroArch": [
+    "RetroArch",
+    "libretro/RetroArch",
+    "游戏",
+    "复古游戏前端",
+    "#FFBCA8"
+  ],
+  "hrydgard/ppsspp": [
+    "PPSSPP",
+    "hrydgard/ppsspp",
+    "游戏",
+    "掌机模拟器，需自备授权游戏",
+    "#FFBCA8"
+  ],
+  "scummvm/scummvm": [
+    "ScummVM",
+    "scummvm/scummvm",
+    "游戏",
+    "经典冒险游戏运行平台",
+    "#FFBCA8"
+  ]
+}

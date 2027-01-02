@@ -5,6 +5,25 @@ param(
     [switch]$UseDefaultBundleCache
 )
 $ErrorActionPreference='Stop'
+# ProcessModule.FileName can contain DOS aliases while TEMP uses the long profile path.
+if (-not ('HubSmoke.LongPath' -as [type])) {
+    Add-Type -TypeDefinition @"
+using System.Runtime.InteropServices;
+using System.Text;
+namespace HubSmoke {
+    public static class LongPath {
+        [DllImport("kernel32.dll", CharSet=CharSet.Unicode, SetLastError=true)]
+        public static extern uint GetLongPathName(string path, StringBuilder buffer, uint capacity);
+    }
+}
+"@
+}
+function Resolve-HubSmokePath([string]$Path) {
+    $buffer=[Text.StringBuilder]::new(32768)
+    $length=[HubSmoke.LongPath]::GetLongPathName([IO.Path]::GetFullPath($Path),$buffer,$buffer.Capacity)
+    if ($length -eq 0 -or $length -ge $buffer.Capacity) { throw "Cannot resolve existing path $Path" }
+    return $buffer.ToString()
+}
 $source=(Resolve-Path -LiteralPath $Executable).Path
 if([IO.Path]::GetExtension($source) -ne '.exe'){throw 'Expected an executable built from this project.'}
 $evidence=[IO.Path]::GetFullPath($EvidenceDirectory)
@@ -17,6 +36,7 @@ $cache=Join-Path $run 'runtime-cache'
 if($UseDefaultBundleCache){$cache=Join-Path ([IO.Path]::GetTempPath()) '.net'}
 $invalidRoot=Join-Path $run 'empty-dotnet-root'
 foreach($directory in @($run,$exeDirectory,$cwd,$cache,$invalidRoot)){New-Item -ItemType Directory -Path $directory -Force | Out-Null}
+$cache=Resolve-HubSmokePath $cache
 $exe=Join-Path $exeDirectory ([IO.Path]::GetFileName($source))
 Copy-Item -LiteralPath $source -Destination $exe
 if(@(Get-ChildItem -LiteralPath $exeDirectory -Force).Count -ne 1){throw 'Probe directory must contain exactly one EXE.'}
@@ -95,12 +115,12 @@ try {
         if(-not $ready){throw ($phase+' startup did not show a window and finish initialization.')}
         $watch.Stop()
         $modules=@{}
-        foreach($module in $app.Modules){if($module.ModuleName -in @('coreclr.dll','e_sqlite3.dll','wpfgfx_cor3.dll')){$modules[$module.ModuleName]=$module.FileName}}
+        foreach($module in $app.Modules){if($module.ModuleName -in @('coreclr.dll','e_sqlite3.dll','wpfgfx_cor3.dll')){$modules[$module.ModuleName]=Resolve-HubSmokePath $module.FileName}}
         $result['observedModules']=$modules
         foreach($required in @('e_sqlite3.dll','wpfgfx_cor3.dll')){
             if(-not $modules.ContainsKey($required) -or -not $modules[$required].StartsWith($cache+[IO.Path]::DirectorySeparatorChar,[StringComparison]::OrdinalIgnoreCase)){throw ('Bundled native module not verified: '+$required)}
         }
-        if(-not $app.MainModule.FileName.Equals($exe,[StringComparison]::OrdinalIgnoreCase)){throw 'Unexpected application executable.'}
+        if(-not (Resolve-HubSmokePath $app.MainModule.FileName).Equals((Resolve-HubSmokePath $exe),[StringComparison]::OrdinalIgnoreCase)){throw 'Unexpected application executable.'}
         if($modules.ContainsKey('coreclr.dll')){
             if(-not $modules['coreclr.dll'].StartsWith($cache+[IO.Path]::DirectorySeparatorChar,[StringComparison]::OrdinalIgnoreCase)){throw 'Runtime loaded outside the bundle cache.'}
             $runtimeMode='bundle-cache-coreclr'

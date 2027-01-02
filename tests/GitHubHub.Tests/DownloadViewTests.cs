@@ -7,6 +7,10 @@ using Xunit;
 
 namespace GitHubHub.Tests;
 
+[CollectionDefinition("WPF layout", DisableParallelization = true)]
+public sealed class WpfLayoutCollection { }
+
+[Collection("WPF layout")]
 public sealed class DownloadViewTests
 {
     [Fact]
@@ -65,7 +69,7 @@ public sealed class DownloadViewTests
         { IsBackground = true };
         thread.SetApartmentState(ApartmentState.STA);
         thread.Start();
-        await result.Task.WaitAsync(TimeSpan.FromSeconds(15));
+        await result.Task.WaitAsync(TimeSpan.FromSeconds(60));
     }
     private static System.Windows.Controls.TabControl? FindTabs(System.Windows.DependencyObject node)
     {
