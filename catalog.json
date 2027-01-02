@@ -10,7 +10,7 @@
         "com.a10miaomiao.bilimiao"
       ],
       "checked": "2027-01-02",
-      "downloads": 90708,
+      "downloads": 90711,
       "language": "Kotlin",
       "published": "2026-12-24T17:45:56Z",
       "pushed": "2026-12-25T15:10:27Z",
@@ -74,12 +74,39 @@
         "com.ashkanrafiee.librecontactsbackup"
       ],
       "checked": "2027-01-02",
-      "downloads": 1826,
+      "downloads": 1827,
       "language": "Java",
       "published": "2026-12-31T11:34:33Z",
       "pushed": "2026-12-31T11:34:33Z",
       "stars": 37,
       "tag": "v2.12.0"
+    },
+    "AudileTeam/Audile": {
+      "added": "2027-01-02",
+      "app": [
+        "Audile",
+        "AudileTeam/Audile",
+        "影音",
+        "音乐识别应用",
+        "com.mrsep.musicrecognizer"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 140746,
+      "icon": {
+        "name": "/com.mrsep.musicrecognizer/en-US/icon_-y9-IJVSKtxBEir-3CYGSo7SDJO6OtJZQ0azOxD2iD8=.png",
+        "sha256": "fb2f7e2095522adc41122afedc26064a8ed20c93ba3ad2594346b33b10f6883f",
+        "size": 14468
+      },
+      "language": "Kotlin",
+      "published": "2026-12-17T17:19:07Z",
+      "pushed": "2027-01-01T13:07:39Z",
+      "shot": {
+        "name": "/com.mrsep.musicrecognizer/en-US/phoneScreenshots/06.png",
+        "sha256": "9fadcb51d38803e33e438f3cc4f265678963cb4de62e346bde2812d74b39387a",
+        "size": 111220
+      },
+      "stars": 1510,
+      "tag": "v1.22.1"
     },
     "Bartixxx32/Parked": {
       "app": [
@@ -106,7 +133,7 @@
         "com.best.deskclock"
       ],
       "checked": "2027-01-02",
-      "downloads": 124282,
+      "downloads": 124286,
       "language": "Java",
       "published": "2026-12-30T17:28:17Z",
       "pushed": "2026-12-30T17:28:42Z",
@@ -154,7 +181,7 @@
         "com.demizo.daily_you"
       ],
       "checked": "2027-01-02",
-      "downloads": 58919,
+      "downloads": 58925,
       "language": "Dart",
       "published": "2027-01-01T01:29:15Z",
       "pushed": "2027-01-01T20:41:31Z",
@@ -218,7 +245,7 @@
         "org.fossify.calendar"
       ],
       "checked": "2027-01-02",
-      "downloads": 283275,
+      "downloads": 283282,
       "language": "Kotlin",
       "published": "2026-11-07T16:07:42Z",
       "pushed": "2027-01-01T15:43:46Z",
@@ -235,7 +262,7 @@
         "org.fossify.documents"
       ],
       "checked": "2027-01-02",
-      "downloads": 23288,
+      "downloads": 23291,
       "icon": {
         "name": "/org.fossify.documents/en-US/icon_LWY7_HxIgSZ4TmqABJaYjUqXk-PZzpt_J3dC50An-Vg=.png",
         "sha256": "2d663bfc7c488126784e6a800496988d4a9793e3d9ce9b7f277742e74027f958",
@@ -261,7 +288,7 @@
         "org.fossify.filemanager"
       ],
       "checked": "2027-01-02",
-      "downloads": 156643,
+      "downloads": 156646,
       "language": "Kotlin",
       "published": "2026-11-21T17:08:59Z",
       "pushed": "2027-01-01T15:43:50Z",
@@ -277,7 +304,7 @@
         "org.fossify.gallery"
       ],
       "checked": "2027-01-02",
-      "downloads": 458575,
+      "downloads": 458586,
       "language": "Kotlin",
       "published": "2026-11-21T17:10:55Z",
       "pushed": "2027-01-01T15:43:32Z",
@@ -294,7 +321,7 @@
         "io.github.friesi23.mhabit"
       ],
       "checked": "2027-01-02",
-      "downloads": 59876,
+      "downloads": 59878,
       "icon": {
         "name": "/io.github.friesi23.mhabit/en-US/icon_LhGqG7TyafA54xZgAiLNVbBin35Pm4K9Gy9zOiz8SU0=.png",
         "sha256": "2e11aa1bb4f269f039e316600222cd55b0629f7e4f9b82bd1b2f733a2cfc494d",
@@ -311,6 +338,33 @@
       "stars": 1787,
       "tag": "v1.27.30+219"
     },
+    "Futsch1/medTimer": {
+      "added": "2027-01-02",
+      "app": [
+        "MedTimer: Med & Pill Reminder",
+        "Futsch1/medTimer",
+        "工具",
+        "药物和药丸提醒，带日志，完全离线，注重隐私",
+        "com.futsch1.medtimer"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 52726,
+      "icon": {
+        "name": "/com.futsch1.medtimer/en-US/icon_xLgkIq8ircRfYUyaODGW0Li4WgzWWPdrhrGaO9ZKVSU=.png",
+        "sha256": "c4b82422af22adc45f614c9a383196d0b8b85a0cd658f76b86b19a3bd64a5525",
+        "size": 36397
+      },
+      "language": "Kotlin",
+      "published": "2026-12-19T10:07:42Z",
+      "pushed": "2026-12-26T08:44:34Z",
+      "shot": {
+        "name": "/com.futsch1.medtimer/zh-CN/phoneScreenshots/6.png",
+        "sha256": "2989ef28d57850e0a7a80823375ccbb56e1b8d56e798c3663ce81c2fc87757eb",
+        "size": 87195
+      },
+      "stars": 710,
+      "tag": "v1.26.11"
+    },
     "Galaxy-rio/GraceLauncher": {
       "app": [
         "Grace Launcher",
@@ -320,7 +374,7 @@
         "com.galaxyrio.gracelauncher"
       ],
       "checked": "2027-01-02",
-      "downloads": 15631,
+      "downloads": 15633,
       "language": "Kotlin",
       "published": "2026-12-29T13:52:52Z",
       "pushed": "2027-01-01T07:48:37Z",
@@ -379,12 +433,39 @@
         "app.simple.peri"
       ],
       "checked": "2027-01-02",
-      "downloads": 45969,
+      "downloads": 45970,
       "language": "Kotlin",
       "published": "2026-12-26T03:02:58Z",
       "pushed": "2026-12-27T13:35:52Z",
       "stars": 764,
       "tag": "v9.9.0"
+    },
+    "HarlonWang/TrendingAI": {
+      "added": "2027-01-02",
+      "app": [
+        "Trending AI: Tech News & Picks",
+        "HarlonWang/TrendingAI",
+        "阅读",
+        "热门开源项目、技术新闻、新产品每日 AI 精选，中文解读",
+        "whl.trending.ai"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 8553,
+      "icon": {
+        "name": "/whl.trending.ai/zh-CN/icon_OMcBkXr0Hl2hgFFtzl1ShhzXqy2M1CCTi66I1YSoJZU=.png",
+        "sha256": "38c701917af41e5da180516dce5d52861cd7ab2d8cd420938bae88d584a82595",
+        "size": 11970
+      },
+      "language": "Kotlin",
+      "published": "2026-12-22T06:11:52Z",
+      "pushed": "2026-12-28T08:28:07Z",
+      "shot": {
+        "name": "/whl.trending.ai/zh-CN/phoneScreenshots/04_ai_assistant.png",
+        "sha256": "126b5b3b64d8cef94fd9f940ae9dc62aa03359b2cdf6de21a0e5a66be327a844",
+        "size": 131437
+      },
+      "stars": 282,
+      "tag": "1.13.0"
     },
     "IamAndelib/Tally-android": {
       "app": [
@@ -395,7 +476,7 @@
         "app.tally.expenses"
       ],
       "checked": "2027-01-02",
-      "downloads": 3415,
+      "downloads": 3418,
       "language": "JavaScript",
       "published": "2027-01-01T13:50:15Z",
       "pushed": "2027-01-01T13:50:14Z",
@@ -475,7 +556,7 @@
         "com.kunzisoft.keepass.libre"
       ],
       "checked": "2027-01-02",
-      "downloads": 553990,
+      "downloads": 553996,
       "language": "Kotlin",
       "published": "2026-12-24T16:43:13Z",
       "pushed": "2026-12-24T16:37:07Z",
@@ -507,7 +588,7 @@
         "app.local1st.files"
       ],
       "checked": "2027-01-02",
-      "downloads": 7434,
+      "downloads": 7435,
       "language": "Kotlin",
       "published": "2026-12-20T12:34:36Z",
       "pushed": "2027-01-01T01:59:52Z",
@@ -524,7 +605,7 @@
         "com.prayer_times"
       ],
       "checked": "2027-01-02",
-      "downloads": 3929875,
+      "downloads": 3929876,
       "icon": {
         "name": "/com.prayer_times/en-US/icon_sfJSGlR4HZXhltyTaYj85NDwX7ub5k5pMOLi2PjP9Ys=.png",
         "sha256": "b1f2521a54781d95e196dc936988fce4d0f05fbb9be64e6930e2e2d8f8cff58b",
@@ -550,7 +631,7 @@
         "org.oxycblt.auxio"
       ],
       "checked": "2027-01-02",
-      "downloads": 206514,
+      "downloads": 206522,
       "language": "Kotlin",
       "published": "2026-08-04T04:07:24Z",
       "pushed": "2027-01-01T04:06:11Z",
@@ -626,7 +707,7 @@
         "com.inspiredandroid.kai"
       ],
       "checked": "2027-01-02",
-      "downloads": 72434,
+      "downloads": 72435,
       "icon": {
         "name": "/com.inspiredandroid.kai/en-US/icon_VTCPE1V9JrPYWJrHEkMuMTypnHMdSecnJVkcEJumEMk=.png",
         "sha256": "55308f13557d26b3d8589ac712432e313ca99c731d49e72725591c109ba610c9",
@@ -668,7 +749,7 @@
         "cn.super12138.todo"
       ],
       "checked": "2027-01-02",
-      "downloads": 3361,
+      "downloads": 3363,
       "language": "Kotlin",
       "published": "2026-11-01T04:21:36Z",
       "pushed": "2026-12-20T13:32:32Z",
@@ -684,7 +765,7 @@
         "com.amaze.filemanager"
       ],
       "checked": "2027-01-02",
-      "downloads": 392629,
+      "downloads": 392637,
       "language": "Kotlin",
       "published": "2026-11-29T19:23:27Z",
       "pushed": "2026-12-31T16:49:18Z",
@@ -700,11 +781,11 @@
         "org.schabi.newpipe"
       ],
       "checked": "2027-01-02",
-      "downloads": 19142973,
+      "downloads": 19143086,
       "language": "Java",
       "published": "2026-12-30T20:58:57Z",
       "pushed": "2027-01-01T17:07:38Z",
-      "stars": 41760,
+      "stars": 41759,
       "tag": "v0.29.4"
     },
     "VREMSoftwareDevelopment/WifiAnalyzer": {
@@ -716,7 +797,7 @@
         "com.vrem.wifianalyzer"
       ],
       "checked": "2027-01-02",
-      "downloads": 111283,
+      "downloads": 111287,
       "language": "Kotlin",
       "published": "2026-07-01T12:37:27Z",
       "pushed": "2026-12-27T16:04:54Z",
@@ -732,7 +813,7 @@
         "cn.yooss.moodiary"
       ],
       "checked": "2027-01-02",
-      "downloads": 15681,
+      "downloads": 15682,
       "language": "Dart",
       "published": "2026-11-30T17:59:33Z",
       "pushed": "2027-01-01T12:53:52Z",
@@ -764,7 +845,7 @@
         "com.aistra.hail"
       ],
       "checked": "2027-01-02",
-      "downloads": 415125,
+      "downloads": 415147,
       "language": "Kotlin",
       "published": "2026-08-26T07:23:01Z",
       "pushed": "2026-12-26T12:06:23Z",
@@ -780,7 +861,7 @@
         "com.anindra.messages"
       ],
       "checked": "2027-01-02",
-      "downloads": 4875,
+      "downloads": 4877,
       "language": "Kotlin",
       "published": "2026-12-31T09:42:30Z",
       "pushed": "2027-01-01T12:54:51Z",
@@ -796,7 +877,7 @@
         "com.android.gpstest.osmdroid"
       ],
       "checked": "2027-01-02",
-      "downloads": 58687,
+      "downloads": 58689,
       "language": "Kotlin",
       "published": "2026-11-28T00:03:44Z",
       "pushed": "2027-01-02T02:52:24Z",
@@ -828,7 +909,7 @@
         "com.blockdrop.game"
       ],
       "checked": "2027-01-02",
-      "downloads": 12816,
+      "downloads": 12817,
       "language": "Dart",
       "published": "2026-12-23T01:16:35Z",
       "pushed": "2026-12-30T03:15:33Z",
@@ -844,7 +925,7 @@
         "com.presley.flexify"
       ],
       "checked": "2027-01-02",
-      "downloads": 73145,
+      "downloads": 73146,
       "language": "Dart",
       "published": "2026-12-30T21:18:28Z",
       "pushed": "2027-01-02T01:55:36Z",
@@ -860,12 +941,39 @@
         "com.chiller3.basicsync"
       ],
       "checked": "2027-01-02",
-      "downloads": 67009,
+      "downloads": 67011,
       "language": "Kotlin",
       "published": "2026-12-18T02:20:54Z",
       "pushed": "2027-01-01T00:16:11Z",
       "stars": 854,
       "tag": "v3.35"
+    },
+    "chenxiaolong/RSAF": {
+      "added": "2027-01-02",
+      "app": [
+        "RSAF",
+        "chenxiaolong/RSAF",
+        "文件",
+        "适用于 rclone 的 Android 存储访问框架文件提供程序",
+        "com.chiller3.rsaf"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 74178,
+      "icon": {
+        "name": "/com.chiller3.rsaf/en-US/icon_3hJvtnMjbJKdeBKbcdpLB2EISNSBJGz-e40H9JzdAgo=.png",
+        "sha256": "de126fb673236c929d78129b71da4b07610848d481246cfe7b8d07f49cdd020a",
+        "size": 11741
+      },
+      "language": "Kotlin",
+      "published": "2026-12-18T01:56:37Z",
+      "pushed": "2026-12-26T01:58:41Z",
+      "shot": {
+        "name": "/com.chiller3.rsaf/en-US/phoneScreenshots/dark.png",
+        "sha256": "45de921d58ca8065b75ce801c903972d0c2ac66aaa4a77f51b585d0494bda0f5",
+        "size": 255906
+      },
+      "stars": 1119,
+      "tag": "v4.24"
     },
     "chmouel/liseur": {
       "app": [
@@ -892,7 +1000,7 @@
         "com.darkempire78.opencalculator"
       ],
       "checked": "2027-01-02",
-      "downloads": 46311,
+      "downloads": 46312,
       "language": "Kotlin",
       "published": "2025-09-21T14:45:14Z",
       "pushed": "2026-07-10T14:17:39Z",
@@ -908,7 +1016,7 @@
         "com.github.andreyasadchy.xtra"
       ],
       "checked": "2027-01-02",
-      "downloads": 4914,
+      "downloads": 4922,
       "language": "Kotlin",
       "published": "2026-12-29T18:02:26Z",
       "pushed": "2026-12-29T18:02:21Z",
@@ -940,7 +1048,7 @@
         "com.github.cvzi.screenshottile"
       ],
       "checked": "2027-01-02",
-      "downloads": 33906,
+      "downloads": 33929,
       "language": "Kotlin",
       "published": "2026-09-26T23:34:10Z",
       "pushed": "2026-12-17T11:09:43Z",
@@ -972,11 +1080,11 @@
         "eu.darken.sdmse"
       ],
       "checked": "2027-01-02",
-      "downloads": 2090787,
+      "downloads": 2090831,
       "language": "Kotlin",
       "published": "2026-12-11T22:31:07Z",
       "pushed": "2027-01-01T21:14:03Z",
-      "stars": 8936,
+      "stars": 8937,
       "tag": "v2.3.0-rc0"
     },
     "deckerst/aves": {
@@ -988,7 +1096,7 @@
         "deckers.thibault.aves.libre"
       ],
       "checked": "2027-01-02",
-      "downloads": 697920,
+      "downloads": 697961,
       "language": "Dart",
       "published": "2026-12-05T12:00:16Z",
       "pushed": "2026-12-31T09:24:40Z",
@@ -1004,7 +1112,7 @@
         "com.b44t.messenger"
       ],
       "checked": "2027-01-02",
-      "downloads": 80358,
+      "downloads": 80361,
       "language": "Java",
       "published": "2026-12-24T12:08:42Z",
       "pushed": "2026-12-30T16:37:38Z",
@@ -1043,6 +1151,33 @@
       "stars": 36,
       "tag": "v1.16.0"
     },
+    "dima-xd/armbat": {
+      "added": "2027-01-02",
+      "app": [
+        "Armbat",
+        "dima-xd/armbat",
+        "工具",
+        "在仅支持 64 位的 Android 上运行 32 位 ARM 应用",
+        "dev.armbat"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 14930,
+      "icon": {
+        "name": "/dev.armbat/en-US/icon_5D8kgRrwrvQni_PMmCfzim7icpSS7UsfNcnqTRWqlbk=.png",
+        "sha256": "e43f24811af0aef4278bf3cc9827f38a6ee2729492ed4b1f35c9ea4d15aa95b9",
+        "size": 30060
+      },
+      "language": "C++",
+      "published": "2026-12-27T14:10:07Z",
+      "pushed": "2027-01-01T14:01:24Z",
+      "shot": {
+        "name": "/dev.armbat/en-US/phoneScreenshots/1.jpg",
+        "sha256": "a2d30670ad75465321943e34ca33b3770913a345ae22189e0c6d59a4b773b067",
+        "size": 174551
+      },
+      "stars": 256,
+      "tag": "v0.3.0"
+    },
     "duckduckgo/Android": {
       "app": [
         "DuckDuckGo Privacy Browser",
@@ -1052,7 +1187,7 @@
         "com.duckduckgo.mobile.android"
       ],
       "checked": "2027-01-02",
-      "downloads": 1235124,
+      "downloads": 1235133,
       "language": "Kotlin",
       "published": "2026-12-14T14:19:07Z",
       "pushed": "2027-01-02T03:22:24Z",
@@ -1068,7 +1203,7 @@
         "com.emanuelef.remote_capture"
       ],
       "checked": "2027-01-02",
-      "downloads": 258439,
+      "downloads": 258445,
       "language": "Java",
       "published": "2026-11-23T17:50:00Z",
       "pushed": "2026-12-29T10:38:25Z",
@@ -1148,7 +1283,7 @@
         "com.foobnix.pdf.reader"
       ],
       "checked": "2027-01-02",
-      "downloads": 442796,
+      "downloads": 442846,
       "language": "C",
       "published": "2026-12-29T15:39:27Z",
       "pushed": "2026-12-31T19:34:53Z",
@@ -1181,7 +1316,7 @@
         "sh.paseo"
       ],
       "checked": "2027-01-02",
-      "downloads": 29184927,
+      "downloads": 29187018,
       "icon": {
         "name": "/sh.paseo/en-US/icon_fQ6qko-lBCWEeA13DmYJ0JHuONML4hfYNlq1w0dB20Q=.png",
         "sha256": "7d0eaa928fa5042584780d770e6609d091ee38d30be217d8365ab5c34741db44",
@@ -1189,7 +1324,7 @@
       },
       "language": "TypeScript",
       "published": "2027-01-01T09:04:38Z",
-      "pushed": "2027-01-02T03:34:49Z",
+      "pushed": "2027-01-02T03:51:58Z",
       "shot": {
         "name": "/sh.paseo/en-US/phoneScreenshots/1.png",
         "sha256": "950ea8497a86cda2c37f688fc6ae847b851b2c25d45f2ff1d2884a819cb3b314",
@@ -1234,7 +1369,7 @@
         "net.gsantner.markor"
       ],
       "checked": "2027-01-02",
-      "downloads": 205057,
+      "downloads": 205061,
       "language": "Java",
       "published": "2026-10-25T21:23:23Z",
       "pushed": "2026-12-31T19:05:16Z",
@@ -1250,7 +1385,7 @@
         "com.gaurav.avnc"
       ],
       "checked": "2027-01-02",
-      "downloads": 65790,
+      "downloads": 65791,
       "language": "Kotlin",
       "published": "2026-08-05T10:23:05Z",
       "pushed": "2026-09-12T16:33:07Z",
@@ -1266,7 +1401,7 @@
         "app.omnitext"
       ],
       "checked": "2027-01-02",
-      "downloads": 2928,
+      "downloads": 2929,
       "language": "TypeScript",
       "published": "2026-12-29T12:21:04Z",
       "pushed": "2027-01-01T18:22:31Z",
@@ -1298,7 +1433,7 @@
         "com.iakmds.librecamera"
       ],
       "checked": "2027-01-02",
-      "downloads": 48275,
+      "downloads": 48276,
       "language": "Dart",
       "published": "2026-09-25T11:52:48Z",
       "pushed": "2026-12-19T09:32:11Z",
@@ -1315,7 +1450,7 @@
         "org.jellyfin.androidtv"
       ],
       "checked": "2027-01-02",
-      "downloads": 577902,
+      "downloads": 577921,
       "icon": {
         "name": "/org.jellyfin.androidtv/en-US/icon_WNAOP6fEejq3JZi4eaiyummteKMOE_-M95RYCVQtFro=.png",
         "sha256": "58d00e3fa7c47a3ab72598b879a8b2ba69ad78a30e13ff8cf7945809542d16ba",
@@ -1342,7 +1477,7 @@
         "com.jemcik.jemrec"
       ],
       "checked": "2027-01-02",
-      "downloads": 14485,
+      "downloads": 14490,
       "icon": {
         "name": "/com.jemcik.jemrec/en-US/icon_xxUcALtqgfFXxxo0RsVsSb62iceRZbBjef9as-yVmOg=.png",
         "sha256": "c7151c00bb6a81f157c71a3446c56c49beb689c79165b06379ff5ab3ec9598e8",
@@ -1395,7 +1530,7 @@
         "com.capyreader.app"
       ],
       "checked": "2027-01-02",
-      "downloads": 154546,
+      "downloads": 154547,
       "language": "Kotlin",
       "published": "2026-12-18T14:28:23Z",
       "pushed": "2027-01-01T22:49:28Z",
@@ -1411,7 +1546,7 @@
         "cc.skysparkle.fogwave"
       ],
       "checked": "2027-01-02",
-      "downloads": 132,
+      "downloads": 133,
       "language": "Kotlin",
       "published": "2026-12-29T12:15:23Z",
       "pushed": "2026-12-30T15:36:49Z",
@@ -1427,7 +1562,7 @@
         "cc.skysparkle.matewave"
       ],
       "checked": "2027-01-02",
-      "downloads": 974,
+      "downloads": 975,
       "language": "Kotlin",
       "published": "2026-12-29T12:05:39Z",
       "pushed": "2026-12-30T15:36:46Z",
@@ -1443,7 +1578,7 @@
         "com.kgurgul.cpuinfo"
       ],
       "checked": "2027-01-02",
-      "downloads": 69560,
+      "downloads": 69568,
       "language": "Kotlin",
       "published": "2026-12-28T08:27:22Z",
       "pushed": "2027-01-01T14:40:16Z",
@@ -1459,11 +1594,11 @@
         "zed.rainxch.githubstore"
       ],
       "checked": "2027-01-02",
-      "downloads": 1489844,
+      "downloads": 1490348,
       "language": "Kotlin",
       "published": "2026-10-24T06:23:03Z",
       "pushed": "2027-01-01T17:25:07Z",
-      "stars": 29159,
+      "stars": 29164,
       "tag": "v1.9.4"
     },
     "kylecorry31/Trail-Sense": {
@@ -1475,7 +1610,7 @@
         "com.kylecorry.trail_sense"
       ],
       "checked": "2027-01-02",
-      "downloads": 160251,
+      "downloads": 160254,
       "language": "Kotlin",
       "published": "2026-12-05T11:10:56Z",
       "pushed": "2027-01-01T02:33:01Z",
@@ -1492,7 +1627,7 @@
         "com.svenjacobs.app.leon"
       ],
       "checked": "2027-01-02",
-      "downloads": 35033,
+      "downloads": 35036,
       "icon": {
         "name": "/com.svenjacobs.app.leon/en-US/icon_0TpKYOySnqGg3Zf5j2DvaPsQPvwixVKjjeUnG5gMJZ4=.png",
         "sha256": "d13a4a60ec929ea1a0dd97f98f60ef68fb103efc22c552a38de5271b980c259e",
@@ -1546,7 +1681,7 @@
         "com.merxury.blocker"
       ],
       "checked": "2027-01-02",
-      "downloads": 75969,
+      "downloads": 75972,
       "icon": {
         "name": "/com.merxury.blocker/zh-CN/icon_mXCxWmESLu0e9qtGawEu6RRgI_KunQfdGaZEyEksqGE=.png",
         "sha256": "9970b15a61122eed1ef6ab466b012ee9146023f2ae9d07dd19a644c8492ca861",
@@ -1588,11 +1723,11 @@
         "org.localsend.localsend_app"
       ],
       "checked": "2027-01-02",
-      "downloads": 19097801,
+      "downloads": 19098516,
       "language": "Dart",
       "published": "2026-12-12T13:22:09Z",
       "pushed": "2026-12-25T20:56:49Z",
-      "stars": 107876,
+      "stars": 107882,
       "tag": "v1.19.1"
     },
     "lz233/Tarnhelm": {
@@ -1604,7 +1739,7 @@
         "cn.ac.lz233.tarnhelm"
       ],
       "checked": "2027-01-02",
-      "downloads": 11044,
+      "downloads": 11045,
       "language": "Kotlin",
       "published": "2026-12-04T18:43:29Z",
       "pushed": "2026-12-04T18:43:28Z",
@@ -1652,7 +1787,7 @@
         "com.mardous.booming"
       ],
       "checked": "2027-01-02",
-      "downloads": 65345,
+      "downloads": 65349,
       "language": "Kotlin",
       "published": "2026-12-19T19:23:32Z",
       "pushed": "2026-12-27T21:04:51Z",
@@ -1668,7 +1803,7 @@
         "de.markusfisch.android.binaryeye"
       ],
       "checked": "2027-01-02",
-      "downloads": 226478,
+      "downloads": 226484,
       "language": "Kotlin",
       "published": "2026-12-30T21:14:36Z",
       "pushed": "2027-01-01T17:45:05Z",
@@ -1684,7 +1819,7 @@
         "de.markusfisch.android.shadereditor"
       ],
       "checked": "2027-01-02",
-      "downloads": 5409,
+      "downloads": 5410,
       "language": "Java",
       "published": "2026-10-09T17:52:32Z",
       "pushed": "2026-12-28T06:51:03Z",
@@ -1716,7 +1851,7 @@
         "app.marmalade.stt"
       ],
       "checked": "2027-01-02",
-      "downloads": 3965,
+      "downloads": 3967,
       "language": "Kotlin",
       "published": "2026-12-23T04:38:29Z",
       "pushed": "2026-12-23T04:38:17Z",
@@ -1732,7 +1867,7 @@
         "app.marmalade.tts"
       ],
       "checked": "2027-01-02",
-      "downloads": 5813,
+      "downloads": 5814,
       "language": "Kotlin",
       "published": "2026-12-28T19:10:03Z",
       "pushed": "2026-12-29T20:16:26Z",
@@ -1775,7 +1910,7 @@
         "com.brouken.player"
       ],
       "checked": "2027-01-02",
-      "downloads": 220942,
+      "downloads": 220950,
       "language": "Java",
       "published": "2026-11-12T19:54:27Z",
       "pushed": "2026-12-25T22:58:01Z",
@@ -1839,7 +1974,7 @@
         "com.health.openscale"
       ],
       "checked": "2027-01-02",
-      "downloads": 36476,
+      "downloads": 36477,
       "language": "Kotlin",
       "published": "2026-12-12T14:28:42Z",
       "pushed": "2027-01-01T18:49:59Z",
@@ -1855,7 +1990,7 @@
         "at.tomtasche.reader"
       ],
       "checked": "2027-01-02",
-      "downloads": 120612,
+      "downloads": 120620,
       "language": "Kotlin",
       "published": "2026-12-28T14:31:14Z",
       "pushed": "2027-01-01T21:45:52Z",
@@ -1871,7 +2006,7 @@
         "app.organicmaps"
       ],
       "checked": "2027-01-02",
-      "downloads": 853075,
+      "downloads": 853099,
       "language": "C++",
       "published": "2026-12-26T12:13:08Z",
       "pushed": "2027-01-01T22:06:17Z",
@@ -1919,7 +2054,7 @@
         "com.ismartcoding.plain"
       ],
       "checked": "2027-01-02",
-      "downloads": 122611,
+      "downloads": 122636,
       "language": "Kotlin",
       "published": "2027-01-02T03:07:32Z",
       "pushed": "2027-01-01T20:52:44Z",
@@ -1935,7 +2070,7 @@
         "com.paperknifeplus.app"
       ],
       "checked": "2027-01-02",
-      "downloads": 14190,
+      "downloads": 14191,
       "language": "Kotlin",
       "published": "2026-12-09T15:50:48Z",
       "pushed": "2027-01-02T03:07:14Z",
@@ -1951,7 +2086,7 @@
         "com.github.catfriend1.syncthingfork"
       ],
       "checked": "2027-01-02",
-      "downloads": 1845342,
+      "downloads": 1845447,
       "language": "Java",
       "published": "2026-12-15T13:24:38Z",
       "pushed": "2027-01-01T08:27:05Z",
@@ -1999,11 +2134,11 @@
         "com.carriez.flutter_hbb"
       ],
       "checked": "2027-01-02",
-      "downloads": 95437132,
+      "downloads": 95439214,
       "language": "Rust",
       "published": "2026-12-08T11:40:02Z",
       "pushed": "2027-01-01T16:15:34Z",
-      "stars": 139132,
+      "stars": 139133,
       "tag": "1.5.5"
     },
     "samthegliderpilot/GoDroid": {
@@ -2047,7 +2182,7 @@
         "com.activitymanager"
       ],
       "checked": "2027-01-02",
-      "downloads": 74731,
+      "downloads": 74732,
       "language": "Kotlin",
       "published": "2026-12-28T18:06:32Z",
       "pushed": "2027-01-01T09:54:33Z",
@@ -2111,7 +2246,7 @@
         "com.nononsenseapps.feeder"
       ],
       "checked": "2027-01-02",
-      "downloads": 220223,
+      "downloads": 220225,
       "language": "Kotlin",
       "published": "2026-11-22T21:12:10Z",
       "pushed": "2026-12-30T07:12:41Z",
@@ -2127,7 +2262,7 @@
         "de.westnordost.streetcomplete"
       ],
       "checked": "2027-01-02",
-      "downloads": 81291,
+      "downloads": 81292,
       "language": "Kotlin",
       "published": "2026-12-16T02:13:21Z",
       "pushed": "2026-12-28T00:01:09Z",
@@ -2159,7 +2294,7 @@
         "org.tasks"
       ],
       "checked": "2027-01-02",
-      "downloads": 1147767,
+      "downloads": 1147817,
       "language": "Kotlin",
       "published": "2027-01-01T00:29:16Z",
       "pushed": "2027-01-02T03:15:17Z",
@@ -2175,11 +2310,11 @@
         "com.termux"
       ],
       "checked": "2027-01-02",
-      "downloads": 12267203,
+      "downloads": 12267467,
       "language": "Java",
       "published": "2025-05-22T22:47:26Z",
       "pushed": "2026-12-19T23:24:42Z",
-      "stars": 68436,
+      "stars": 68437,
       "tag": "v0.118.3"
     },
     "trynoice/android-app": {
