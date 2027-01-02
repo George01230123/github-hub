@@ -1,0 +1,1842 @@
+{
+  "localsend/localsend": {
+    "stars": 107873,
+    "downloads": 19096708,
+    "pushed": "2026-12-25T20:56:49Z",
+    "language": "Dart",
+    "tag": "v1.19.1",
+    "published": "2026-12-12T13:22:09Z",
+    "app": [
+      "LocalSend",
+      "localsend/localsend",
+      "效率",
+      "局域网文件互传",
+      "org.localsend.localsend_app"
+    ],
+    "checked": "2027-01-02"
+  },
+  "TeamNewPipe/NewPipe": {
+    "stars": 41761,
+    "downloads": 19142713,
+    "pushed": "2027-01-01T17:07:38Z",
+    "language": "Java",
+    "tag": "v0.29.4",
+    "published": "2026-12-30T20:58:57Z",
+    "app": [
+      "NewPipe",
+      "TeamNewPipe/NewPipe",
+      "影音",
+      "视频订阅与播放",
+      "org.schabi.newpipe"
+    ],
+    "checked": "2027-01-02"
+  },
+  "FossifyOrg/Gallery": {
+    "stars": 4114,
+    "downloads": 458562,
+    "pushed": "2027-01-01T15:43:32Z",
+    "language": "Kotlin",
+    "tag": "1.14.3",
+    "published": "2026-11-21T17:10:55Z",
+    "app": [
+      "Fossify Gallery",
+      "FossifyOrg/Gallery",
+      "影音",
+      "相册与照片管理",
+      "org.fossify.gallery"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Etar-Group/Etar-Calendar": {
+    "stars": 2660,
+    "downloads": 24052,
+    "pushed": "2027-01-01T20:51:41Z",
+    "language": "Java",
+    "tag": "v1.0.59",
+    "published": "2026-12-11T14:33:40Z",
+    "app": [
+      "Etar",
+      "Etar-Group/Etar-Calendar",
+      "效率",
+      "日程与提醒",
+      "ws.xsoh.etar"
+    ],
+    "checked": "2027-01-02"
+  },
+  "AntennaPod/AntennaPod": {
+    "stars": 8521,
+    "downloads": 0,
+    "pushed": "2027-01-01T23:04:00Z",
+    "language": "Java",
+    "tag": "3.13.0",
+    "published": "2026-11-22T14:12:43Z",
+    "app": [
+      "AntennaPod",
+      "AntennaPod/AntennaPod",
+      "影音",
+      "播客订阅与离线收听",
+      "de.danoeh.antennapod"
+    ],
+    "checked": "2027-01-02"
+  },
+  "gsantner/markor": {
+    "stars": 6661,
+    "downloads": 205044,
+    "pushed": "2026-12-31T19:05:16Z",
+    "language": "Java",
+    "tag": "v2026.10.0",
+    "published": "2026-10-25T21:23:23Z",
+    "app": [
+      "Markor",
+      "gsantner/markor",
+      "阅读",
+      "Markdown 笔记",
+      "net.gsantner.markor"
+    ],
+    "checked": "2027-01-02"
+  },
+  "FossifyOrg/File-Manager": {
+    "stars": 1982,
+    "downloads": 156641,
+    "pushed": "2027-01-01T15:43:50Z",
+    "language": "Kotlin",
+    "tag": "1.6.5",
+    "published": "2026-11-21T17:08:59Z",
+    "app": [
+      "Fossify Files",
+      "FossifyOrg/File-Manager",
+      "工具",
+      "本地文件整理",
+      "org.fossify.filemanager"
+    ],
+    "checked": "2027-01-02"
+  },
+  "FossifyOrg/Calendar": {
+    "stars": 2367,
+    "downloads": 283268,
+    "pushed": "2027-01-01T15:43:46Z",
+    "language": "Kotlin",
+    "tag": "1.12.2",
+    "published": "2026-11-07T16:07:42Z",
+    "app": [
+      "Fossify Calendar",
+      "FossifyOrg/Calendar",
+      "效率",
+      "本地日历",
+      "org.fossify.calendar"
+    ],
+    "checked": "2027-01-02"
+  },
+  "foobnix/LibreraReader": {
+    "stars": 5225,
+    "downloads": 442744,
+    "pushed": "2026-12-31T19:34:53Z",
+    "language": "C",
+    "tag": "10.3.10",
+    "published": "2026-12-29T15:39:27Z",
+    "app": [
+      "Librera Reader",
+      "foobnix/LibreraReader",
+      "阅读",
+      "多格式电子书",
+      "com.foobnix.pdf.reader"
+    ],
+    "checked": "2027-01-02"
+  },
+  "spacecowboy/Feeder": {
+    "stars": 3213,
+    "downloads": 220219,
+    "pushed": "2026-12-30T07:12:41Z",
+    "language": "Kotlin",
+    "tag": "2.26.0",
+    "published": "2026-11-22T21:12:10Z",
+    "app": [
+      "Feeder",
+      "spacecowboy/Feeder",
+      "阅读",
+      "RSS 聚合阅读",
+      "com.nononsenseapps.feeder"
+    ],
+    "checked": "2027-01-02"
+  },
+  "organicmaps/organicmaps": {
+    "stars": 16564,
+    "downloads": 853061,
+    "pushed": "2027-01-01T22:06:17Z",
+    "language": "C++",
+    "tag": "2026.12.26-2-android",
+    "published": "2026-12-26T12:13:08Z",
+    "app": [
+      "Organic Maps",
+      "organicmaps/organicmaps",
+      "工具",
+      "离线地图与导航",
+      "app.organicmaps"
+    ],
+    "checked": "2027-01-02"
+  },
+  "termux/termux-app": {
+    "stars": 68431,
+    "downloads": 12266742,
+    "pushed": "2026-12-19T23:24:42Z",
+    "language": "Java",
+    "tag": "v0.118.3",
+    "published": "2025-05-22T22:47:26Z",
+    "app": [
+      "Termux",
+      "termux/termux-app",
+      "工具",
+      "移动终端",
+      "com.termux"
+    ],
+    "checked": "2027-01-02"
+  },
+  "tasks/tasks": {
+    "stars": 5933,
+    "downloads": 1147665,
+    "pushed": "2027-01-01T19:05:01Z",
+    "language": "Kotlin",
+    "tag": "15.16.1",
+    "published": "2027-01-01T00:29:16Z",
+    "app": [
+      "Tasks.org",
+      "tasks/tasks",
+      "效率",
+      "待办事项与清单",
+      "org.tasks"
+    ],
+    "checked": "2027-01-02"
+  },
+  "OxygenCobalt/Auxio": {
+    "stars": 4653,
+    "downloads": 206505,
+    "pushed": "2027-01-01T04:06:11Z",
+    "language": "Kotlin",
+    "tag": "v4.1.5",
+    "published": "2026-08-04T04:07:24Z",
+    "app": [
+      "Auxio",
+      "OxygenCobalt/Auxio",
+      "影音",
+      "本地音乐播放",
+      "org.oxycblt.auxio"
+    ],
+    "checked": "2027-01-02"
+  },
+  "retransmit/DevSwitch": {
+    "stars": 62,
+    "downloads": 1498,
+    "pushed": "2026-11-21T14:23:49Z",
+    "language": "Kotlin",
+    "tag": "v1.4",
+    "published": "2026-11-21T10:43:54Z",
+    "app": [
+      "DevSwitch",
+      "retransmit/DevSwitch",
+      "开发",
+      "快捷切换安卓开发者选项与无线调试",
+      "app.devswitch"
+    ],
+    "checked": "2027-01-02"
+  },
+  "getknit/knit": {
+    "stars": 238,
+    "downloads": 4421,
+    "pushed": "2026-12-31T10:51:42Z",
+    "language": "Kotlin",
+    "tag": "v2.15.0",
+    "published": "2026-12-23T06:22:03Z",
+    "app": [
+      "Knit",
+      "getknit/knit",
+      "社交",
+      "通过蓝牙或附近的无线网络与身边设备通信",
+      "app.getknit.knit"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Local1stDotApp/XFiles": {
+    "stars": 153,
+    "downloads": 7432,
+    "pushed": "2027-01-01T01:59:52Z",
+    "language": "Kotlin",
+    "tag": "v1.8.0",
+    "published": "2026-12-20T12:34:36Z",
+    "app": [
+      "XFiles",
+      "Local1stDotApp/XFiles",
+      "文件",
+      "在双栏间整理本地文件，浏览压缩包",
+      "app.local1st.files"
+    ],
+    "checked": "2027-01-02"
+  },
+  "maxwhipw/marmalade-stt-android": {
+    "stars": 153,
+    "downloads": 3964,
+    "pushed": "2026-12-23T04:38:17Z",
+    "language": "Kotlin",
+    "tag": "v1.3.1",
+    "published": "2026-12-23T04:38:29Z",
+    "app": [
+      "Marmalade STT",
+      "maxwhipw/marmalade-stt-android",
+      "效率",
+      "用离线语音识别为键盘输入文字",
+      "app.marmalade.stt"
+    ],
+    "checked": "2027-01-02"
+  },
+  "maxwhipw/marmalade-tts-android": {
+    "stars": 165,
+    "downloads": 5813,
+    "pushed": "2026-12-29T20:16:26Z",
+    "language": "Kotlin",
+    "tag": "v2.0.1",
+    "published": "2026-12-28T19:10:03Z",
+    "app": [
+      "Marmalade TTS",
+      "maxwhipw/marmalade-tts-android",
+      "工具",
+      "在设备上朗读文字，供其他应用调用",
+      "app.marmalade.tts"
+    ],
+    "checked": "2027-01-02"
+  },
+  "tanujnotes/Olauncher": {
+    "stars": 4110,
+    "downloads": 64316,
+    "pushed": "2027-01-01T12:47:22Z",
+    "language": "Kotlin",
+    "tag": "v6.9.17",
+    "published": "2026-09-17T10:29:29Z",
+    "app": [
+      "Olauncher",
+      "tanujnotes/Olauncher",
+      "工具",
+      "用文字列表启动应用，每天更换壁纸",
+      "app.olauncher"
+    ],
+    "checked": "2027-01-02"
+  },
+  "hikashop-nicolas/omnitext": {
+    "stars": 113,
+    "downloads": 2926,
+    "pushed": "2027-01-01T18:22:31Z",
+    "language": "TypeScript",
+    "tag": "fdroid-3.1",
+    "published": "2026-12-29T12:21:04Z",
+    "app": [
+      "Omnitext",
+      "hikashop-nicolas/omnitext",
+      "效率",
+      "在手机上查看文档、表格和演示文稿",
+      "app.omnitext"
+    ],
+    "checked": "2027-01-02"
+  },
+  "pachli/pachli-android": {
+    "stars": 274,
+    "downloads": 11967,
+    "pushed": "2026-12-31T20:27:34Z",
+    "language": "Kotlin",
+    "tag": "v3.12.0",
+    "published": "2026-12-30T11:10:08Z",
+    "app": [
+      "Pachli for Mastodon",
+      "pachli/pachli-android",
+      "社交",
+      "浏览 Mastodon 时间线，发布和回复消息",
+      "app.pachli"
+    ],
+    "checked": "2027-01-02"
+  },
+  "msbelaid/PlugBrain": {
+    "stars": 117,
+    "downloads": 2017,
+    "pushed": "2026-12-24T10:14:58Z",
+    "language": "Kotlin",
+    "tag": "v1.6.5",
+    "published": "2026-11-19T21:21:42Z",
+    "app": [
+      "PlugBrain",
+      "msbelaid/PlugBrain",
+      "效率",
+      "打开容易分心的应用前先做一道速算题",
+      "app.plugbrain.android"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Hamza417/Peristyle": {
+    "stars": 764,
+    "downloads": 45968,
+    "pushed": "2026-12-27T13:35:52Z",
+    "language": "Kotlin",
+    "tag": "v9.9.0",
+    "published": "2026-12-26T03:02:58Z",
+    "app": [
+      "Peristyle",
+      "Hamza417/Peristyle",
+      "工具",
+      "从多个图片目录轮换桌面壁纸",
+      "app.simple.peri"
+    ],
+    "checked": "2027-01-02"
+  },
+  "IamAndelib/Tally-android": {
+    "stars": 107,
+    "downloads": 3410,
+    "pushed": "2027-01-01T13:50:14Z",
+    "language": "JavaScript",
+    "tag": "v1.5.11",
+    "published": "2027-01-01T13:50:15Z",
+    "app": [
+      "Tally",
+      "IamAndelib/Tally-android",
+      "生活",
+      "离线记录支出，区分账户和币种",
+      "app.tally.expenses"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Scriptbash/Wispar": {
+    "stars": 234,
+    "downloads": 3096,
+    "pushed": "2026-12-31T08:05:41Z",
+    "language": "Dart",
+    "tag": "v0.10.5+41",
+    "published": "2026-06-07T17:49:14Z",
+    "app": [
+      "Wispar",
+      "Scriptbash/Wispar",
+      "阅读",
+      "关注学术期刊，追踪新论文",
+      "app.wispar.wispar"
+    ],
+    "checked": "2027-01-02"
+  },
+  "opendocument-app/OpenDocument.droid": {
+    "stars": 562,
+    "downloads": 120606,
+    "pushed": "2027-01-01T21:45:52Z",
+    "language": "Kotlin",
+    "tag": "v4.31.0",
+    "published": "2026-12-28T14:31:14Z",
+    "app": [
+      "OpenDocument Reader",
+      "opendocument-app/OpenDocument.droid",
+      "阅读",
+      "打开 LibreOffice 文档、表格和演示文稿",
+      "at.tomtasche.reader"
+    ],
+    "checked": "2027-01-02"
+  },
+  "vbresan/HealthyBatteryCharging": {
+    "stars": 165,
+    "downloads": 8477,
+    "pushed": "2026-12-08T07:40:44Z",
+    "language": "Java",
+    "tag": "25",
+    "published": "2026-12-07T18:39:11Z",
+    "app": [
+      "Healthy Battery Charging",
+      "vbresan/HealthyBatteryCharging",
+      "工具",
+      "设置电量提醒，按自己的习惯安排充电",
+      "biz.binarysolutions.healthybatterycharging"
+    ],
+    "checked": "2027-01-02"
+  },
+  "digiexchris/RoadTripRadar": {
+    "stars": 36,
+    "downloads": 1051,
+    "pushed": "2026-12-26T21:33:37Z",
+    "language": "Kotlin",
+    "tag": "v1.16.0",
+    "published": "2026-12-26T21:40:54Z",
+    "app": [
+      "Road Trip Radar",
+      "digiexchris/RoadTripRadar",
+      "地图",
+      "在公路旅行地图上查看周边天气",
+      "ca.voiditswarranty.roadtripradar"
+    ],
+    "checked": "2027-01-02"
+  },
+  "kalarina-bit/Fogwave": {
+    "stars": 2,
+    "downloads": 132,
+    "pushed": "2026-12-30T15:36:49Z",
+    "language": "Kotlin",
+    "tag": "v1.3.0",
+    "published": "2026-12-29T12:15:23Z",
+    "app": [
+      "Fogwave",
+      "kalarina-bit/Fogwave",
+      "音频",
+      "在线收听立陶宛广播电台",
+      "cc.skysparkle.fogwave"
+    ],
+    "checked": "2027-01-02"
+  },
+  "kalarina-bit/Matewave": {
+    "stars": 18,
+    "downloads": 974,
+    "pushed": "2026-12-30T15:36:46Z",
+    "language": "Kotlin",
+    "tag": "v2.2.0",
+    "published": "2026-12-29T12:05:39Z",
+    "app": [
+      "Matewave",
+      "kalarina-bit/Matewave",
+      "游戏",
+      "离线练习国际象棋开局，与电脑或朋友对弈",
+      "cc.skysparkle.matewave"
+    ],
+    "checked": "2027-01-02"
+  },
+  "cromaguy/Rhythm": {
+    "stars": 1215,
+    "downloads": 151184,
+    "pushed": "2027-01-01T09:05:43Z",
+    "language": "Kotlin",
+    "tag": "v5.7.521.1434-stable",
+    "published": "2026-12-09T03:03:21Z",
+    "app": [
+      "Rhythm",
+      "cromaguy/Rhythm",
+      "音频",
+      "整理本地曲库，按专辑和歌手播放音乐",
+      "chromahub.rhythm.app"
+    ],
+    "checked": "2027-01-02"
+  },
+  "lz233/Tarnhelm": {
+    "stars": 800,
+    "downloads": 11042,
+    "pushed": "2026-12-04T18:43:28Z",
+    "language": "Kotlin",
+    "tag": "20261205",
+    "published": "2026-12-04T18:43:29Z",
+    "app": [
+      "Tarnhelm",
+      "lz233/Tarnhelm",
+      "工具",
+      "分享前移除网址中多余的跟踪参数",
+      "cn.ac.lz233.tarnhelm"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Super12138/VerveDo": {
+    "stars": 164,
+    "downloads": 3361,
+    "pushed": "2026-12-20T13:32:32Z",
+    "language": "Kotlin",
+    "tag": "3.6.1",
+    "published": "2026-11-01T04:21:36Z",
+    "app": [
+      "VerveDo",
+      "Super12138/VerveDo",
+      "效率",
+      "用待办清单安排任务，记录完成情况",
+      "cn.super12138.todo"
+    ],
+    "checked": "2027-01-02"
+  },
+  "ZhuJHua/moodiary": {
+    "stars": 2182,
+    "downloads": 15680,
+    "pushed": "2027-01-01T12:53:52Z",
+    "language": "Dart",
+    "tag": "v2.10.1",
+    "published": "2026-11-30T17:59:33Z",
+    "app": [
+      "Moodiary",
+      "ZhuJHua/moodiary",
+      "生活",
+      "写心情日记，回顾每天的情绪变化",
+      "cn.yooss.moodiary"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Limecore-Studio/StudyDesk": {
+    "stars": 40,
+    "downloads": 2200,
+    "pushed": "2027-01-01T21:48:06Z",
+    "language": "JavaScript",
+    "tag": "v2.1.0",
+    "published": "2026-12-29T12:26:51Z",
+    "app": [
+      "StudyDesk",
+      "Limecore-Studio/StudyDesk",
+      "效率",
+      "记录学习进度，安排下一次复习",
+      "com.StudyDesk.app"
+    ],
+    "checked": "2027-01-02"
+  },
+  "10miaomiao/bilimiao2": {
+    "stars": 3082,
+    "downloads": 90708,
+    "pushed": "2026-12-25T15:10:27Z",
+    "language": "Kotlin",
+    "tag": "2.5.5",
+    "published": "2026-12-24T17:45:56Z",
+    "app": [
+      "bilimiao",
+      "10miaomiao/bilimiao2",
+      "影音",
+      "浏览哔哩哔哩视频，回看往期内容",
+      "com.a10miaomiao.bilimiao"
+    ],
+    "checked": "2027-01-02"
+  },
+  "sdex/ActivityManager": {
+    "stars": 1479,
+    "downloads": 74720,
+    "pushed": "2027-01-01T09:54:33Z",
+    "language": "Kotlin",
+    "tag": "5.6.1",
+    "published": "2026-12-28T18:06:32Z",
+    "app": [
+      "Activity Manager",
+      "sdex/ActivityManager",
+      "开发",
+      "查看应用的 Activity，创建启动快捷方式",
+      "com.activitymanager"
+    ],
+    "checked": "2027-01-02"
+  },
+  "agateau/pixelwheels": {
+    "stars": 463,
+    "downloads": 8228,
+    "pushed": "2026-04-18T19:14:18Z",
+    "language": "Java",
+    "tag": "1.0.1",
+    "published": "2025-12-20T09:07:40Z",
+    "app": [
+      "Pixel Wheels",
+      "agateau/pixelwheels",
+      "游戏",
+      "在俯视赛道上驾驶像素赛车竞速",
+      "com.agateau.tinywheels.android"
+    ],
+    "checked": "2027-01-02"
+  },
+  "aistra0528/Hail": {
+    "stars": 8026,
+    "downloads": 415110,
+    "pushed": "2026-12-26T12:06:23Z",
+    "language": "Kotlin",
+    "tag": "v1.11.0",
+    "published": "2026-08-26T07:23:01Z",
+    "app": [
+      "Hail",
+      "aistra0528/Hail",
+      "工具",
+      "暂时冻结不常用的应用，使用前再恢复",
+      "com.aistra.hail"
+    ],
+    "checked": "2027-01-02"
+  },
+  "TeamAmaze/AmazeFileManager": {
+    "stars": 6549,
+    "downloads": 392618,
+    "pushed": "2026-12-31T16:49:18Z",
+    "language": "Kotlin",
+    "tag": "v3.11.5",
+    "published": "2026-11-29T19:23:27Z",
+    "app": [
+      "Amaze File Manager",
+      "TeamAmaze/AmazeFileManager",
+      "文件",
+      "浏览手机目录，复制、移动和整理文件",
+      "com.amaze.filemanager"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Ammar64/Sharing": {
+    "stars": 144,
+    "downloads": 2428,
+    "pushed": "2026-11-06T00:03:49Z",
+    "language": "Java",
+    "tag": "v1.5.4-alpha2",
+    "published": "2024-11-02T23:57:50Z",
+    "app": [
+      "Sharing",
+      "Ammar64/Sharing",
+      "文件",
+      "用浏览器在局域网内接收文件和应用",
+      "com.ammar.sharing"
+    ],
+    "checked": "2027-01-02"
+  },
+  "barbeau/gpstest": {
+    "stars": 2520,
+    "downloads": 58687,
+    "pushed": "2027-01-02T02:52:24Z",
+    "language": "Kotlin",
+    "tag": "v3.11.0",
+    "published": "2026-11-28T00:03:44Z",
+    "app": [
+      "GPSTest",
+      "barbeau/gpstest",
+      "地图",
+      "检查定位状态、卫星信号和定位精度",
+      "com.android.gpstest.osmdroid"
+    ],
+    "checked": "2027-01-02"
+  },
+  "AirLyrics/AirLyrics": {
+    "stars": 117,
+    "downloads": 4673,
+    "pushed": "2026-12-30T00:50:31Z",
+    "language": "Kotlin",
+    "tag": "v1.2.12",
+    "published": "2026-12-13T16:43:50Z",
+    "app": [
+      "AirLyrics",
+      "AirLyrics/AirLyrics",
+      "音频",
+      "悬浮显示同步歌词，调整字体和时间偏移",
+      "com.andsi.airlyrics"
+    ],
+    "checked": "2027-01-02"
+  },
+  "an1ndra/Messages": {
+    "stars": 86,
+    "downloads": 4875,
+    "pushed": "2027-01-01T12:54:51Z",
+    "language": "Kotlin",
+    "tag": "v1.0.41",
+    "published": "2026-12-31T09:42:30Z",
+    "app": [
+      "Messages",
+      "an1ndra/Messages",
+      "社交",
+      "收发手机短信，按联系人查阅对话",
+      "com.anindra.messages"
+    ],
+    "checked": "2027-01-02"
+  },
+  "AshkanRafiee/Libre-Contacts-Backup": {
+    "stars": 37,
+    "downloads": 1826,
+    "pushed": "2026-12-31T11:34:33Z",
+    "language": "Java",
+    "tag": "v2.12.0",
+    "published": "2026-12-31T11:34:33Z",
+    "app": [
+      "Libre Contacts Backup",
+      "AshkanRafiee/Libre-Contacts-Backup",
+      "工具",
+      "离线备份联系人，可为备份文件加密",
+      "com.ashkanrafiee.librecontactsbackup"
+    ],
+    "checked": "2027-01-02"
+  },
+  "deltachat/deltachat-android": {
+    "stars": 1935,
+    "downloads": 80357,
+    "pushed": "2026-12-30T16:37:38Z",
+    "language": "Java",
+    "tag": "v2.73.0",
+    "published": "2026-12-24T12:08:42Z",
+    "app": [
+      "Delta Chat",
+      "deltachat/deltachat-android",
+      "社交",
+      "使用电子邮件账户收发聊天消息和附件",
+      "com.b44t.messenger"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Bartixxx32/Parked": {
+    "stars": 10,
+    "downloads": 230,
+    "pushed": "2026-12-09T22:20:05Z",
+    "language": "Kotlin",
+    "tag": "v1.6.2",
+    "published": "2026-12-09T22:16:11Z",
+    "app": [
+      "Parked",
+      "Bartixxx32/Parked",
+      "地图",
+      "车载蓝牙断开时记录停车位置，方便找车",
+      "com.bartixxx.parked"
+    ],
+    "checked": "2027-01-02"
+  },
+  "brandonp2412/BeatBridge": {
+    "stars": 63,
+    "downloads": 6540,
+    "pushed": "2026-12-26T20:33:21Z",
+    "language": "Kotlin",
+    "tag": "v1.0.89",
+    "published": "2026-12-23T00:31:48Z",
+    "app": [
+      "BeatBridge",
+      "brandonp2412/BeatBridge",
+      "音频",
+      "连接指定蓝牙设备后自动播放音乐",
+      "com.beatbridge"
+    ],
+    "checked": "2027-01-02"
+  },
+  "BlackyHawky/Clock": {
+    "stars": 1281,
+    "downloads": 124267,
+    "pushed": "2026-12-30T17:28:42Z",
+    "language": "Java",
+    "tag": "2.42",
+    "published": "2026-12-30T17:28:17Z",
+    "app": [
+      "Clock",
+      "BlackyHawky/Clock",
+      "日程",
+      "在闹钟、世界时钟、秒表和计时器之间切换",
+      "com.best.deskclock"
+    ],
+    "checked": "2027-01-02"
+  },
+  "massivemadness/Squircle-CE": {
+    "stars": 1944,
+    "downloads": 19135,
+    "pushed": "2026-10-13T10:52:41Z",
+    "language": "Kotlin",
+    "tag": "2025.1.3",
+    "published": "2025-05-14T14:11:34Z",
+    "app": [
+      "Squircle CE",
+      "massivemadness/Squircle-CE",
+      "开发",
+      "用语法高亮编辑多种语言的代码文件",
+      "com.blacksquircle.ui"
+    ],
+    "checked": "2027-01-02"
+  },
+  "brandonp2412/BlockDrop": {
+    "stars": 99,
+    "downloads": 12815,
+    "pushed": "2026-12-30T03:15:33Z",
+    "language": "Dart",
+    "tag": "v1.0.83",
+    "published": "2026-12-23T01:16:35Z",
+    "app": [
+      "BlockDrop",
+      "brandonp2412/BlockDrop",
+      "游戏",
+      "移动和旋转下落方块，填满整行得分",
+      "com.blockdrop.game"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Kr0oked/Compass": {
+    "stars": 730,
+    "downloads": 32538,
+    "pushed": "2026-12-04T20:04:32Z",
+    "language": "Kotlin",
+    "tag": "v2.3.1",
+    "published": "2026-12-04T20:04:33Z",
+    "app": [
+      "Compass",
+      "Kr0oked/Compass",
+      "地图",
+      "利用手机传感器查看方向和方位角",
+      "com.bobek.compass"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Kr0oked/Metronome": {
+    "stars": 241,
+    "downloads": 6516,
+    "pushed": "2026-11-28T18:28:47Z",
+    "language": "Kotlin",
+    "tag": "v2.3.0",
+    "published": "2026-11-22T11:10:33Z",
+    "app": [
+      "Metronome",
+      "Kr0oked/Metronome",
+      "音频",
+      "调整节拍和速度，辅助乐器练习",
+      "com.bobek.metronome"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Kr0oked/Tuner": {
+    "stars": 13,
+    "downloads": 721,
+    "pushed": "2026-11-28T18:28:52Z",
+    "language": "Kotlin",
+    "tag": "v1.2.0",
+    "published": "2026-11-22T11:21:54Z",
+    "app": [
+      "Tuner",
+      "Kr0oked/Tuner",
+      "音频",
+      "通过麦克风识别音高，给乐器调音",
+      "com.bobek.tuner"
+    ],
+    "checked": "2027-01-02"
+  },
+  "moneytoo/Player": {
+    "stars": 2879,
+    "downloads": 220939,
+    "pushed": "2026-12-25T22:58:01Z",
+    "language": "Java",
+    "tag": "v0.220",
+    "published": "2026-11-12T19:54:27Z",
+    "app": [
+      "Just (Video) Player",
+      "moneytoo/Player",
+      "影音",
+      "打开本地视频，选择音轨和字幕",
+      "com.brouken.player"
+    ],
+    "checked": "2027-01-02"
+  },
+  "jocmp/capyreader": {
+    "stars": 1540,
+    "downloads": 154545,
+    "pushed": "2027-01-01T22:49:28Z",
+    "language": "Kotlin",
+    "tag": "2026.12.1219",
+    "published": "2026-12-18T14:28:23Z",
+    "app": [
+      "Capy Reader",
+      "jocmp/capyreader",
+      "阅读",
+      "订阅 RSS 信息源，集中阅读新文章",
+      "com.capyreader.app"
+    ],
+    "checked": "2027-01-02"
+  },
+  "rustdesk/rustdesk": {
+    "stars": 139132,
+    "downloads": 95434893,
+    "pushed": "2027-01-01T16:15:34Z",
+    "language": "Rust",
+    "tag": "1.5.5",
+    "published": "2026-12-08T11:40:02Z",
+    "app": [
+      "RustDesk",
+      "rustdesk/rustdesk",
+      "工具",
+      "连接自己的远程电脑，查看并操作桌面",
+      "com.carriez.flutter_hbb"
+    ],
+    "checked": "2027-01-02"
+  },
+  "chenxiaolong/BasicSync": {
+    "stars": 854,
+    "downloads": 67008,
+    "pushed": "2027-01-01T00:16:11Z",
+    "language": "Kotlin",
+    "tag": "v3.35",
+    "published": "2026-12-18T02:20:54Z",
+    "app": [
+      "BasicSync",
+      "chenxiaolong/BasicSync",
+      "文件",
+      "在安卓设备上通过 Syncthing 同步文件夹",
+      "com.chiller3.basicsync"
+    ],
+    "checked": "2027-01-02"
+  },
+  "chmouel/liseur": {
+    "stars": 323,
+    "downloads": 14354,
+    "pushed": "2027-01-02T03:01:27Z",
+    "language": "Kotlin",
+    "tag": "v0.41.0",
+    "published": "2026-12-31T08:34:17Z",
+    "app": [
+      "Liseur",
+      "chmouel/liseur",
+      "阅读",
+      "阅读 EPUB 电子书，离线收听有声书",
+      "com.chmouel.liseur"
+    ],
+    "checked": "2027-01-02"
+  },
+  "CodeDead/DeadHash-android": {
+    "stars": 76,
+    "downloads": 3187,
+    "pushed": "2026-12-07T00:08:41Z",
+    "language": "Java",
+    "tag": "v1.9.2",
+    "published": "2026-11-20T18:56:11Z",
+    "app": [
+      "DeadHash",
+      "CodeDead/DeadHash-android",
+      "文件",
+      "计算文件摘要，核对下载文件是否完整",
+      "com.codedead.deadhash"
+    ],
+    "checked": "2027-01-02"
+  },
+  "dh4/WeatherRadar": {
+    "stars": 58,
+    "downloads": 1182,
+    "pushed": "2026-05-06T15:20:29Z",
+    "language": "Java",
+    "tag": "2.1",
+    "published": "2026-05-06T15:21:50Z",
+    "app": [
+      "Weather Radar",
+      "dh4/WeatherRadar",
+      "地图",
+      "查看实时天气雷达图和降水移动方向",
+      "com.danhasting.radar"
+    ],
+    "checked": "2027-01-02"
+  },
+  "clementwzk/OpenCalc": {
+    "stars": 1568,
+    "downloads": 46311,
+    "pushed": "2026-07-10T14:17:39Z",
+    "language": "Kotlin",
+    "tag": "v3.2.1",
+    "published": "2025-09-21T14:45:14Z",
+    "app": [
+      "OpenCalc",
+      "clementwzk/OpenCalc",
+      "工具",
+      "进行日常算术和科学计算",
+      "com.darkempire78.opencalculator"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Demizo/Daily_You": {
+    "stars": 1505,
+    "downloads": 58907,
+    "pushed": "2027-01-01T20:41:31Z",
+    "language": "Dart",
+    "tag": "v3.14.0",
+    "published": "2027-01-01T01:29:15Z",
+    "app": [
+      "Daily You",
+      "Demizo/Daily_You",
+      "生活",
+      "用短文和照片记录每天的生活",
+      "com.demizo.daily_you"
+    ],
+    "checked": "2027-01-02"
+  },
+  "duckduckgo/Android": {
+    "stars": 4985,
+    "downloads": 1235118,
+    "pushed": "2027-01-01T09:01:14Z",
+    "language": "Kotlin",
+    "tag": "5.308.0",
+    "published": "2026-12-14T14:19:07Z",
+    "app": [
+      "DuckDuckGo Privacy Browser",
+      "duckduckgo/Android",
+      "工具",
+      "浏览网页，查看网站的跟踪保护信息",
+      "com.duckduckgo.mobile.android"
+    ],
+    "checked": "2027-01-02"
+  },
+  "emanuele-f/PCAPdroid": {
+    "stars": 5586,
+    "downloads": 258428,
+    "pushed": "2026-12-29T10:38:25Z",
+    "language": "Java",
+    "tag": "v2.0.5",
+    "published": "2026-11-23T17:50:00Z",
+    "app": [
+      "PCAPdroid",
+      "emanuele-f/PCAPdroid",
+      "开发",
+      "查看本机应用的网络连接与流量统计",
+      "com.emanuelef.remote_capture"
+    ],
+    "checked": "2027-01-02"
+  },
+  "F0x1d/LogFox": {
+    "stars": 1436,
+    "downloads": 62987,
+    "pushed": "2026-10-15T09:10:04Z",
+    "language": "Kotlin",
+    "tag": "v2.1.10-79",
+    "published": "2026-03-01T20:29:16Z",
+    "app": [
+      "LogFox",
+      "F0x1d/LogFox",
+      "开发",
+      "在手机上筛选和查看 Android 系统日志",
+      "com.f0x1d.logfox"
+    ],
+    "checked": "2027-01-02"
+  },
+  "fearmikey/Vectura-Garage": {
+    "stars": 39,
+    "downloads": 1063,
+    "pushed": "2027-01-02T03:16:32Z",
+    "language": "Kotlin",
+    "tag": "v1.9.0",
+    "published": "2026-12-28T02:49:44Z",
+    "app": [
+      "Vectura Garage",
+      "fearmikey/Vectura-Garage",
+      "生活",
+      "按车辆记录油耗、保养里程和费用",
+      "com.fearmikey.garage"
+    ],
+    "checked": "2027-01-02"
+  },
+  "flauschtrud/broccoli": {
+    "stars": 169,
+    "downloads": 3845,
+    "pushed": "2026-12-25T20:14:38Z",
+    "language": "Java",
+    "tag": "v1.4.7-fdroid",
+    "published": "2026-09-16T18:06:45Z",
+    "app": [
+      "Broccoli",
+      "flauschtrud/broccoli",
+      "生活",
+      "收藏食谱，整理食材和烹饪步骤",
+      "com.flauschcode.broccoli"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Galaxy-rio/GraceLauncher": {
+    "stars": 548,
+    "downloads": 15629,
+    "pushed": "2027-01-01T07:48:37Z",
+    "language": "Kotlin",
+    "tag": "v1.4.0",
+    "published": "2026-12-29T13:52:52Z",
+    "app": [
+      "Grace Launcher",
+      "Galaxy-rio/GraceLauncher",
+      "工具",
+      "用简洁的主屏幕整理常用应用",
+      "com.galaxyrio.gracelauncher"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Galaxy-rio/SudokuYou": {
+    "stars": 39,
+    "downloads": 1428,
+    "pushed": "2026-12-09T04:55:16Z",
+    "language": "Kotlin",
+    "tag": "v3.1.0",
+    "published": "2026-12-09T04:55:17Z",
+    "app": [
+      "Sudoku You",
+      "Galaxy-rio/SudokuYou",
+      "游戏",
+      "在手机上填写数独，练习逻辑推理",
+      "com.galaxyrio.sudokusolver"
+    ],
+    "checked": "2027-01-02"
+  },
+  "gujjwal00/avnc": {
+    "stars": 1247,
+    "downloads": 65784,
+    "pushed": "2026-09-12T16:33:07Z",
+    "language": "Kotlin",
+    "tag": "v3.3.1",
+    "published": "2026-08-05T10:23:05Z",
+    "app": [
+      "AVNC",
+      "gujjwal00/avnc",
+      "工具",
+      "通过 VNC 连接和控制自己的远程桌面",
+      "com.gaurav.avnc"
+    ],
+    "checked": "2027-01-02"
+  },
+  "crackededed/Xtra": {
+    "stars": 2422,
+    "downloads": 4908,
+    "pushed": "2026-12-29T18:02:21Z",
+    "language": "Kotlin",
+    "tag": "api21",
+    "published": "2026-12-29T18:02:26Z",
+    "app": [
+      "Xtra",
+      "crackededed/Xtra",
+      "影音",
+      "浏览 Twitch 直播频道和视频",
+      "com.github.andreyasadchy.xtra"
+    ],
+    "checked": "2027-01-02"
+  },
+  "trynoice/android-app": {
+    "stars": 1048,
+    "downloads": 16237,
+    "pushed": "2024-08-04T11:28:42Z",
+    "language": "Kotlin",
+    "tag": "2.5.7",
+    "published": "2024-06-02T17:12:32Z",
+    "app": [
+      "Noice",
+      "trynoice/android-app",
+      "音频",
+      "混合雨声等环境音，设置专注或休息时间",
+      "com.github.ashutoshgngwr.noice"
+    ],
+    "checked": "2027-01-02"
+  },
+  "researchxxl/syncthing-android": {
+    "stars": 3799,
+    "downloads": 1845228,
+    "pushed": "2027-01-01T08:27:05Z",
+    "language": "Java",
+    "tag": "v2.2.0.2",
+    "published": "2026-12-15T13:24:38Z",
+    "app": [
+      "Syncthing-Fork",
+      "researchxxl/syncthing-android",
+      "文件",
+      "在多台设备间同步指定目录的文件",
+      "com.github.catfriend1.syncthingfork"
+    ],
+    "checked": "2027-01-02"
+  },
+  "cvzi/ScreenshotTile": {
+    "stars": 410,
+    "downloads": 33906,
+    "pushed": "2026-12-17T11:09:43Z",
+    "language": "Kotlin",
+    "tag": "v2.21.4",
+    "published": "2026-09-26T23:34:10Z",
+    "app": [
+      "Screenshot Tile (NoRoot)",
+      "cvzi/ScreenshotTile",
+      "工具",
+      "从快捷设置面板触发屏幕截图",
+      "com.github.cvzi.screenshottile"
+    ],
+    "checked": "2027-01-02"
+  },
+  "howeyc/crocgui": {
+    "stars": 323,
+    "downloads": 4519,
+    "pushed": "2026-09-13T21:46:47Z",
+    "language": "Go",
+    "tag": "v11.5.2",
+    "published": "2026-09-13T21:48:35Z",
+    "app": [
+      "croc",
+      "howeyc/crocgui",
+      "文件",
+      "通过一次性短码在设备间传递文件",
+      "com.github.howeyc.crocgui"
+    ],
+    "checked": "2027-01-02"
+  },
+  "mueller-ma/Coffee": {
+    "stars": 535,
+    "downloads": 22710,
+    "pushed": "2026-11-16T22:20:51Z",
+    "language": "Kotlin",
+    "tag": "2.27",
+    "published": "2026-08-09T15:33:13Z",
+    "app": [
+      "Coffee",
+      "mueller-ma/Coffee",
+      "工具",
+      "临时保持屏幕常亮，方便阅读或演示",
+      "com.github.muellerma.coffee"
+    ],
+    "checked": "2027-01-02"
+  },
+  "mueller-ma/Stopwatch": {
+    "stars": 14,
+    "downloads": 618,
+    "pushed": "2026-11-16T22:56:48Z",
+    "language": "Kotlin",
+    "tag": "1.6",
+    "published": "2025-07-18T05:41:29Z",
+    "app": [
+      "Stopwatch",
+      "mueller-ma/Stopwatch",
+      "日程",
+      "用秒表测量时长，记录分段时间",
+      "com.github.muellerma.stopwatch"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Crissium/SilverDict-mobile": {
+    "stars": 49,
+    "downloads": 2875,
+    "pushed": "2024-06-18T03:07:14Z",
+    "language": "JavaScript",
+    "tag": "v1.5.0",
+    "published": "2024-06-18T03:07:14Z",
+    "app": [
+      "SilverDict",
+      "Crissium/SilverDict-mobile",
+      "阅读",
+      "连接 SilverDict 服务器查询单词释义",
+      "com.gmail.blandilyte.silverdict"
+    ],
+    "checked": "2027-01-02"
+  },
+  "sky-map-team/stardroid": {
+    "stars": 1963,
+    "downloads": 50454,
+    "pushed": "2027-01-02T00:22:11Z",
+    "language": "Kotlin",
+    "tag": "v2.5.0",
+    "published": "2026-12-10T23:46:07Z",
+    "app": [
+      "Sky Map",
+      "sky-map-team/stardroid",
+      "地图",
+      "将手机指向天空，辨认星座和行星",
+      "com.google.android.stardroid"
+    ],
+    "checked": "2027-01-02"
+  },
+  "oliexdev/openScale": {
+    "stars": 2777,
+    "downloads": 36475,
+    "pushed": "2027-01-01T18:49:59Z",
+    "language": "Kotlin",
+    "tag": "v3.1.5",
+    "published": "2026-12-12T14:28:42Z",
+    "app": [
+      "openScale",
+      "oliexdev/openScale",
+      "生活",
+      "保存体重测量记录，查看变化趋势",
+      "com.health.openscale"
+    ],
+    "checked": "2027-01-02"
+  },
+  "iakdis/librecamera": {
+    "stars": 468,
+    "downloads": 48272,
+    "pushed": "2026-12-19T09:32:11Z",
+    "language": "Dart",
+    "tag": "v2.0.2",
+    "published": "2026-09-25T11:52:48Z",
+    "app": [
+      "Libre Camera",
+      "iakdis/librecamera",
+      "影音",
+      "使用相机拍照和录制视频",
+      "com.iakmds.librecamera"
+    ],
+    "checked": "2027-01-02"
+  },
+  "fei0316/OpenCC-android-app": {
+    "stars": 36,
+    "downloads": 850,
+    "pushed": "2026-02-09T22:39:48Z",
+    "language": "Java",
+    "tag": "3.1.0",
+    "published": "2025-03-05T07:20:33Z",
+    "app": [
+      "Chinese Converter",
+      "fei0316/OpenCC-android-app",
+      "工具",
+      "转换简体和繁体中文文本",
+      "com.iatfei.tsconverter"
+    ],
+    "checked": "2027-01-02"
+  },
+  "plainhub/plain-app": {
+    "stars": 7541,
+    "downloads": 122572,
+    "pushed": "2027-01-01T20:52:44Z",
+    "language": "Kotlin",
+    "tag": "v4.0.19",
+    "published": "2027-01-02T03:07:32Z",
+    "app": [
+      "PlainApp",
+      "plainhub/plain-app",
+      "文件",
+      "在电脑浏览器中管理手机上的照片和文件",
+      "com.ismartcoding.plain"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Itsfrz/TicTacToe": {
+    "stars": 5,
+    "downloads": 328,
+    "pushed": "2026-08-05T11:21:40Z",
+    "language": "Kotlin",
+    "tag": "v1.0.5",
+    "published": "2026-08-05T14:30:13Z",
+    "app": [
+      "Classic Tic Tac Toe",
+      "Itsfrz/TicTacToe",
+      "游戏",
+      "在九宫格中与对手轮流落子，抢先连成一线",
+      "com.itsfrz.tictactoe"
+    ],
+    "checked": "2027-01-02"
+  },
+  "kamgurgul/cpu-info": {
+    "stars": 1131,
+    "downloads": 69555,
+    "pushed": "2027-01-01T14:40:16Z",
+    "language": "Kotlin",
+    "tag": "android-6.8.0",
+    "published": "2026-12-28T08:27:22Z",
+    "app": [
+      "CPU Info",
+      "kamgurgul/cpu-info",
+      "开发",
+      "查看手机处理器、内存和系统信息",
+      "com.kgurgul.cpuinfo"
+    ],
+    "checked": "2027-01-02"
+  },
+  "Kunzisoft/KeePassDX": {
+    "stars": 8045,
+    "downloads": 553973,
+    "pushed": "2026-12-24T16:37:07Z",
+    "language": "Kotlin",
+    "tag": "4.6.3",
+    "published": "2026-12-24T16:43:13Z",
+    "app": [
+      "KeePassDX Passkey Vault",
+      "Kunzisoft/KeePassDX",
+      "工具",
+      "在本地打开和管理 KeePass 密码库",
+      "com.kunzisoft.keepass.libre"
+    ],
+    "checked": "2027-01-02"
+  },
+  "kylecorry31/Trail-Sense": {
+    "stars": 3159,
+    "downloads": 160246,
+    "pushed": "2027-01-01T02:33:01Z",
+    "language": "Kotlin",
+    "tag": "8.3.1",
+    "published": "2026-12-05T11:10:56Z",
+    "app": [
+      "Trail Sense",
+      "kylecorry31/Trail-Sense",
+      "地图",
+      "在离线环境下使用指南针和户外导航工具",
+      "com.kylecorry.trail_sense"
+    ],
+    "checked": "2027-01-02"
+  },
+  "maelchiotti/LocalMaterialNotes": {
+    "stars": 302,
+    "downloads": 12088,
+    "pushed": "2026-12-26T12:24:01Z",
+    "language": "Dart",
+    "tag": "v2.4.0",
+    "published": "2026-12-26T12:37:41Z",
+    "app": [
+      "Material Notes",
+      "maelchiotti/LocalMaterialNotes",
+      "效率",
+      "分类保存文字笔记，随时搜索和编辑",
+      "com.maelchiotti.localmaterialnotes"
+    ],
+    "checked": "2027-01-02"
+  },
+  "maksimowiczm/FoodYou": {
+    "stars": 648,
+    "downloads": 14517,
+    "pushed": "2026-11-01T11:31:16Z",
+    "language": "Kotlin",
+    "tag": "3.4.9",
+    "published": "2026-06-27T10:43:55Z",
+    "app": [
+      "Food You",
+      "maksimowiczm/FoodYou",
+      "生活",
+      "记录每日饮食和营养摄入",
+      "com.maksimowiczm.foodyou"
+    ],
+    "checked": "2027-01-02"
+  },
+  "mardous/BoomingMusic": {
+    "stars": 672,
+    "downloads": 65345,
+    "pushed": "2026-12-27T21:04:51Z",
+    "language": "Kotlin",
+    "tag": "v1.4.3",
+    "published": "2026-12-19T19:23:32Z",
+    "app": [
+      "Booming Music",
+      "mardous/BoomingMusic",
+      "音频",
+      "播放本地音乐，管理专辑和播放列表",
+      "com.mardous.booming"
+    ],
+    "checked": "2027-01-02"
+  },
+  "FellipitoPV/NekoVideo": {
+    "stars": 98,
+    "downloads": 5206,
+    "pushed": "2026-12-30T21:32:50Z",
+    "language": "Kotlin",
+    "tag": "v1.15.0",
+    "published": "2026-12-30T21:37:53Z",
+    "app": [
+      "NekoVideo",
+      "FellipitoPV/NekoVideo",
+      "影音",
+      "按文件夹播放本地视频，支持 DLNA 投屏",
+      "com.nkls.nekovideo"
+    ],
+    "checked": "2027-01-02"
+  },
+  "usamaiqb/noty": {
+    "stars": 56,
+    "downloads": 1476,
+    "pushed": "2026-12-30T10:11:22Z",
+    "language": "Kotlin",
+    "tag": "v1.0.10",
+    "published": "2026-12-23T06:34:20Z",
+    "app": [
+      "Noty",
+      "usamaiqb/noty",
+      "效率",
+      "把重要便签固定在通知栏中",
+      "com.noty.app"
+    ],
+    "checked": "2027-01-02"
+  },
+  "rozPierog/Cofi": {
+    "stars": 448,
+    "downloads": 5085,
+    "pushed": "2026-12-31T14:57:02Z",
+    "language": "Kotlin",
+    "tag": "v1.23.0",
+    "published": "2026-12-31T14:57:02Z",
+    "app": [
+      "Cofi",
+      "rozPierog/Cofi",
+      "生活",
+      "按咖啡冲煮步骤计时，记录每次冲泡",
+      "com.omelan.cofi"
+    ],
+    "checked": "2027-01-02"
+  },
+  "owncloud/android": {
+    "stars": 4191,
+    "downloads": 9379,
+    "pushed": "2026-12-31T03:04:56Z",
+    "language": "Kotlin",
+    "tag": "v5.0.0",
+    "published": "2026-12-17T13:50:43Z",
+    "app": [
+      "ownCloud",
+      "owncloud/android",
+      "文件",
+      "连接自己的 ownCloud，管理云端文件",
+      "com.owncloud.android"
+    ],
+    "checked": "2027-01-02"
+  },
+  "potatameister/PaperKnifePlus": {
+    "stars": 365,
+    "downloads": 14187,
+    "pushed": "2027-01-02T03:07:14Z",
+    "language": "Kotlin",
+    "tag": "v1.3",
+    "published": "2026-12-09T15:50:48Z",
+    "app": [
+      "PaperKnife+",
+      "potatameister/PaperKnifePlus",
+      "文件",
+      "在本地合并、拆分和旋转 PDF 页面",
+      "com.paperknifeplus.app"
+    ],
+    "checked": "2027-01-02"
+  },
+  "flackbash/AudioAnchor": {
+    "stars": 253,
+    "downloads": 5763,
+    "pushed": "2026-12-26T11:56:47Z",
+    "language": "Java",
+    "tag": "v2.7.2",
+    "published": "2026-12-26T12:01:59Z",
+    "app": [
+      "AudioAnchor",
+      "flackbash/AudioAnchor",
+      "音频",
+      "保存播客和有声书的播放进度",
+      "com.prangesoftwaresolutions.audioanchor"
+    ],
+    "checked": "2027-01-02"
+  },
+  "brandonp2412/Flex": {
+    "stars": 472,
+    "downloads": 73144,
+    "pushed": "2027-01-02T01:55:36Z",
+    "language": "Dart",
+    "tag": "2.2.55",
+    "published": "2026-12-30T21:18:28Z",
+    "app": [
+      "Flex",
+      "brandonp2412/Flex",
+      "生活",
+      "记录训练动作、组数和休息时间",
+      "com.presley.flexify"
+    ],
+    "checked": "2027-01-02"
+  },
+  "SamAmco/track-and-graph": {
+    "stars": 677,
+    "downloads": 10865,
+    "pushed": "2027-01-01T16:10:09Z",
+    "language": "Lua",
+    "tag": "v10.5.1",
+    "published": "2026-10-11T21:14:38Z",
+    "app": [
+      "Track & Graph",
+      "SamAmco/track-and-graph",
+      "生活",
+      "自定义记录项目，用图表回顾习惯变化",
+      "com.samco.trackandgraph"
+    ],
+    "checked": "2027-01-02"
+  },
+  "samthegliderpilot/GoDroid": {
+    "stars": 10,
+    "downloads": 173,
+    "pushed": "2026-12-10T03:05:53Z",
+    "language": "C",
+    "tag": "v1.6.1",
+    "published": "2026-11-24T16:39:30Z",
+    "app": [
+      "GoDroid",
+      "samthegliderpilot/GoDroid",
+      "游戏",
+      "与朋友对弈围棋，或与 GnuGo 练习",
+      "com.samthegliderpilot.godroid"
+    ],
+    "checked": "2027-01-02"
+  },
+  "santirodriguez/CountAway": {
+    "stars": 20,
+    "downloads": 1474,
+    "pushed": "2027-01-01T13:30:19Z",
+    "language": "Kotlin",
+    "tag": "v1.3.1",
+    "published": "2026-12-29T16:36:07Z",
+    "app": [
+      "CountAway",
+      "santirodriguez/CountAway",
+      "日程",
+      "为重要日期设置倒计时和桌面组件",
+      "com.santiagorodriguez.countaway"
+    ],
+    "checked": "2027-01-02"
+  },
+  "SkyD666/PodAura": {
+    "stars": 1287,
+    "downloads": 13907,
+    "pushed": "2027-01-01T09:36:11Z",
+    "language": "Kotlin",
+    "tag": "34",
+    "published": "2026-11-15T16:36:10Z",
+    "app": [
+      "PodAura",
+      "SkyD666/PodAura",
+      "阅读",
+      "订阅播客和 RSS，下载节目离线收听",
+      "com.skyd.anivu"
+    ],
+    "checked": "2027-01-02"
+  },
+  "vicolo-dev/chrono": {
+    "stars": 1837,
+    "downloads": 44530,
+    "pushed": "2025-01-13T05:03:02Z",
+    "language": "Dart",
+    "tag": "v0.6.0",
+    "published": "2025-01-05T18:25:44Z",
+    "app": [
+      "Chrono",
+      "vicolo-dev/chrono",
+      "日程",
+      "设置多个闹钟，用计时器安排日常活动",
+      "com.vicolo.chrono"
+    ],
+    "checked": "2027-01-02"
+  },
+  "VREMSoftwareDevelopment/WifiAnalyzer": {
+    "stars": 5233,
+    "downloads": 111282,
+    "pushed": "2026-12-27T16:04:54Z",
+    "language": "Kotlin",
+    "tag": "V3.3.1-F-DROID",
+    "published": "2026-07-01T12:37:27Z",
+    "app": [
+      "WiFiAnalyzer",
+      "VREMSoftwareDevelopment/WifiAnalyzer",
+      "工具",
+      "对比附近无线网络的信号强度和信道",
+      "com.vrem.wifianalyzer"
+    ],
+    "checked": "2027-01-02"
+  },
+  "limitcool/jiyue": {
+    "stars": 51,
+    "downloads": 1380,
+    "pushed": "2027-01-01T22:35:50Z",
+    "language": "Rust",
+    "tag": "v0.7.2",
+    "published": "2027-01-01T22:59:37Z",
+    "app": [
+      "Jiyue Notes",
+      "limitcool/jiyue",
+      "效率",
+      "用双向链接组织多套 Markdown 笔记",
+      "cool.jiyue.jiyue_mobile"
+    ],
+    "checked": "2027-01-02"
+  },
+  "markusfisch/BinaryEye": {
+    "stars": 2617,
+    "downloads": 226464,
+    "pushed": "2027-01-01T17:45:05Z",
+    "language": "Kotlin",
+    "tag": "2.0.0",
+    "published": "2026-12-30T21:14:36Z",
+    "app": [
+      "Binary Eye",
+      "markusfisch/BinaryEye",
+      "工具",
+      "扫描二维码和条形码，查看编码内容",
+      "de.markusfisch.android.binaryeye"
+    ],
+    "checked": "2027-01-02"
+  },
+  "markusfisch/ShaderEditor": {
+    "stars": 1113,
+    "downloads": 5409,
+    "pushed": "2026-12-28T06:51:03Z",
+    "language": "Java",
+    "tag": "2.36.3",
+    "published": "2026-10-09T17:52:32Z",
+    "app": [
+      "Shader Editor",
+      "markusfisch/ShaderEditor",
+      "开发",
+      "在手机上编辑 GLSL 着色器并预览效果",
+      "de.markusfisch.android.shadereditor"
+    ],
+    "checked": "2027-01-02"
+  },
+  "shlusiak/Freebloks-Android": {
+    "stars": 89,
+    "downloads": 341,
+    "pushed": "2026-11-21T10:35:18Z",
+    "language": "Kotlin",
+    "tag": "1.8.3",
+    "published": "2026-08-01T05:40:47Z",
+    "app": [
+      "Freebloks",
+      "shlusiak/Freebloks-Android",
+      "游戏",
+      "在棋盘上放置不同形状的拼块争夺空间",
+      "de.saschahlusiak.freebloks"
+    ],
+    "checked": "2027-01-02"
+  },
+  "streetcomplete/StreetComplete": {
+    "stars": 5222,
+    "downloads": 81291,
+    "pushed": "2026-12-28T00:01:09Z",
+    "language": "Kotlin",
+    "tag": "v65.1",
+    "published": "2026-12-16T02:13:21Z",
+    "app": [
+      "Street­Complete",
+      "streetcomplete/StreetComplete",
+      "地图",
+      "回答附近地点的问题，补充开放地图信息",
+      "de.westnordost.streetcomplete"
+    ],
+    "checked": "2027-01-02"
+  },
+  "deckerst/aves": {
+    "stars": 5744,
+    "downloads": 697884,
+    "pushed": "2026-12-31T09:24:40Z",
+    "language": "Dart",
+    "tag": "v1.15.14",
+    "published": "2026-12-05T12:00:16Z",
+    "app": [
+      "Aves Libre",
+      "deckerst/aves",
+      "影音",
+      "浏览相册，检查照片拍摄参数和位置",
+      "deckers.thibault.aves.libre"
+    ],
+    "checked": "2027-01-02"
+  },
+  "shelf-books/android": {
+    "stars": 50,
+    "downloads": 22924,
+    "pushed": "2027-01-01T12:44:14Z",
+    "language": "Kotlin",
+    "tag": "v1.9.0",
+    "published": "2026-12-24T11:34:21Z",
+    "app": [
+      "Shelf",
+      "shelf-books/android",
+      "阅读",
+      "查找书籍，记录阅读进度并离线阅读",
+      "dev.tn3w.shelf"
+    ],
+    "checked": "2027-01-02"
+  },
+  "d4rken-org/permission-pilot": {
+    "stars": 719,
+    "downloads": 26168,
+    "pushed": "2026-12-20T11:36:00Z",
+    "language": "Kotlin",
+    "tag": "v2.2.4-rc0",
+    "published": "2026-09-11T12:12:52Z",
+    "app": [
+      "Permission Pilot",
+      "d4rken-org/permission-pilot",
+      "工具",
+      "按权限查看哪些应用具有相应访问能力",
+      "eu.darken.myperm"
+    ],
+    "checked": "2027-01-02"
+  },
+  "d4rken-org/sdmaid-se": {
+    "stars": 8935,
+    "downloads": 2090755,
+    "pushed": "2027-01-01T21:14:03Z",
+    "language": "Kotlin",
+    "tag": "v2.3.0-rc0",
+    "published": "2026-12-11T22:31:07Z",
+    "app": [
+      "SD Maid 2/SE",
+      "d4rken-org/sdmaid-se",
+      "工具",
+      "分析存储空间，审阅并清理应用残留",
+      "eu.darken.sdmse"
+    ],
+    "checked": "2027-01-02"
+  },
+  "komi-store/komi-store": {
+    "stars": 29153,
+    "downloads": 1489350,
+    "pushed": "2027-01-01T17:25:07Z",
+    "language": "Kotlin",
+    "tag": "v1.9.4",
+    "published": "2026-10-24T06:23:03Z",
+    "app": [
+      "Komi Store",
+      "komi-store/komi-store",
+      "工具",
+      "发现 GitHub 开源应用，管理下载和版本更新",
+      "zed.rainxch.githubstore"
+    ],
+    "checked": "2027-01-02"
+  }
+}
