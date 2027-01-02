@@ -106,7 +106,7 @@
         "com.best.deskclock"
       ],
       "checked": "2027-01-02",
-      "downloads": 124267,
+      "downloads": 124282,
       "language": "Java",
       "published": "2026-12-30T17:28:17Z",
       "pushed": "2026-12-30T17:28:42Z",
@@ -154,7 +154,7 @@
         "com.demizo.daily_you"
       ],
       "checked": "2027-01-02",
-      "downloads": 58907,
+      "downloads": 58919,
       "language": "Dart",
       "published": "2027-01-01T01:29:15Z",
       "pushed": "2027-01-01T20:41:31Z",
@@ -170,7 +170,7 @@
         "ws.xsoh.etar"
       ],
       "checked": "2027-01-02",
-      "downloads": 24052,
+      "downloads": 24053,
       "language": "Java",
       "published": "2026-12-11T14:33:40Z",
       "pushed": "2027-01-01T20:51:41Z",
@@ -186,7 +186,7 @@
         "com.f0x1d.logfox"
       ],
       "checked": "2027-01-02",
-      "downloads": 62987,
+      "downloads": 62988,
       "language": "Kotlin",
       "published": "2026-03-01T20:29:16Z",
       "pushed": "2026-10-15T09:10:04Z",
@@ -218,12 +218,39 @@
         "org.fossify.calendar"
       ],
       "checked": "2027-01-02",
-      "downloads": 283268,
+      "downloads": 283275,
       "language": "Kotlin",
       "published": "2026-11-07T16:07:42Z",
       "pushed": "2027-01-01T15:43:46Z",
       "stars": 2367,
       "tag": "1.12.2"
+    },
+    "FossifyOrg/Documents": {
+      "added": "2027-01-02",
+      "app": [
+        "Fossify Documents",
+        "FossifyOrg/Documents",
+        "阅读",
+        "私密离线阅读 PDF、DOCX、文本、Markdown、CSV 和 HTML 文件。",
+        "org.fossify.documents"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 23288,
+      "icon": {
+        "name": "/org.fossify.documents/en-US/icon_LWY7_HxIgSZ4TmqABJaYjUqXk-PZzpt_J3dC50An-Vg=.png",
+        "sha256": "2d663bfc7c488126784e6a800496988d4a9793e3d9ce9b7f277742e74027f958",
+        "size": 9068
+      },
+      "language": "Kotlin",
+      "published": "2026-12-22T13:54:08Z",
+      "pushed": "2027-01-01T15:43:28Z",
+      "shot": {
+        "name": "/org.fossify.documents/en-US/phoneScreenshots/7_en-US.png",
+        "sha256": "a9eb2c842fca997d9c202b1a0c10c304bf45dd304b1c23abfc9a59822db9ea08",
+        "size": 77388
+      },
+      "stars": 298,
+      "tag": "1.3.0"
     },
     "FossifyOrg/File-Manager": {
       "app": [
@@ -234,7 +261,7 @@
         "org.fossify.filemanager"
       ],
       "checked": "2027-01-02",
-      "downloads": 156641,
+      "downloads": 156643,
       "language": "Kotlin",
       "published": "2026-11-21T17:08:59Z",
       "pushed": "2027-01-01T15:43:50Z",
@@ -250,12 +277,39 @@
         "org.fossify.gallery"
       ],
       "checked": "2027-01-02",
-      "downloads": 458562,
+      "downloads": 458575,
       "language": "Kotlin",
       "published": "2026-11-21T17:10:55Z",
       "pushed": "2027-01-01T15:43:32Z",
       "stars": 4114,
       "tag": "1.14.3"
+    },
+    "FriesI23/mhabit": {
+      "added": "2027-01-02",
+      "app": [
+        "Table Habit",
+        "FriesI23/mhabit",
+        "生活",
+        "以图表和分数的方式帮助养成个人习惯",
+        "io.github.friesi23.mhabit"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 59876,
+      "icon": {
+        "name": "/io.github.friesi23.mhabit/en-US/icon_LhGqG7TyafA54xZgAiLNVbBin35Pm4K9Gy9zOiz8SU0=.png",
+        "sha256": "2e11aa1bb4f269f039e316600222cd55b0629f7e4f9b82bd1b2f733a2cfc494d",
+        "size": 6476
+      },
+      "language": "Dart",
+      "published": "2026-12-23T01:02:59Z",
+      "pushed": "2027-01-01T19:27:31Z",
+      "shot": {
+        "name": "/io.github.friesi23.mhabit/zh-CN/phoneScreenshots/5_zh-CN.png",
+        "sha256": "ef08b1b4c68ebfc5581b18638692008258a65fef495cc586c09be9a4b607445b",
+        "size": 1118282
+      },
+      "stars": 1787,
+      "tag": "v1.27.30+219"
     },
     "Galaxy-rio/GraceLauncher": {
       "app": [
@@ -266,7 +320,7 @@
         "com.galaxyrio.gracelauncher"
       ],
       "checked": "2027-01-02",
-      "downloads": 15629,
+      "downloads": 15631,
       "language": "Kotlin",
       "published": "2026-12-29T13:52:52Z",
       "pushed": "2027-01-01T07:48:37Z",
@@ -282,12 +336,39 @@
         "com.galaxyrio.sudokusolver"
       ],
       "checked": "2027-01-02",
-      "downloads": 1428,
+      "downloads": 1434,
       "language": "Kotlin",
       "published": "2026-12-09T04:55:17Z",
       "pushed": "2026-12-09T04:55:16Z",
       "stars": 39,
       "tag": "v3.1.0"
+    },
+    "Hale-MTU/OpenVitals": {
+      "added": "2027-01-02",
+      "app": [
+        "OpenVitals",
+        "Hale-MTU/OpenVitals",
+        "生活",
+        "注重隐私的 Health Connect 健康概览。无账号、无云端、无广告。",
+        "tech.mmarca.openvitals"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 2262,
+      "icon": {
+        "name": "/tech.mmarca.openvitals/en-US/icon_2KghPshCh-Wx5qkEh40LjHajcJFkXHHpdY_w16BJm4U=.png",
+        "sha256": "d8a8213ec84287e5b1e6a904878d0b8c76a37091645c71e9758ff0d7a0499b85",
+        "size": 17506
+      },
+      "language": "Kotlin",
+      "published": "2026-12-25T20:38:49Z",
+      "pushed": "2026-12-30T11:35:00Z",
+      "shot": {
+        "name": "/tech.mmarca.openvitals/zh-CN/phoneScreenshots/03-log-metrics.png",
+        "sha256": "d88efcd96f411275853cf6cdf2c879f35e85c7dd049da8e91c4b985a037ae5bf",
+        "size": 104472
+      },
+      "stars": 124,
+      "tag": "v2.24.0"
     },
     "Hamza417/Peristyle": {
       "app": [
@@ -298,7 +379,7 @@
         "app.simple.peri"
       ],
       "checked": "2027-01-02",
-      "downloads": 45968,
+      "downloads": 45969,
       "language": "Kotlin",
       "published": "2026-12-26T03:02:58Z",
       "pushed": "2026-12-27T13:35:52Z",
@@ -314,7 +395,7 @@
         "app.tally.expenses"
       ],
       "checked": "2027-01-02",
-      "downloads": 3410,
+      "downloads": 3415,
       "language": "JavaScript",
       "published": "2027-01-01T13:50:15Z",
       "pushed": "2027-01-01T13:50:14Z",
@@ -394,7 +475,7 @@
         "com.kunzisoft.keepass.libre"
       ],
       "checked": "2027-01-02",
-      "downloads": 553973,
+      "downloads": 553990,
       "language": "Kotlin",
       "published": "2026-12-24T16:43:13Z",
       "pushed": "2026-12-24T16:37:07Z",
@@ -426,12 +507,39 @@
         "app.local1st.files"
       ],
       "checked": "2027-01-02",
-      "downloads": 7432,
+      "downloads": 7434,
       "language": "Kotlin",
       "published": "2026-12-20T12:34:36Z",
       "pushed": "2027-01-01T01:59:52Z",
       "stars": 153,
       "tag": "v1.8.0"
+    },
+    "MihrabHQ/Mihrab": {
+      "added": "2027-01-02",
+      "app": [
+        "Mihrab: The Muslim Companion",
+        "MihrabHQ/Mihrab",
+        "工具",
+        "礼拜时间、宣礼、古兰经、祈祷词与朝向，尽在一款安静、私密的应用。",
+        "com.prayer_times"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 3929875,
+      "icon": {
+        "name": "/com.prayer_times/en-US/icon_sfJSGlR4HZXhltyTaYj85NDwX7ub5k5pMOLi2PjP9Ys=.png",
+        "sha256": "b1f2521a54781d95e196dc936988fce4d0f05fbb9be64e6930e2e2d8f8cff58b",
+        "size": 12315
+      },
+      "language": "TypeScript",
+      "published": "2026-12-31T00:32:23Z",
+      "pushed": "2027-01-02T02:30:41Z",
+      "shot": {
+        "name": "/com.prayer_times/zh-CN/phoneScreenshots/1_home.png",
+        "sha256": "d6e1d6830e48276c659a76188487e7ab47aae579dd19692a34cf9d708a8b525a",
+        "size": 238672
+      },
+      "stars": 144,
+      "tag": "v3.1.0"
     },
     "OxygenCobalt/Auxio": {
       "app": [
@@ -442,7 +550,7 @@
         "org.oxycblt.auxio"
       ],
       "checked": "2027-01-02",
-      "downloads": 206505,
+      "downloads": 206514,
       "language": "Kotlin",
       "published": "2026-08-04T04:07:24Z",
       "pushed": "2027-01-01T04:06:11Z",
@@ -480,6 +588,60 @@
       "pushed": "2026-12-31T08:05:41Z",
       "stars": 234,
       "tag": "v0.10.5+41"
+    },
+    "SimonSchubert/Braincup": {
+      "added": "2027-01-02",
+      "app": [
+        "Braincup - Brain Training",
+        "SimonSchubert/Braincup",
+        "游戏",
+        "训练你的专注力、记忆力和数学能力。",
+        "com.inspiredandroid.braincup"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 13839,
+      "icon": {
+        "name": "/com.inspiredandroid.braincup/en-US/icon_ztWvt7sbgVZVcq8e_YkBfgSc3BFjvKwEGZRyGwgtAQk=.png",
+        "sha256": "ced5afb7bb1b81565572af1efd89017e049cdc1163bcac041994721b082d0109",
+        "size": 59849
+      },
+      "language": "Kotlin",
+      "published": "2026-12-23T00:20:33Z",
+      "pushed": "2026-12-27T23:32:04Z",
+      "shot": {
+        "name": "/com.inspiredandroid.braincup/zh-CN/phoneScreenshots/05.png",
+        "sha256": "5b692f5a3d20fc87de5e39be0b24d25f93c545c7e1b7e81c0a3f19a65a3ed98e",
+        "size": 20225
+      },
+      "stars": 372,
+      "tag": "v3.9.1"
+    },
+    "SimonSchubert/Kai": {
+      "added": "2027-01-02",
+      "app": [
+        "Kai 9000",
+        "SimonSchubert/Kai",
+        "工具",
+        "口袋里的 OpenClaw 替代品",
+        "com.inspiredandroid.kai"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 72434,
+      "icon": {
+        "name": "/com.inspiredandroid.kai/en-US/icon_VTCPE1V9JrPYWJrHEkMuMTypnHMdSecnJVkcEJumEMk=.png",
+        "sha256": "55308f13557d26b3d8589ac712432e313ca99c731d49e72725591c109ba610c9",
+        "size": 14723
+      },
+      "language": "Kotlin",
+      "published": "2026-12-23T00:53:03Z",
+      "pushed": "2026-12-23T00:54:51Z",
+      "shot": {
+        "name": "/com.inspiredandroid.kai/zh-CN/phoneScreenshots/01.png",
+        "sha256": "34197953b5c5156d5f7d10092738929e529634798bb3a08ece216ee1a3ea5be0",
+        "size": 49778
+      },
+      "stars": 1416,
+      "tag": "v3.3.1"
     },
     "SkyD666/PodAura": {
       "app": [
@@ -522,7 +684,7 @@
         "com.amaze.filemanager"
       ],
       "checked": "2027-01-02",
-      "downloads": 392618,
+      "downloads": 392629,
       "language": "Kotlin",
       "published": "2026-11-29T19:23:27Z",
       "pushed": "2026-12-31T16:49:18Z",
@@ -538,11 +700,11 @@
         "org.schabi.newpipe"
       ],
       "checked": "2027-01-02",
-      "downloads": 19142713,
+      "downloads": 19142973,
       "language": "Java",
       "published": "2026-12-30T20:58:57Z",
       "pushed": "2027-01-01T17:07:38Z",
-      "stars": 41761,
+      "stars": 41760,
       "tag": "v0.29.4"
     },
     "VREMSoftwareDevelopment/WifiAnalyzer": {
@@ -554,7 +716,7 @@
         "com.vrem.wifianalyzer"
       ],
       "checked": "2027-01-02",
-      "downloads": 111282,
+      "downloads": 111283,
       "language": "Kotlin",
       "published": "2026-07-01T12:37:27Z",
       "pushed": "2026-12-27T16:04:54Z",
@@ -570,7 +732,7 @@
         "cn.yooss.moodiary"
       ],
       "checked": "2027-01-02",
-      "downloads": 15680,
+      "downloads": 15681,
       "language": "Dart",
       "published": "2026-11-30T17:59:33Z",
       "pushed": "2027-01-01T12:53:52Z",
@@ -602,7 +764,7 @@
         "com.aistra.hail"
       ],
       "checked": "2027-01-02",
-      "downloads": 415110,
+      "downloads": 415125,
       "language": "Kotlin",
       "published": "2026-08-26T07:23:01Z",
       "pushed": "2026-12-26T12:06:23Z",
@@ -666,7 +828,7 @@
         "com.blockdrop.game"
       ],
       "checked": "2027-01-02",
-      "downloads": 12815,
+      "downloads": 12816,
       "language": "Dart",
       "published": "2026-12-23T01:16:35Z",
       "pushed": "2026-12-30T03:15:33Z",
@@ -682,7 +844,7 @@
         "com.presley.flexify"
       ],
       "checked": "2027-01-02",
-      "downloads": 73144,
+      "downloads": 73145,
       "language": "Dart",
       "published": "2026-12-30T21:18:28Z",
       "pushed": "2027-01-02T01:55:36Z",
@@ -698,7 +860,7 @@
         "com.chiller3.basicsync"
       ],
       "checked": "2027-01-02",
-      "downloads": 67008,
+      "downloads": 67009,
       "language": "Kotlin",
       "published": "2026-12-18T02:20:54Z",
       "pushed": "2027-01-01T00:16:11Z",
@@ -717,7 +879,7 @@
       "downloads": 14354,
       "language": "Kotlin",
       "published": "2026-12-31T08:34:17Z",
-      "pushed": "2027-01-02T03:01:27Z",
+      "pushed": "2027-01-02T03:33:18Z",
       "stars": 323,
       "tag": "v0.41.0"
     },
@@ -746,7 +908,7 @@
         "com.github.andreyasadchy.xtra"
       ],
       "checked": "2027-01-02",
-      "downloads": 4908,
+      "downloads": 4914,
       "language": "Kotlin",
       "published": "2026-12-29T18:02:26Z",
       "pushed": "2026-12-29T18:02:21Z",
@@ -762,7 +924,7 @@
         "chromahub.rhythm.app"
       ],
       "checked": "2027-01-02",
-      "downloads": 151184,
+      "downloads": 151185,
       "language": "Kotlin",
       "published": "2026-12-09T03:03:21Z",
       "pushed": "2027-01-01T09:05:43Z",
@@ -810,11 +972,11 @@
         "eu.darken.sdmse"
       ],
       "checked": "2027-01-02",
-      "downloads": 2090755,
+      "downloads": 2090787,
       "language": "Kotlin",
       "published": "2026-12-11T22:31:07Z",
       "pushed": "2027-01-01T21:14:03Z",
-      "stars": 8935,
+      "stars": 8936,
       "tag": "v2.3.0-rc0"
     },
     "deckerst/aves": {
@@ -826,7 +988,7 @@
         "deckers.thibault.aves.libre"
       ],
       "checked": "2027-01-02",
-      "downloads": 697884,
+      "downloads": 697920,
       "language": "Dart",
       "published": "2026-12-05T12:00:16Z",
       "pushed": "2026-12-31T09:24:40Z",
@@ -842,7 +1004,7 @@
         "com.b44t.messenger"
       ],
       "checked": "2027-01-02",
-      "downloads": 80357,
+      "downloads": 80358,
       "language": "Java",
       "published": "2026-12-24T12:08:42Z",
       "pushed": "2026-12-30T16:37:38Z",
@@ -890,10 +1052,10 @@
         "com.duckduckgo.mobile.android"
       ],
       "checked": "2027-01-02",
-      "downloads": 1235118,
+      "downloads": 1235124,
       "language": "Kotlin",
       "published": "2026-12-14T14:19:07Z",
-      "pushed": "2027-01-01T09:01:14Z",
+      "pushed": "2027-01-02T03:22:24Z",
       "stars": 4985,
       "tag": "5.308.0"
     },
@@ -906,7 +1068,7 @@
         "com.emanuelef.remote_capture"
       ],
       "checked": "2027-01-02",
-      "downloads": 258428,
+      "downloads": 258439,
       "language": "Java",
       "published": "2026-11-23T17:50:00Z",
       "pushed": "2026-12-29T10:38:25Z",
@@ -925,7 +1087,7 @@
       "downloads": 1063,
       "language": "Kotlin",
       "published": "2026-12-28T02:49:44Z",
-      "pushed": "2027-01-02T03:16:32Z",
+      "pushed": "2027-01-02T03:32:12Z",
       "stars": 39,
       "tag": "v1.9.0"
     },
@@ -986,7 +1148,7 @@
         "com.foobnix.pdf.reader"
       ],
       "checked": "2027-01-02",
-      "downloads": 442744,
+      "downloads": 442796,
       "language": "C",
       "published": "2026-12-29T15:39:27Z",
       "pushed": "2026-12-31T19:34:53Z",
@@ -1009,6 +1171,60 @@
       "stars": 238,
       "tag": "v2.15.0"
     },
+    "getpaseo/paseo": {
+      "added": "2027-01-02",
+      "app": [
+        "Paseo",
+        "getpaseo/paseo",
+        "开发",
+        "随时随地监控和控制本地的 AI 编程 agents",
+        "sh.paseo"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 29184927,
+      "icon": {
+        "name": "/sh.paseo/en-US/icon_fQ6qko-lBCWEeA13DmYJ0JHuONML4hfYNlq1w0dB20Q=.png",
+        "sha256": "7d0eaa928fa5042584780d770e6609d091ee38d30be217d8365ab5c34741db44",
+        "size": 17544
+      },
+      "language": "TypeScript",
+      "published": "2027-01-01T09:04:38Z",
+      "pushed": "2027-01-02T03:34:49Z",
+      "shot": {
+        "name": "/sh.paseo/en-US/phoneScreenshots/1.png",
+        "sha256": "950ea8497a86cda2c37f688fc6ae847b851b2c25d45f2ff1d2884a819cb3b314",
+        "size": 342874
+      },
+      "stars": 29578,
+      "tag": "v0.23.3"
+    },
+    "ghostbyte-dev/pixelix": {
+      "added": "2027-01-02",
+      "app": [
+        "Pixelix",
+        "ghostbyte-dev/pixelix",
+        "社交",
+        "Pixelix：一款界面友好、便于上传、浏览和分享照片的 Pixelfed 客户端。",
+        "com.daniebeler.pfpixelix"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 13845,
+      "icon": {
+        "name": "/com.daniebeler.pfpixelix/en-US/icon_3apcWvWEEJzScZ7Bs5293e7MCDiFMlP7SIiZQ7FnT_Y=.png",
+        "sha256": "ddaa5c5af584109cd2719ec1b39dbdddeecc0838853253fb48889943b1674ff6",
+        "size": 2306
+      },
+      "language": "Kotlin",
+      "published": "2026-12-26T21:52:14Z",
+      "pushed": "2027-01-01T13:08:59Z",
+      "shot": {
+        "name": "/com.daniebeler.pfpixelix/en-US/phoneScreenshots/5.png",
+        "sha256": "b0cd3140a81aa4943fdd6f3cab7be8f050549cdc766285fdd806cd35298102ea",
+        "size": 1960523
+      },
+      "stars": 374,
+      "tag": "v5.3.1"
+    },
     "gsantner/markor": {
       "app": [
         "Markor",
@@ -1018,7 +1234,7 @@
         "net.gsantner.markor"
       ],
       "checked": "2027-01-02",
-      "downloads": 205044,
+      "downloads": 205057,
       "language": "Java",
       "published": "2026-10-25T21:23:23Z",
       "pushed": "2026-12-31T19:05:16Z",
@@ -1034,7 +1250,7 @@
         "com.gaurav.avnc"
       ],
       "checked": "2027-01-02",
-      "downloads": 65784,
+      "downloads": 65790,
       "language": "Kotlin",
       "published": "2026-08-05T10:23:05Z",
       "pushed": "2026-09-12T16:33:07Z",
@@ -1050,7 +1266,7 @@
         "app.omnitext"
       ],
       "checked": "2027-01-02",
-      "downloads": 2926,
+      "downloads": 2928,
       "language": "TypeScript",
       "published": "2026-12-29T12:21:04Z",
       "pushed": "2027-01-01T18:22:31Z",
@@ -1082,12 +1298,93 @@
         "com.iakmds.librecamera"
       ],
       "checked": "2027-01-02",
-      "downloads": 48272,
+      "downloads": 48275,
       "language": "Dart",
       "published": "2026-09-25T11:52:48Z",
       "pushed": "2026-12-19T09:32:11Z",
       "stars": 468,
       "tag": "v2.0.2"
+    },
+    "jellyfin/jellyfin-androidtv": {
+      "added": "2027-01-02",
+      "app": [
+        "Jellyfin for Android TV",
+        "jellyfin/jellyfin-androidtv",
+        "影音",
+        "免费媒体系统Jellyfin的电视客户端",
+        "org.jellyfin.androidtv"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 577902,
+      "icon": {
+        "name": "/org.jellyfin.androidtv/en-US/icon_WNAOP6fEejq3JZi4eaiyummteKMOE_-M95RYCVQtFro=.png",
+        "sha256": "58d00e3fa7c47a3ab72598b879a8b2ba69ad78a30e13ff8cf7945809542d16ba",
+        "size": 37696
+      },
+      "language": "Kotlin",
+      "published": "2026-12-22T13:46:09Z",
+      "pushed": "2027-01-01T20:37:01Z",
+      "shot": {
+        "name": "/org.jellyfin.androidtv/en-US/phoneScreenshots/3.png",
+        "sha256": "3052ed17993538bffef8595807143ef877695c946512f4234b8f79427de5c816",
+        "size": 1173258
+      },
+      "stars": 4863,
+      "tag": "v0.20.3"
+    },
+    "jemcik/JemRec": {
+      "added": "2027-01-02",
+      "app": [
+        "JemRec",
+        "jemcik/JemRec",
+        "工具",
+        "录制普通电话以及 WhatsApp、Telegram、Viber、Meet 通话，双方声音都有，无需 root",
+        "com.jemcik.jemrec"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 14485,
+      "icon": {
+        "name": "/com.jemcik.jemrec/en-US/icon_xxUcALtqgfFXxxo0RsVsSb62iceRZbBjef9as-yVmOg=.png",
+        "sha256": "c7151c00bb6a81f157c71a3446c56c49beb689c79165b06379ff5ab3ec9598e8",
+        "size": 16312
+      },
+      "language": "Kotlin",
+      "published": "2027-01-01T13:03:01Z",
+      "pushed": "2027-01-01T13:03:00Z",
+      "shot": {
+        "name": "/com.jemcik.jemrec/en-US/phoneScreenshots/7-selftest-memo.png",
+        "sha256": "81b6a2e2b9e74c881acbc0481e45e0bc306f387dc81bc10376ac8da7ffac3796",
+        "size": 157888
+      },
+      "stars": 220,
+      "tag": "1.31"
+    },
+    "jimmod/ShareToComputer": {
+      "added": "2027-01-02",
+      "app": [
+        "Share To Computer",
+        "jimmod/ShareToComputer",
+        "影音",
+        "向计算机分享任何内容",
+        "com.jim.sharetocomputer"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 836,
+      "icon": {
+        "name": "/com.jim.sharetocomputer/en-US/icon_CUXkAwEQXiajwiHOa5nK6D61DDiOuxFsm5-x1IjBT4U=.png",
+        "sha256": "0945e40301105e26a3c221ce6b99cae83eb50c388ebb116c9b9fb1d488c14f85",
+        "size": 216508
+      },
+      "language": "Kotlin",
+      "published": "2026-12-30T00:57:27Z",
+      "pushed": "2026-12-31T13:38:29Z",
+      "shot": {
+        "name": "/com.jim.sharetocomputer/en-US/phoneScreenshots/screen_setting.png",
+        "sha256": "eeda42ec211483a45ebc552d33a856310e60c3254fe49fa9ce838f661aa8533b",
+        "size": 49057
+      },
+      "stars": 148,
+      "tag": "v3.0.0"
     },
     "jocmp/capyreader": {
       "app": [
@@ -1098,7 +1395,7 @@
         "com.capyreader.app"
       ],
       "checked": "2027-01-02",
-      "downloads": 154545,
+      "downloads": 154546,
       "language": "Kotlin",
       "published": "2026-12-18T14:28:23Z",
       "pushed": "2027-01-01T22:49:28Z",
@@ -1146,7 +1443,7 @@
         "com.kgurgul.cpuinfo"
       ],
       "checked": "2027-01-02",
-      "downloads": 69555,
+      "downloads": 69560,
       "language": "Kotlin",
       "published": "2026-12-28T08:27:22Z",
       "pushed": "2027-01-01T14:40:16Z",
@@ -1162,11 +1459,11 @@
         "zed.rainxch.githubstore"
       ],
       "checked": "2027-01-02",
-      "downloads": 1489350,
+      "downloads": 1489844,
       "language": "Kotlin",
       "published": "2026-10-24T06:23:03Z",
       "pushed": "2027-01-01T17:25:07Z",
-      "stars": 29153,
+      "stars": 29159,
       "tag": "v1.9.4"
     },
     "kylecorry31/Trail-Sense": {
@@ -1178,12 +1475,93 @@
         "com.kylecorry.trail_sense"
       ],
       "checked": "2027-01-02",
-      "downloads": 160246,
+      "downloads": 160251,
       "language": "Kotlin",
       "published": "2026-12-05T11:10:56Z",
       "pushed": "2027-01-01T02:33:01Z",
       "stars": 3159,
       "tag": "8.3.1"
+    },
+    "leon-cleaning-services/leon": {
+      "added": "2027-01-02",
+      "app": [
+        "Léon – The URL Cleaner",
+        "leon-cleaning-services/leon",
+        "工具",
+        "在分享前移除网页链接中的跟踪参数及其他多余参数",
+        "com.svenjacobs.app.leon"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 35033,
+      "icon": {
+        "name": "/com.svenjacobs.app.leon/en-US/icon_0TpKYOySnqGg3Zf5j2DvaPsQPvwixVKjjeUnG5gMJZ4=.png",
+        "sha256": "d13a4a60ec929ea1a0dd97f98f60ef68fb103efc22c552a38de5271b980c259e",
+        "size": 47198
+      },
+      "language": "Kotlin",
+      "published": "2026-12-20T16:41:02Z",
+      "pushed": "2026-12-23T11:52:51Z",
+      "shot": {
+        "name": "/com.svenjacobs.app.leon/en-US/phoneScreenshots/pixel_5-portrait-2.png",
+        "sha256": "b910818a8c1dacbc2311e0583f77cef43bebc12d5e8556cf4582186d8ea388b3",
+        "size": 94930
+      },
+      "stars": 419,
+      "tag": "v76.0.0"
+    },
+    "lhear/SimpleXray": {
+      "added": "2027-01-02",
+      "app": [
+        "SimpleXray",
+        "lhear/SimpleXray",
+        "工具",
+        "简洁、快速的 Xray 客户端",
+        "com.simplexray.an"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 14175,
+      "icon": {
+        "name": "/com.simplexray.an/en-US/icon_C-7XklQ7MjL-DwNRFO_llzsuXinQQ-xrjHz-Ory1U_s=.png",
+        "sha256": "0beed792543b3232fe0f035114efe5973b2e5e29d043ec6b8c7cfe3abcb553fb",
+        "size": 3239
+      },
+      "language": "Kotlin",
+      "published": "2027-01-01T03:31:04Z",
+      "pushed": "2027-01-01T03:31:04Z",
+      "shot": {
+        "name": "/com.simplexray.an/en-US/phoneScreenshots/2.png",
+        "sha256": "0afef25408c8c6400faceed4c5eef8cc6671073caa096ff6be467c5ecf65c6de",
+        "size": 357908
+      },
+      "stars": 354,
+      "tag": "v1.10.23"
+    },
+    "lihenggui/blocker": {
+      "added": "2027-01-02",
+      "app": [
+        "Blocker",
+        "lihenggui/blocker",
+        "工具",
+        "控制应用四大组件、拦截后台唤醒与第三方 SDK，支持 IFW、PM 与 Shizuku。",
+        "com.merxury.blocker"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 75969,
+      "icon": {
+        "name": "/com.merxury.blocker/zh-CN/icon_mXCxWmESLu0e9qtGawEu6RRgI_KunQfdGaZEyEksqGE=.png",
+        "sha256": "9970b15a61122eed1ef6ab466b012ee9146023f2ae9d07dd19a644c8492ca861",
+        "size": 7141
+      },
+      "language": "Kotlin",
+      "published": "2026-12-20T23:49:13Z",
+      "pushed": "2026-12-30T00:29:25Z",
+      "shot": {
+        "name": "/com.merxury.blocker/zh-CN/phoneScreenshots/5.png",
+        "sha256": "20c3a66f95d272879d37b0b6d5f10e73b5012dd38429325f35a469bd30474938",
+        "size": 106656
+      },
+      "stars": 2591,
+      "tag": "v3.0.7108"
     },
     "limitcool/jiyue": {
       "app": [
@@ -1210,11 +1588,11 @@
         "org.localsend.localsend_app"
       ],
       "checked": "2027-01-02",
-      "downloads": 19096708,
+      "downloads": 19097801,
       "language": "Dart",
       "published": "2026-12-12T13:22:09Z",
       "pushed": "2026-12-25T20:56:49Z",
-      "stars": 107873,
+      "stars": 107876,
       "tag": "v1.19.1"
     },
     "lz233/Tarnhelm": {
@@ -1226,7 +1604,7 @@
         "cn.ac.lz233.tarnhelm"
       ],
       "checked": "2027-01-02",
-      "downloads": 11042,
+      "downloads": 11044,
       "language": "Kotlin",
       "published": "2026-12-04T18:43:29Z",
       "pushed": "2026-12-04T18:43:28Z",
@@ -1290,7 +1668,7 @@
         "de.markusfisch.android.binaryeye"
       ],
       "checked": "2027-01-02",
-      "downloads": 226464,
+      "downloads": 226478,
       "language": "Kotlin",
       "published": "2026-12-30T21:14:36Z",
       "pushed": "2027-01-01T17:45:05Z",
@@ -1322,7 +1700,7 @@
         "com.blacksquircle.ui"
       ],
       "checked": "2027-01-02",
-      "downloads": 19135,
+      "downloads": 19136,
       "language": "Kotlin",
       "published": "2025-05-14T14:11:34Z",
       "pushed": "2026-10-13T10:52:41Z",
@@ -1338,7 +1716,7 @@
         "app.marmalade.stt"
       ],
       "checked": "2027-01-02",
-      "downloads": 3964,
+      "downloads": 3965,
       "language": "Kotlin",
       "published": "2026-12-23T04:38:29Z",
       "pushed": "2026-12-23T04:38:17Z",
@@ -1361,6 +1739,33 @@
       "stars": 165,
       "tag": "v2.0.1"
     },
+    "moneymanagerex/android-money-manager-ex": {
+      "added": "2027-01-02",
+      "app": [
+        "Money Manager Ex",
+        "moneymanagerex/android-money-manager-ex",
+        "工具",
+        "财务随行，安全加密，云端同步，轻松便捷。",
+        "com.money.manager.ex"
+      ],
+      "checked": "2027-01-02",
+      "downloads": 102840,
+      "icon": {
+        "name": "/com.money.manager.ex/en-US/icon_QF7g1MCI0Iy_QKoJixzLN4SZwg9t9JNDOwdpwoa5DUE=.png",
+        "sha256": "405ee0d4c088d08cbf40aa098b1ccb378499c20f6df493433b0769c286b90d41",
+        "size": 11252
+      },
+      "language": "Java",
+      "published": "2026-12-30T11:11:42Z",
+      "pushed": "2027-01-01T12:21:15Z",
+      "shot": {
+        "name": "/com.money.manager.ex/en-US/phoneScreenshots/Income_expence_report.png",
+        "sha256": "ba2cbff98f96b19b35d7e8bc520e35774e2a76ff298ac4e64d16131559eb0c5c",
+        "size": 56462
+      },
+      "stars": 729,
+      "tag": "5.6.4"
+    },
     "moneytoo/Player": {
       "app": [
         "Just (Video) Player",
@@ -1370,7 +1775,7 @@
         "com.brouken.player"
       ],
       "checked": "2027-01-02",
-      "downloads": 220939,
+      "downloads": 220942,
       "language": "Java",
       "published": "2026-11-12T19:54:27Z",
       "pushed": "2026-12-25T22:58:01Z",
@@ -1434,7 +1839,7 @@
         "com.health.openscale"
       ],
       "checked": "2027-01-02",
-      "downloads": 36475,
+      "downloads": 36476,
       "language": "Kotlin",
       "published": "2026-12-12T14:28:42Z",
       "pushed": "2027-01-01T18:49:59Z",
@@ -1450,7 +1855,7 @@
         "at.tomtasche.reader"
       ],
       "checked": "2027-01-02",
-      "downloads": 120606,
+      "downloads": 120612,
       "language": "Kotlin",
       "published": "2026-12-28T14:31:14Z",
       "pushed": "2027-01-01T21:45:52Z",
@@ -1466,7 +1871,7 @@
         "app.organicmaps"
       ],
       "checked": "2027-01-02",
-      "downloads": 853061,
+      "downloads": 853075,
       "language": "C++",
       "published": "2026-12-26T12:13:08Z",
       "pushed": "2027-01-01T22:06:17Z",
@@ -1514,7 +1919,7 @@
         "com.ismartcoding.plain"
       ],
       "checked": "2027-01-02",
-      "downloads": 122572,
+      "downloads": 122611,
       "language": "Kotlin",
       "published": "2027-01-02T03:07:32Z",
       "pushed": "2027-01-01T20:52:44Z",
@@ -1530,7 +1935,7 @@
         "com.paperknifeplus.app"
       ],
       "checked": "2027-01-02",
-      "downloads": 14187,
+      "downloads": 14190,
       "language": "Kotlin",
       "published": "2026-12-09T15:50:48Z",
       "pushed": "2027-01-02T03:07:14Z",
@@ -1546,11 +1951,11 @@
         "com.github.catfriend1.syncthingfork"
       ],
       "checked": "2027-01-02",
-      "downloads": 1845228,
+      "downloads": 1845342,
       "language": "Java",
       "published": "2026-12-15T13:24:38Z",
       "pushed": "2027-01-01T08:27:05Z",
-      "stars": 3799,
+      "stars": 3798,
       "tag": "v2.2.0.2"
     },
     "retransmit/DevSwitch": {
@@ -1594,7 +1999,7 @@
         "com.carriez.flutter_hbb"
       ],
       "checked": "2027-01-02",
-      "downloads": 95434893,
+      "downloads": 95437132,
       "language": "Rust",
       "published": "2026-12-08T11:40:02Z",
       "pushed": "2027-01-01T16:15:34Z",
@@ -1642,7 +2047,7 @@
         "com.activitymanager"
       ],
       "checked": "2027-01-02",
-      "downloads": 74720,
+      "downloads": 74731,
       "language": "Kotlin",
       "published": "2026-12-28T18:06:32Z",
       "pushed": "2027-01-01T09:54:33Z",
@@ -1658,7 +2063,7 @@
         "dev.tn3w.shelf"
       ],
       "checked": "2027-01-02",
-      "downloads": 22924,
+      "downloads": 22929,
       "language": "Kotlin",
       "published": "2026-12-24T11:34:21Z",
       "pushed": "2027-01-01T12:44:14Z",
@@ -1706,7 +2111,7 @@
         "com.nononsenseapps.feeder"
       ],
       "checked": "2027-01-02",
-      "downloads": 220219,
+      "downloads": 220223,
       "language": "Kotlin",
       "published": "2026-11-22T21:12:10Z",
       "pushed": "2026-12-30T07:12:41Z",
@@ -1738,11 +2143,11 @@
         "app.olauncher"
       ],
       "checked": "2027-01-02",
-      "downloads": 64316,
+      "downloads": 64318,
       "language": "Kotlin",
       "published": "2026-09-17T10:29:29Z",
       "pushed": "2027-01-01T12:47:22Z",
-      "stars": 4110,
+      "stars": 4109,
       "tag": "v6.9.17"
     },
     "tasks/tasks": {
@@ -1754,10 +2159,10 @@
         "org.tasks"
       ],
       "checked": "2027-01-02",
-      "downloads": 1147665,
+      "downloads": 1147767,
       "language": "Kotlin",
       "published": "2027-01-01T00:29:16Z",
-      "pushed": "2027-01-01T19:05:01Z",
+      "pushed": "2027-01-02T03:15:17Z",
       "stars": 5933,
       "tag": "15.16.1"
     },
@@ -1770,11 +2175,11 @@
         "com.termux"
       ],
       "checked": "2027-01-02",
-      "downloads": 12266742,
+      "downloads": 12267203,
       "language": "Java",
       "published": "2025-05-22T22:47:26Z",
       "pushed": "2026-12-19T23:24:42Z",
-      "stars": 68431,
+      "stars": 68436,
       "tag": "v0.118.3"
     },
     "trynoice/android-app": {
@@ -1786,7 +2191,7 @@
         "com.github.ashutoshgngwr.noice"
       ],
       "checked": "2027-01-02",
-      "downloads": 16237,
+      "downloads": 16238,
       "language": "Kotlin",
       "published": "2024-06-02T17:12:32Z",
       "pushed": "2024-08-04T11:28:42Z",
@@ -1802,7 +2207,7 @@
         "com.noty.app"
       ],
       "checked": "2027-01-02",
-      "downloads": 1476,
+      "downloads": 1477,
       "language": "Kotlin",
       "published": "2026-12-23T06:34:20Z",
       "pushed": "2026-12-30T10:11:22Z",
@@ -1818,7 +2223,7 @@
         "biz.binarysolutions.healthybatterycharging"
       ],
       "checked": "2027-01-02",
-      "downloads": 8477,
+      "downloads": 8483,
       "language": "Java",
       "published": "2026-12-07T18:39:11Z",
       "pushed": "2026-12-08T07:40:44Z",
@@ -1834,7 +2239,7 @@
         "com.vicolo.chrono"
       ],
       "checked": "2027-01-02",
-      "downloads": 44530,
+      "downloads": 44531,
       "language": "Dart",
       "published": "2025-01-05T18:25:44Z",
       "pushed": "2025-01-13T05:03:02Z",
