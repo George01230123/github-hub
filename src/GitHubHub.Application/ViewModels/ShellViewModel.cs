@@ -145,6 +145,7 @@ public sealed partial class ShellViewModel : ObservableObject
             if(Installations is not null)await Installations.InitializeAsync();
             if(Library is not null)await Library.RefreshAsync();
             await Discovery.InitializeLibraryAsync();
+            if(Store!=null)_=Store.DailyAsync();
             if (Api is not null) await Api.InitializeAsync();
             if(Store is { AutoCheck:true })_=Store.CheckUpdatesCommand.ExecuteAsync(null);
             Status = Downloads.IsReady ? "就绪 · 实时 GitHub API · 下载队列已就绪" : Downloads.Message;

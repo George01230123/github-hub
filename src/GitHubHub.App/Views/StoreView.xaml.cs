@@ -37,6 +37,30 @@ public partial class StoreView : UserControl
         if(e.NewValue is true && sender is Button back)
             Dispatcher.InvokeAsync(()=>{if(back.IsVisible)back.Focus();});
     }
+    private async void ReviewBatch(object sender,RoutedEventArgs e)
+    {
+        if(DataContext is not StoreViewModel vm||vm.CheckUpdatesCommand.IsRunning)return;
+        var choices=vm.BatchChoices();
+        if(choices.Count==0)
+        {
+            MessageBox.Show(Window.GetWindow(this),"请先检查更新。只有唯一匹配本机且带 SHA-256 的 EXE 或 MSI 才能批量下载，其余项目请单独核对。","批量更新");
+            return;
+        }
+        var dialog=new Window {Owner=Window.GetWindow(this),Title="选择更新包",Width=600,Height=440,
+            WindowStartupLocation=WindowStartupLocation.CenterOwner,Background=new SolidColorBrush(Color.FromRgb(19,31,49))};
+        var panel=new DockPanel {Margin=new Thickness(18)};
+        var note=new TextBlock{Text="仅下载所选安装包，安装前逐项确认。未列出的更新请单独核对。",Foreground=Brushes.White,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,12)};
+        DockPanel.SetDock(note,Dock.Top);panel.Children.Add(note);
+        var accept=new Button{Content="加入下载队列",Padding=new Thickness(12,9,12,9),Margin=new Thickness(0,10,0,0)};
+        DockPanel.SetDock(accept,Dock.Bottom);panel.Children.Add(accept);
+        var stack=new StackPanel();
+        var boxes=choices.Select(x=>new CheckBox{IsChecked=true,Foreground=Brushes.White,Margin=new Thickness(0,9,0,9),
+            Content=new TextBlock{Text=$"{x.App.Name}   {x.App.InstalledVersion} → {x.App.AvailableVersion}\n{x.Asset.Name}",TextWrapping=TextWrapping.Wrap,Foreground=Brushes.White},ToolTip=x.Asset.DownloadUrl}).ToArray();
+        foreach(var box in boxes)stack.Children.Add(box);
+        panel.Children.Add(new ScrollViewer{Content=stack,VerticalScrollBarVisibility=ScrollBarVisibility.Auto});
+        dialog.Content=panel;accept.Click+=(_,_)=>dialog.DialogResult=true;
+        if(dialog.ShowDialog()==true)await vm.DownloadBatchAsync(choices.Where((_,i)=>boxes[i].IsChecked==true).Select(x=>x.Asset).ToArray());
+    }
     private void ManageApps(object sender,RoutedEventArgs e)
     {
         if(DataContext is not StoreViewModel { Selected: { SystemManaged:true } item })return;

@@ -1,18 +1,18 @@
 # GitHub Hub
 
-当前版本为 Android v0.13.6 和 Windows v0.13.5。浏览公开仓库、查看发布附件、收藏、下载与版本检查均无需 AI。
+当前版本为 Android v0.13.6 和 Windows v0.13.7。浏览公开仓库、查看发布附件、收藏、下载与版本检查均无需 AI。
 
 ## 下载与验收
 
-- [Windows x64 单文件 EXE](https://github.com/George01230123/github-hub/releases/download/v0.13.5/GitHubHub-0.13.5-win-x64.exe) · [Windows 验收](docs/v0.13.5-windows-acceptance.md)
+- [Windows x64 单文件 EXE](https://github.com/George01230123/github-hub/releases/download/v0.13.7/GitHubHub-0.13.7-win-x64.exe) · [Windows v0.13.5 验收](docs/v0.13.5-windows-acceptance.md)
 - [Android 8.0 及以上签名 APK](https://github.com/George01230123/github-hub/releases/download/v0.13.6/GitHubHub-0.13.6-universal.apk) · [Android 验收](docs/v0.13.6-android-acceptance.md)
-- [Android 更新说明与 SHA-256](https://github.com/George01230123/github-hub/releases/tag/v0.13.6) · [Windows 下载与校验](https://github.com/George01230123/github-hub/releases/tag/v0.13.5)
+- [Android 更新说明与 SHA-256](https://github.com/George01230123/github-hub/releases/tag/v0.13.6) · [Windows 下载与校验](https://github.com/George01230123/github-hub/releases/tag/v0.13.7)
 
 Windows 单文件自带 .NET 10 桌面运行时，未签 Authenticode。Android 沿用 v0.12.0 的包名与签名，可覆盖升级。请核对下载文件和校验值。应用不会代替用户确认安装。
 
 ## 软件商店
 
-Windows 内置 114 款精选，支持优先分类、首页置顶、已安装匹配、手动检查和可选启动更新提醒。摘要完整、架构匹配的 EXE 或 MSI 可选择下载并安装，复核后再确认。Android 内置 115 款第三方精选，联网后每天同步目录和榜单，支持本地个性化推荐、批量下载更新和按版本忽略提醒。作者项目独立展示。两端数据各自保存在本机。
+Windows 内置 112 款第三方精选，提供独立作者栏目、每日联网目录、星标榜、下载榜、新发布榜和本地个性化推荐。更新前可勾选批量下载，或仅忽略指定版本。支持优先分类、首页置顶、已安装匹配、手动检查和可选启动更新提醒。摘要完整、架构匹配的 EXE 或 MSI 可选择下载并安装，复核后再确认。Android 内置 115 款第三方精选，联网后每天同步目录和榜单，支持本地个性化推荐、批量下载更新和按版本忽略提醒。作者项目独立展示。两端数据各自保存在本机。
 
 在线搜索及版本信息依赖 GitHub。公开发布页在 API 限流时可作为部分功能的备用来源。并非所有仓库都会提供相应平台的安装包。第三方图标与预览归各项目权利人所有，[素材清单](docs/store-media.md)记录了来源。
 

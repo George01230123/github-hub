@@ -7,6 +7,10 @@ using Microsoft.EntityFrameworkCore;
 using Xunit;
 using Xunit.Abstractions;
 namespace GitHubHub.Tests;
+[CollectionDefinition("Process recovery", DisableParallelization = true)]
+public sealed class ProcessRecoveryCollection { }
+
+[Collection("Process recovery")]
 public sealed class AcceptanceRecoveryTests(ITestOutputHelper output)
 {
     [Fact]

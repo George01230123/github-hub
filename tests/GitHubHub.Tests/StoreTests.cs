@@ -23,7 +23,7 @@ public sealed class StoreTests
     public void OfflineDiscoveryAndCategoryReset()
     {
         using var vm=Create();
-        Assert.Equal(114,vm.Entries.Select(e=>e.Repo).Distinct().Count());
+        Assert.Equal(112,vm.Entries.Select(e=>e.Repo).Distinct().Count());
         vm.Query="屏幕截图";
         Assert.Equal("ShareX",Assert.Single(vm.Entries).Name);
         vm.Category="阅读";
@@ -31,7 +31,9 @@ public sealed class StoreTests
         Assert.Null(vm.Selected);
         vm.ResetCommand.Execute(null);
         vm.Query="栖读";
-        Assert.Equal("George01230123/QiduReader",vm.Selected!.Repo);
+        Assert.Empty(vm.Entries);
+        vm.RankCommand.Execute("本作者项目");
+        Assert.Contains(vm.Entries,x=>x.Repo=="George01230123/QiduReader");
         Assert.Empty(github.Searches);
         Assert.Empty(github.ReleasePages);
     }
@@ -194,7 +196,7 @@ public sealed class StoreTests
         using var vm=Create();
         await vm.RankCommand.ExecuteAsync("高星榜");
         Assert.Contains("网络",vm.Message);
-        Assert.Equal(114,vm.Entries.Count);
+        Assert.Equal(112,vm.Entries.Count);
     }
     [Fact]
     public async Task RejectsCrossRepositoryAssetsAndPrereleases()

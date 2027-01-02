@@ -61,6 +61,14 @@ public sealed class DownloadViewTests
                         tabs.SelectedIndex=1;other.Measure(new Size(740,480));other.Arrange(new Rect(0,0,740,480));other.UpdateLayout();Assert.True(other.IsMeasureValid);
                     }
                 }
+                var client=new TestGitHubClient();
+                using var store=new StoreViewModel(client,errors,new(client,errors),vm,new GitHubHub.Application.Navigation.NavigationService(),discovery);
+                var shop=new StoreView{DataContext=store};
+                foreach(var size in new[]{new Size(1110,800),new Size(795,620)}){
+                    shop.Measure(size);shop.Arrange(new Rect(size));shop.UpdateLayout();
+                    Assert.True(shop.IsMeasureValid);
+                    Assert.True(shop.ActualWidth<=size.Width+1);
+                }
                 discovery.Dispose(); explorer.Dispose();
                 result.SetResult();
             }

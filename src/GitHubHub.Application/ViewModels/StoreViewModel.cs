@@ -12,6 +12,14 @@ namespace GitHubHub.Application.ViewModels;
 public sealed record StoreEntry(string Name,string Repo,string Category,string Description,string Accent)
 {
     public StoreMedia? Media => StoreMedia.Find(Repo);
+    public long Stars {get;init;}=-1;
+    public long Downloads {get;init;}=-1;
+    public string Published {get;init;}="";
+    public string Pushed {get;init;}="";
+    public string Added {get;init;}="";
+    public string Tag {get;init;}="";
+    public string Metrics=>Stars<0?"":$"★ {Compact(Stars)}    ↓ {Compact(Downloads)}    {Tag}";
+    private static string Compact(long n)=>n>=1000000?$"{n/1000000d:0.#}M":n>=1000?$"{n/1000d:0.#}k":n.ToString();
     public string? InstalledVersion { get; init; }
     public bool SystemManaged { get; init; }
     public string AcquireLabel => InstalledVersion is null ? "获取正式版" : "检查更新";
@@ -154,6 +162,7 @@ public sealed partial class StoreViewModel(IGitHubClient github,IErrorReporter e
         new("栖读","George01230123/QiduReader","阅读","便携小说阅读器与本地书架","#FFD38A"),
         new("GitHub Hub","George01230123/github-hub","开发","开源软件发现、下载和版本管理","#8FE4AB")
     ];
+    private static readonly StoreEntry[] PublicApps=Featured.Where(x=>!Author(x.Repo)).ToArray();
     public string[] Categories {get;}=["全部","效率","阅读","系统工具","影音","开发","游戏"];
     public string[] Formats {get;}=["全部附件","匹配本机","EXE","MSI","便携包","APK","源码包"];
     public string Device => $"Windows  ·  {DeviceProfile.Current.Cpu}";
@@ -162,7 +171,7 @@ public sealed partial class StoreViewModel(IGitHubClient github,IErrorReporter e
     [ObservableProperty] private string category="全部";
     [ObservableProperty] private string format="全部附件";
     [ObservableProperty] private string heading="编辑精选";
-    [ObservableProperty] private IReadOnlyList<StoreEntry> entries=Featured;
+    [ObservableProperty] private IReadOnlyList<StoreEntry> entries=PublicApps;
     [ObservableProperty] private StoreEntry? selected=Featured[0];
     [ObservableProperty] private string version="";
     [ObservableProperty] private string origin="";
@@ -191,7 +200,7 @@ public sealed partial class StoreViewModel(IGitHubClient github,IErrorReporter e
     private int pickIndex;
     private StoreEntry[] Banners(IEnumerable<StoreEntry> entries) =>
         entries.OrderByDescending(e=>pins.Contains(e.Repo)).ThenByDescending(e=>e.Category==preferred)
-            .ThenByDescending(e=>e.Repo=="OpenRA/OpenRA").ToArray();
+            .ThenByDescending(e=>!HasInterests&&e.Repo=="OpenRA/OpenRA").ToArray();
     [RelayCommand] private void ToggleRotation()=>Paused=!Paused;
     [RelayCommand] private void PreviousPick()=>MovePick(-1);
     public void TickBanner()
@@ -220,7 +229,7 @@ public sealed partial class StoreViewModel(IGitHubClient github,IErrorReporter e
         DetailOpen=false;
         Message="";
     }
-    private StoreEntry[] picks=Featured.OrderByDescending(e=>e.Repo=="OpenRA/OpenRA").ToArray();
+    private StoreEntry[] picks=PublicApps.OrderByDescending(e=>e.Repo=="OpenRA/OpenRA").ToArray();
     [RelayCommand]
     private void NextPick()=>MovePick(1);
     private void MovePick(int step)
@@ -263,7 +272,7 @@ public sealed partial class StoreViewModel(IGitHubClient github,IErrorReporter e
     }
     [ObservableProperty] private IReadOnlyList<StorePackage> packages=[];
     [ObservableProperty] private StorePackage? choice;
-    [ObservableProperty] private string listStatus=$"{Featured.Length} 款精选 · 可离线搜索";
+    [ObservableProperty] private string listStatus=$"{PublicApps.Length} 款精选 · 可离线搜索";
     private IReadOnlyList<StorePackage> all=[];
 
     partial void OnQueryChanged(string value) => Filter();
@@ -276,6 +285,7 @@ public sealed partial class StoreViewModel(IGitHubClient github,IErrorReporter e
     }
     partial void OnSelectedChanged(StoreEntry? value)
     {
+        OnPropertyChanged(nameof(IgnoreLabel));OnPropertyChanged(nameof(CanIgnore));
         if(IsBusy && !applyingList)CancelCommand.Execute(null);
         OnPropertyChanged(nameof(PinLabel));
         ClearRelease();
@@ -330,10 +340,10 @@ public sealed partial class StoreViewModel(IGitHubClient github,IErrorReporter e
         Message="";
         Heading=InstalledOnly?"软件管理中心":Category=="全部"?"编辑精选":Category+"专题";
         var words=Query.Split(' ',StringSplitOptions.RemoveEmptyEntries);
-        var results=catalog.Where(x=>(!InstalledOnly||x.InstalledVersion!=null)&&(Category=="全部"||Category==x.Category)&&
+        var results=catalog.Where(x=>(InstalledOnly||!Author(x.Repo))&&(!InstalledOnly||x.InstalledVersion!=null)&&(Category=="全部"||Category==x.Category)&&
             words.All(w=>$"{x.Name} {x.Repo} {x.Description} {x.Category} {x.Media?.Introduction}".Contains(w,StringComparison.OrdinalIgnoreCase))).ToArray();
         if(!InstalledOnly)
-            results=results.OrderByDescending(x=>pins.Contains(x.Repo)).ThenByDescending(x=>x.Category==preferred).ToArray();
+            results=PersonalOrder(results);
         else results=results.OrderByDescending(x=>x.AvailableVersion!=null).ToArray();
         BrowsingCatalog=!InstalledOnly && words.Length==0 && results.Length>0;
         if(BrowsingCatalog)
@@ -344,7 +354,7 @@ public sealed partial class StoreViewModel(IGitHubClient github,IErrorReporter e
             OnPropertyChanged(nameof(Hero));
             OnPropertyChanged(nameof(Topic));
         }
-        if(BrowsingCatalog && Category=="全部" && (pins.Count>0||preferred!="全部"))Heading="为你精选";
+        if(BrowsingCatalog && Category=="全部" && (pins.Count>0||preferred!="全部"||HasInterests))Heading="为你精选";
         Show(results,InstalledOnly?$"匹配 {results.Length} 款 · 按精选名称及本地项目记录识别":results.Length==0?"没有匹配项，可使用顶部搜索查找更多仓库。":$"{results.Length} 款精选 · 可离线搜索");
     }
     private bool applyingList;
@@ -363,6 +373,23 @@ public sealed partial class StoreViewModel(IGitHubClient github,IErrorReporter e
     private async Task RankAsync(string mode,CancellationToken token)
     {
         Reset();
+        if(mode is "本作者项目" or "新上架" or "下载榜" or "新发布" or "我的收藏" || catalog.Any(x=>x.Stars>=0)){
+            BrowsingCatalog=false;Heading=mode;
+            var rows=catalog.Where(x=>!Author(x.Repo));
+            var sorted=mode switch{
+                "本作者项目"=>AuthorProjects(),
+                "我的收藏"=>rows.Where(x=>discovery.Favorites.Any(f=>f.FullName.Equals(x.Repo,StringComparison.OrdinalIgnoreCase))),
+                "新上架"=>rows.Where(x=>DateOnly.TryParse(x.Added,out var date)&&date>=DateOnly.FromDateTime(DateTime.Today.AddDays(-30))).OrderByDescending(x=>x.Added),
+                "下载榜"=>rows.Where(x=>x.Downloads>=0).OrderByDescending(x=>x.Downloads),
+                "新发布"=>rows.Where(x=>x.Published.Length>0).OrderByDescending(x=>x.Published),
+                "近期活跃"=>rows.Where(x=>x.Pushed.Length>0).OrderByDescending(x=>x.Pushed),
+                _=>rows.Where(x=>x.Stars>=0).OrderByDescending(x=>x.Stars)
+            };
+            var list=sorted.Select((x,i)=>x with {Rank=$"{i+1:00}   "}).ToArray();
+            Show(list,mode=="本作者项目"?"George01230123 · 公开项目":mode=="我的收藏"?$"已收藏的精选软件 · {list.Length} 款":
+                list.Length==0?"暂无数据，请同步目录":$"{list.Length} 款 · {FeedStatus}"+(mode=="下载榜"?" · 各平台附件合计":""));
+            return;
+        }
         var req=BeginRequest(token);
         BrowsingCatalog=false;
         Message="正在查询 GitHub…";
@@ -372,7 +399,7 @@ public sealed partial class StoreViewModel(IGitHubClient github,IErrorReporter e
             var page=await github.SearchRepositoriesAsync("topic:windows archived:false is:public",sort,1,20,req.Token);
             if(!IsCurrent(req)||req.Token.IsCancellationRequested)return;
             Heading=mode;
-            var items=page.Items.Where(r=>!r.Archived).Select((r,index)=>new StoreEntry(r.Name,r.FullName,
+            var items=page.Items.Where(r=>!r.Archived&&!Author(r.FullName)).Select((r,index)=>new StoreEntry(r.Name,r.FullName,
                 $"★ {r.Stars:N0}",r.Description??r.FullName,"#99CBFF"){Rank=$"{index+1:00}   "}).ToArray();
             Message="";
             if(items.Length>0)lastRanks[mode]=(DateTimeOffset.Now,items);

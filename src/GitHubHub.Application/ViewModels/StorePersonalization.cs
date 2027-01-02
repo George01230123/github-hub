@@ -9,7 +9,7 @@ namespace GitHubHub.Application.ViewModels;
 
 public sealed partial class StoreViewModel
 {
-    private sealed record Settings(string Category,string[] Pins,bool AutoCheck);
+    private sealed record Settings(string Category,string[] Pins,bool AutoCheck,bool? Personal=null,Dictionary<string,string>? Ignored=null);
     private string preferred="全部";
     private readonly HashSet<string> pins=new(StringComparer.OrdinalIgnoreCase);
     private readonly Dictionary<string,string> latest=new(StringComparer.OrdinalIgnoreCase);
@@ -31,6 +31,8 @@ public sealed partial class StoreViewModel
             preferred=Categories.Contains(data.Category)?data.Category:"全部";
             pins.UnionWith(Featured.Where(x=>data.Pins.Contains(x.Repo)).Select(x=>x.Repo));
             AutoCheck=data.AutoCheck;
+            Personal=data.Personal??true;
+            if(data.Ignored!=null)foreach(var pair in data.Ignored)ignored[pair.Key]=pair.Value;
             OnPropertyChanged(nameof(Preference));
             Filter();
         }
@@ -44,7 +46,7 @@ public sealed partial class StoreViewModel
         try
         {
             Directory.CreateDirectory(Path.GetDirectoryName(path)!);
-            File.WriteAllText(path+".tmp",JsonSerializer.Serialize(new Settings(preferred,pins.ToArray(),AutoCheck)));
+            File.WriteAllText(path+".tmp",JsonSerializer.Serialize(new Settings(preferred,pins.ToArray(),AutoCheck,Personal,ignored)));
             File.Move(path+".tmp",path,true);
         }
         catch(Exception ex) when(ex is IOException or UnauthorizedAccessException)
@@ -77,7 +79,7 @@ public sealed partial class StoreViewModel
     }
     private StoreEntry ApplyVersion(StoreEntry item) =>
         item.InstalledVersion is {} version && latest.TryGetValue(item.Repo,out var tag) &&
-        ReleaseVersionComparer.Compare(tag,version)==ReleaseVersionOrder.Newer ?
+        ReleaseVersionComparer.Compare(tag,version)==ReleaseVersionOrder.Newer && ignored.GetValueOrDefault(item.Repo)!=tag ?
             item with {AvailableVersion=tag} : item with {AvailableVersion=null};
     private void RefreshNotice()
     {
@@ -89,8 +91,9 @@ public sealed partial class StoreViewModel
             var known = await installed!.ReadAsync(token);
             var projects = library is null ? [] : await library.ListAsync(new ProjectFilter(),token);
             token.ThrowIfCancellationRequested();
-            return Featured.Select(e=>
+            return catalog.Select(source=>
             {
+                var e=source with {InstalledVersion=null,AvailableVersion=null,SystemManaged=false};
                 var project=projects.FirstOrDefault(x=>x.Exists &&
                     x.Project.Kind is LocalProjectKind.Installed or LocalProjectKind.Portable &&
                     e.Repo.Equals(x.Project.RepositoryFullName,StringComparison.OrdinalIgnoreCase));
@@ -107,6 +110,7 @@ public sealed partial class StoreViewModel
         try
         {
             var items=(await ScanAsync(token)).Where(x=>x.InstalledVersion is not (null or "未知" or "多版本")).ToArray();
+            releases.Clear();
             var checkedCount=0;
             var limited=false;
             foreach(var item in items)
@@ -124,6 +128,7 @@ public sealed partial class StoreViewModel
                     if(limited && web!=null)release=await web.ReadAsync(item.Repo,token);
                     if(release is null || release.IsDraft || release.IsPrerelease)continue;
                     latest[item.Repo]=release.TagName;
+                    releases[item.Repo]=release;
                     checkedCount++;
                 }
                 catch(Exception ex) when(ex is GitHubApiException or HttpRequestException or IOException or InvalidDataException){ }

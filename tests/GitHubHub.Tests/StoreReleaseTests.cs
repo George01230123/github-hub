@@ -99,6 +99,73 @@ public sealed class StoreReleaseTests
         vm.ResetCommand.Execute(null);
         Assert.Equal(chosen,vm.Hero);
     }
+    [Fact]
+    public async Task IgnoreIsVersionSpecificAndBatchOnlyUsesVerifiedChoice()
+    {
+        using var vm=Create();
+        var name=$"tool-win-{GitHubHub.Core.Distribution.DeviceProfile.Current.Cpu}.msi";
+        void SetVersion(string tag,bool duplicate=false){
+            var asset=new ReleaseAssetInfo(1,name,1024,$"https://github.com/{Repo}/releases/download/{tag}/{name}",1,"sha256:"+Hash);
+            github.Releases=(_,_)=>Task.FromResult(new ReleasePage([CatalogFixtures.Release() with {TagName=tag,Assets=duplicate?[asset,asset with{Id=2}]:[asset]}],1,false));
+        }
+        SetVersion("v2.0");
+        await vm.CheckUpdatesCommand.ExecuteAsync(null);
+        await vm.InstalledCommand.ExecuteAsync(null);
+        Assert.Single(vm.BatchChoices());
+        vm.ToggleIgnoreCommand.Execute(null);
+        Assert.Empty(vm.BatchChoices());
+        Assert.Null(vm.Selected!.AvailableVersion);
+        Assert.Equal("恢复提醒",vm.IgnoreLabel);
+        vm.ToggleIgnoreCommand.Execute(null);
+        Assert.Single(vm.BatchChoices());
+        vm.ToggleIgnoreCommand.Execute(null);
+        SetVersion("v3.0",true);
+        await vm.CheckUpdatesCommand.ExecuteAsync(null);
+        Assert.Equal("v3.0",vm.Selected!.AvailableVersion);
+        Assert.Empty(vm.BatchChoices());
+    }
+    [Fact]
+    public async Task CachedDailyCatalogOrdersByDownloadsAndExcludesAuthor()
+    {
+        var paths=new TestDownloadPaths();
+        Directory.CreateDirectory(paths.DataDirectory);
+        try{
+            var errors=new RecordingErrors();
+            using var vm=new StoreViewModel(github,errors,new(github,errors),
+                new(new TestDownloadQueue(),new StubDownloadStorage(),new InlineDispatcher(),errors),
+                navigation,new(github,errors),paths:paths);
+            var rows=vm.Entries.ToDictionary(x=>x.Repo,x=>new {app=new[]{x.Name,x.Repo,x.Category,x.Description,x.Accent},
+                stars=12,downloads=x.Name=="LocalSend"?9999:10,added="",tag="v1",published="",pushed=""});
+            await File.WriteAllTextAsync(Path.Combine(paths.DataDirectory,"windows-catalog.json"),
+                System.Text.Json.JsonSerializer.Serialize(new{schema=1,date="2026-01-01",rows}));
+            await vm.DailyAsync();
+            await vm.RankCommand.ExecuteAsync("下载榜");
+            Assert.Equal("LocalSend",vm.Entries.First().Name);
+            Assert.Equal(112,vm.Entries.Count);
+            Assert.DoesNotContain(vm.Entries,x=>x.Owner=="George01230123");
+            await vm.RankCommand.ExecuteAsync("本作者项目");
+            Assert.Equal(8,vm.Entries.Count);
+            Assert.All(vm.Entries,x=>Assert.Equal("George01230123",x.Owner));
+        }finally{Directory.Delete(paths.DataDirectory,true);}
+    }
+    [Fact, Trait("Category","Live")]
+    public async Task LiveWindowsDailyCatalog()
+    {
+        var paths=new TestDownloadPaths();
+        try{
+            var errors=new RecordingErrors();
+            using var vm=new StoreViewModel(github,errors,new(github,errors),
+                new(new TestDownloadQueue(),new StubDownloadStorage(),new InlineDispatcher(),errors),
+                navigation,new(github,errors),paths:paths);
+            await vm.DailyAsync();
+            Assert.True(File.Exists(Path.Combine(paths.DataDirectory,"windows-catalog.json")),vm.FeedStatus);
+            Assert.True(vm.Entries.Count>=112);
+            await vm.RankCommand.ExecuteAsync("下载榜");
+            Assert.True(vm.Entries.Count>=85);
+            Assert.True(vm.Entries.First().Downloads>0);
+            Assert.DoesNotContain(vm.Entries,x=>x.Owner=="George01230123");
+        }finally{if(Directory.Exists(paths.DataDirectory))Directory.Delete(paths.DataDirectory,true);}
+    }
     private StoreViewModel Create(IPublicReleaseReader? web=null)
     {
         var errors=new RecordingErrors();
@@ -184,7 +251,7 @@ public sealed class StoreReleaseTests
         Assert.False(vm.NewerRelease);
         Assert.False(vm.Selected.SystemManaged);
         vm.ResetCommand.Execute(null);
-        Assert.Equal(114,vm.Entries.Count);
+        Assert.Equal(112,vm.Entries.Count);
     }
     [Fact]
     public void FeaturedMediaAndSwitchAreBoundToSelectedEntry()
