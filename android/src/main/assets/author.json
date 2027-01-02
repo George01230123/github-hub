@@ -1,0 +1,50 @@
+[
+  {
+    "name": "github-hub",
+    "title": "GitHub Hub",
+    "description": "浏览开源项目，查找安装包，管理应用更新",
+    "platform": "Windows / Android"
+  },
+  {
+    "name": "QiduReader-Android",
+    "title": "栖读 · Android",
+    "description": "阅读 TXT 和 EPUB 书籍，提供 Full 与 Lite 两种版本",
+    "platform": "Android"
+  },
+  {
+    "name": "novel-downloader",
+    "title": "小说下载器",
+    "description": "搜索小说并保存为 TXT，可连同书架一起迁移",
+    "platform": "Windows"
+  },
+  {
+    "name": "QiduReader",
+    "title": "栖读 · Windows",
+    "description": "便携式小说阅读器，支持在不同电脑上接续阅读",
+    "platform": "Windows"
+  },
+  {
+    "name": "JMComic-Portable",
+    "title": "JMComic Portable",
+    "description": "便携式漫画下载和离线阅读工具",
+    "platform": "Windows"
+  },
+  {
+    "name": "NetDoctor",
+    "title": "NetDoctor",
+    "description": "诊断网络问题，管理 Windows 系统优化选项",
+    "platform": "Windows"
+  },
+  {
+    "name": "CursorStudio",
+    "title": "CursorStudio",
+    "description": "用自己的图片制作并应用 Windows 鼠标指针",
+    "platform": "Windows"
+  },
+  {
+    "name": "my-first-project",
+    "title": "my-first-project",
+    "description": "作者的首个公开仓库",
+    "platform": "源码"
+  }
+]

@@ -35,21 +35,75 @@ public final class StoreSmoke extends Instrumentation {
             runOnMainSync(()->{
                 try{
                     a.home(0);
-                    require(a.body,"软件商店");
+                    require(a.body,"全部");
+                    if(find(a.body,"栖读")!=null)throw new AssertionError("author leaked");
+                    require(a.body,"本作者项目").performClick();require(a.body,"栖读 · Android");require(a.body,"CursorStudio");
                     require(a.body,"阅读").performClick();
                     require(a.body,"Markor");
                     require(a.body,"全部").performClick();
-                    if(!a.localVersion(a.getPackageName()).endsWith("0.13.5")) throw new AssertionError("version");
+                    if(!a.localVersion(a.getPackageName()).endsWith("0.13.6")) throw new AssertionError("version");
                     a.query="文件互传";a.discover();require(a.body,"LocalSend");
                     a.query="";
-                    require(a.nav,"收藏").performClick();require(a.body,"收藏与更新");
+                    require(a.body,"游戏").performClick();require(a.body,"Pixel Wheels");
+                    require(a.body,"音频").performClick();require(a.body,"Auxio");
+                    require(a.nav,"排行榜").performClick();require(a.body,"星标最多");
+                    require(a.body,"下载最多").performClick();require(a.body,"NewPipe");
+                    require(a.body,"最近发布").performClick();require(a.body,"地图").performClick();
+                    require(a.body,"Organic Maps");
+                    require(a.nav,"应用库").performClick();require(a.body,"检查更新");
+                    require(a.body,"GitHub Hub");require(a.body,"可更新").performClick();
+                    require(a.body,"收藏").performClick();require(a.body,"订阅").performClick();
+                    require(a.body,"已忽略").performClick();require(a.body,"已安装").performClick();
                     require(a.nav,"下载").performClick();require(a.body,"下载管理");
-                    require(a.nav,"设置").performClick();require(a.body,"GitHub Hub   /   0.13.5");
-                    require(a.nav,"发现").performClick();require(a.body,"软件商店");
-                    result.putString("store","PASS category / local search / installed version / library / downloads / settings / home");
+                    require(a.nav,"设置").performClick();require(a.body,"GitHub Hub   /   0.13.6");
+                    require(a.nav,"发现").performClick();require(a.body,"全部");
+                    SharedPreferences original=a.p;
+                    SharedPreferences test=a.getSharedPreferences("catalog-test",Context.MODE_PRIVATE);
+                    try{
+                        a.p=test;
+                        test.edit().clear().putBoolean("star:gsantner/markor",true).apply();
+                        a.home(0);require(a.body,"阅读推荐");
+                        test.edit().putString("hash101","test").putString("job101","{\"repo\":\"TeamNewPipe/NewPipe\"}").apply();
+                        a.home(0);require(a.body,"影音推荐");
+                        test.edit().putBoolean("personal",false).apply();
+                        a.home(0);require(a.body,"今日推荐");
+                        result.putString("recommend","PASS favorite, completed download, opt out");
+                    }finally{a.p=original;test.edit().clear().apply();a.home(0);}
+                    if(a.syncStamp>0){
+                        result.putInt("onlineCatalog",a.directory.size());
+                        for(String[] entry:a.directory)if(PhoneCatalog.byAuthor(entry[1]))throw new AssertionError("author in online list");
+                        result.putInt("recent",a.filtered("新上架","","").size());
+                    }
+                    result.putString("store","PASS ranking / filters / library tabs / category / local search / installed version / library / downloads / settings / home");
                 }catch(Throwable e){error.set(e);}
             });
             if(error.get()!=null)throw error.get();
+            SharedPreferences fixture=getTargetContext().getSharedPreferences("queue-test",Context.MODE_PRIVATE);
+            if(!fixture.edit().clear().putString("ignore:third","v1").commit())throw new AssertionError("fixture storage");
+            try{
+                java.util.List<org.json.JSONObject> jobs=new java.util.ArrayList<>();
+                for(String name:new String[]{"first","second","first","third"})
+                    jobs.add(new org.json.JSONObject().put("repo",name).put("tag","v1").put("url","https://example.invalid/"+name));
+                if(MainActivity.saveBatch(fixture,jobs,true)!=2||fixture.getInt("seq",0)!=102||
+                    !fixture.getBoolean("wifi102",false)||MainActivity.saveBatch(fixture,jobs,true)!=0)
+                    throw new AssertionError("batch duplicate or ignored");
+                fixture.edit().remove("ignore:third").commit();
+                if(MainActivity.saveBatch(fixture,jobs,false)!=1||fixture.getBoolean("wifi103",true))
+                    throw new AssertionError("restore update");
+                result.putString("batch","PASS two queued, duplicate and ignored skipped, restored in isolated preferences");
+            }finally{fixture.edit().clear().commit();}
+            int decoded=0;
+            for(String[] app:PhoneCatalog.select("全部","","")){
+                android.graphics.Bitmap image=a.readPicture(app[4]+".shot",240);
+                if(image==null)throw new AssertionError(app[0]+" screenshot");
+                image.recycle();decoded++;
+                if(a.iconFor(app[1])==R.drawable.hub&&!app[4].equals(a.getPackageName())){
+                    android.graphics.Bitmap icon=a.readPicture(app[4]+".icon",128);
+                    if(icon==null)throw new AssertionError(app[0]+" icon");
+                    icon.recycle();
+                }
+            }
+            result.putInt("screenshots",decoded);
             result.putString("cpu",a.cpu());
             try {
                 String tag=GitHub.latestTag("George01230123/github-hub");

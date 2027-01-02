@@ -32,8 +32,8 @@ android {
         testInstrumentationRunner 'io.github.george01230123.githubhub.StoreSmoke'
         minSdk 26
         targetSdk 35
-        versionCode = (project.findProperty('hubCode') ?: '1350').toInteger()
-        versionName = project.findProperty('hubVersion') ?: '0.13.5'
+        versionCode = (project.findProperty('hubCode') ?: '1360').toInteger()
+        versionName = project.findProperty('hubVersion') ?: '0.13.6'
     }
     sourceSets.main.java.srcDir generated
     compileOptions {

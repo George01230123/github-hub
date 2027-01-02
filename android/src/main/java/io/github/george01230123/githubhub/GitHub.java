@@ -17,7 +17,7 @@ final class GitHub {
         long waitUntil=limits.get(bucket);
         if (System.currentTimeMillis()<waitUntil) throw new IOException("GitHub 限流，请在 "+new Date(waitUntil)+" 后重试");
         Request req = new Request.Builder().url("https://api.github.com/"+path)
-            .header("User-Agent","GitHubHub-Android/0.13.5").header("Accept","application/vnd.github+json").build();
+            .header("User-Agent","GitHubHub-Android/0.13.6").header("Accept","application/vnd.github+json").build();
         try(Response r=client.newCall(req).execute()){
             if (r.code()==429 || r.code()==403 && ("0".equals(r.header("X-RateLimit-Remaining")) || r.header("Retry-After")!=null)) {
                 long time=System.currentTimeMillis()+60000;
@@ -50,7 +50,7 @@ final class GitHub {
         Request.Builder request=new Request.Builder()
             .url("https://api.github.com/repos/"+repo+"/releases/assets/"+id)
             .header("Accept","application/octet-stream").header("Accept-Encoding","identity")
-            .header("User-Agent","GitHubHub-Android/0.13.5");
+            .header("User-Agent","GitHubHub-Android/0.13.6");
         if(offset>0)request.header("Range","bytes="+offset+"-").header("If-Range",etag);
         if(System.currentTimeMillis()>=limits.get(0)){
             Response r;
@@ -73,7 +73,7 @@ final class GitHub {
         HttpUrl u=HttpUrl.parse(url);
         for(int i=0;i<8;i++){
             if(!safe(u)) throw new IOException("已拦截非 GitHub 下载地址");
-            Request.Builder b=new Request.Builder().url(u).header("Accept-Encoding","identity").header("User-Agent","GitHubHub-Android/0.13.5");
+            Request.Builder b=new Request.Builder().url(u).header("Accept-Encoding","identity").header("User-Agent","GitHubHub-Android/0.13.6");
             if(offset>0) b.header("Range","bytes="+offset+"-").header("If-Range",etag);
             Response r=client.newCall(b.build()).execute();
             if(!r.isRedirect()) return r;

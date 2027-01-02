@@ -1,0 +1,1449 @@
+{
+  "org.localsend.localsend_app": {
+    "source": "https://github.com/localsend/localsend",
+    "package": "org.localsend.localsend_app",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/org.localsend.localsend_app/en-US/phoneScreenshots/5.jpg",
+      "sha256": "19b7b974502c5867736c39715196b8574c71076d59028626714aa6969461efda"
+    }
+  },
+  "-": {
+    "image": "https://raw.githubusercontent.com/George01230123/QiduReader-Android/main/docs/home-settings.png",
+    "sha256": "16688a6ba97f2110e29f8a64ca6bfaf7224aa7b1330aa12da87392f6eb3bf3a1"
+  },
+  "io.github.george01230123.githubhub": {
+    "image": "GitHub Hub Android 0.13.6-preview, Huawei device capture",
+    "sha256": "1cbfc3a7aa72bf3704a88a820bb753d7a95aca5d52b3ae99eb1523a98c23ba12"
+  },
+  "org.schabi.newpipe": {
+    "source": "https://github.com/TeamNewPipe/NewPipe",
+    "package": "org.schabi.newpipe",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/org.schabi.newpipe/en-US/phoneScreenshots/shot_09.png",
+      "sha256": "a9d4fed0a946cc29183e918bc5fa1b940ad61e12cdb003179de8cd28a7a408ea"
+    }
+  },
+  "org.fossify.gallery": {
+    "source": "https://github.com/FossifyOrg/Gallery",
+    "package": "org.fossify.gallery",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/org.fossify.gallery/en-US/phoneScreenshots/5_en-US.png",
+      "sha256": "adeb971096812fb0bbf74b1c92af40f7d9ac2ae7e1e5f6acc962a2c4408557ae"
+    }
+  },
+  "ws.xsoh.etar": {
+    "source": "https://github.com/Etar-Group/Etar-Calendar",
+    "package": "ws.xsoh.etar",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/ws.xsoh.etar/en-US/phoneScreenshots/t2.png",
+      "sha256": "4d58d9c236b7758065381db0e32d9b11f532c946b4387abb42518dd90f7c3fd1"
+    }
+  },
+  "de.danoeh.antennapod": {
+    "source": "https://github.com/AntennaPod/AntennaPod",
+    "package": "de.danoeh.antennapod",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/de.danoeh.antennapod/en-US/phoneScreenshots/03.png",
+      "sha256": "561121c70ff55729be2c8dbde12b010958839e149ad2d8848666233b990e33c0"
+    }
+  },
+  "net.gsantner.markor": {
+    "source": "https://github.com/gsantner/markor",
+    "package": "net.gsantner.markor",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/net.gsantner.markor/en-US/phoneScreenshots/06.jpg",
+      "sha256": "54c0850896d26d7dd0368370df8998ae18d1e93e8bf89655cb25098ce8916e17"
+    }
+  },
+  "org.fossify.filemanager": {
+    "source": "https://github.com/FossifyOrg/File-Manager",
+    "package": "org.fossify.filemanager",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/org.fossify.filemanager/en-US/phoneScreenshots/5_en-US.png",
+      "sha256": "2f3965ebd9e4f6d0904416e543e58591ae52c47cc392bf87106f3f419721a36c"
+    }
+  },
+  "org.fossify.calendar": {
+    "source": "https://github.com/FossifyOrg/Calendar",
+    "package": "org.fossify.calendar",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/org.fossify.calendar/en-US/phoneScreenshots/8_en-US.png",
+      "sha256": "a94fffece2eddde0d84a83d80db6c66fc20e04d1466fec3fbac1450d5a6020f6"
+    }
+  },
+  "com.foobnix.pdf.reader": {
+    "source": "https://github.com/foobnix/LibreraReader",
+    "package": "com.foobnix.pro.pdf.reader",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.foobnix.pro.pdf.reader/en-US/phoneScreenshots/3.png",
+      "sha256": "dfdf7423915c08d4720b4c14d7dccc58a1e4447e225d22132cb5537abd223aec"
+    }
+  },
+  "com.nononsenseapps.feeder": {
+    "source": "https://github.com/spacecowboy/Feeder",
+    "package": "com.nononsenseapps.feeder",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.nononsenseapps.feeder/en-US/phoneScreenshots/settings_night.png",
+      "sha256": "77ed74050b9563d231c0592f6c3f887ee5d3ee074ea62ba58e863d30fcb8556e"
+    }
+  },
+  "app.organicmaps": {
+    "source": "https://github.com/organicmaps/organicmaps",
+    "package": "app.organicmaps",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/app.organicmaps/en-US/phoneScreenshots/2.jpg",
+      "sha256": "70f07cf8bf29b832833a662ddce00685fe51c954dd1a53c4fbfd14fb92be1e97"
+    }
+  },
+  "com.termux": {
+    "source": "https://github.com/termux/termux-app",
+    "package": "com.termux",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.termux/en-US/phoneScreenshots/3.jpg",
+      "sha256": "6a9e162c5e5dfcac86b0724ab63bf620c040768a91b1869c82d0a888d0fea969"
+    }
+  },
+  "org.tasks": {
+    "source": "https://github.com/tasks/tasks",
+    "package": "org.tasks",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/org.tasks/en-US/phoneScreenshots/5_en-US.jpg",
+      "sha256": "f64df15a063db86a4a931e6a9266ae61f0089fc1e31cbc636bc23a3471a02413"
+    }
+  },
+  "org.oxycblt.auxio": {
+    "source": "https://github.com/OxygenCobalt/Auxio",
+    "package": "org.oxycblt.auxio",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/org.oxycblt.auxio/en-US/phoneScreenshots/shot5.png",
+      "sha256": "42b6ff40c379d240e0e52b60d2ab773f9d755544e19765e9e5242279bd2aebd9"
+    }
+  },
+  "app.devswitch": {
+    "source": "https://github.com/retransmit/DevSwitch",
+    "package": "app.devswitch",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/app.devswitch/zh-CN/phoneScreenshots/3.png",
+      "sha256": "a3df38d3eccb55aadf61d448224df2410db82139afef4c624559b4eb8355ce81"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/app.devswitch/en-US/icon_KB8ln6briq5Se3pufzDCr5B0jUzlT6yzgRJcxUyTV6w=.png",
+      "sha256": "281f259fa6eb8aae527b7a6e7f30c2af90748d4ce54facb381125cc54c9357ac"
+    }
+  },
+  "app.getknit.knit": {
+    "source": "https://github.com/getknit/knit",
+    "package": "app.getknit.knit",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/app.getknit.knit/en-US/phoneScreenshots/08_onboarding.png",
+      "sha256": "bbead6844e49f89ca462f504ba2e6da0694dd829afe96d072783befcd64a42cb"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/app.getknit.knit/en-US/icon_t_B9n381Lf_onFDGjVeL_YqX-pv3LgPALfDSTCswCIc=.png",
+      "sha256": "b7f07d9f7f352dffe89c50c68d578bfd8a97fa9bf72e03c02df0d24c2b300887"
+    }
+  },
+  "app.local1st.files": {
+    "source": "https://github.com/Local1stDotApp/XFiles",
+    "package": "app.local1st.files",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/app.local1st.files/en-US/phoneScreenshots/7-settings.png",
+      "sha256": "c3b8561cdca78952104f1c4f43c9e02c468a3b7720f69c66467a5d5fe53f6db1"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/app.local1st.files/en-US/icon_mPRTpq-LC2qkfQ4sLcWEz9bEypqwzmcVk1EvPl2ga5M=.png",
+      "sha256": "98f453a6af8b0b6aa47d0e2c2dc584cfd6c4ca9ab0ce671593512f3e5da06b93"
+    }
+  },
+  "app.marmalade.stt": {
+    "source": "https://github.com/maxwhipw/marmalade-stt-android",
+    "package": "app.marmalade.stt",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/app.marmalade.stt/en-US/phoneScreenshots/08-dictate-light-stopped.png",
+      "sha256": "55bd803dcb43ab17f9df7b8bb1b70f6c447a97e0249ee4dc1e62c7c2ccfc6f1a"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/app.marmalade.stt/en-US/icon_Ao33FeaRoYWK_s0PTFvcRKYQr84FsZ4zGoA-P1PU3q4=.png",
+      "sha256": "028df715e691a1858afecd0f4c5bdc44a610afce05b19e331a803e3f53d4deae"
+    }
+  },
+  "app.marmalade.tts": {
+    "source": "https://github.com/maxwhipw/marmalade-tts-android",
+    "package": "app.marmalade.tts",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/app.marmalade.tts/en-US/phoneScreenshots/01-speak-light.png",
+      "sha256": "c9b77397cb869eecc8c7896a2aad85d6b0bef833039bf1ab1cee6c4b1fdc637b"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/app.marmalade.tts/en-US/icon_UOJJCoUQ8GUuIlhHphJWa-kM193Ctm15zeqaKedjOn0=.png",
+      "sha256": "50e2490a8510f0652e225847a612566be90cd7ddc2b66d79cdea9a29e7633a7d"
+    }
+  },
+  "app.olauncher": {
+    "source": "https://github.com/tanujnotes/Olauncher",
+    "package": "app.olauncher",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/app.olauncher/en-US/phoneScreenshots/07.jpg",
+      "sha256": "2c591b6f63653aec8ec1089b4b105706a28868a8889e74668ca75633db77e1dd"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/app.olauncher/en-US/icon_dC7NX4YV3a8I-l_I9f4YUmeWYIdKAcVcU_0G4LaZnHw=.png",
+      "sha256": "742ecd5f8615ddaf08fa5fc8f5fe1852679660874a01c55c53fd06e0b6999c7c"
+    }
+  },
+  "app.omnitext": {
+    "source": "https://github.com/hikashop-nicolas/omnitext",
+    "package": "app.omnitext",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/app.omnitext/zh-CN/phoneScreenshots/5.jpg",
+      "sha256": "922a9b7184af2da683327b0f0283c5040eb39c38b8ff6937128bc3f861d3fc2d"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/app.omnitext/en-US/icon_8EnKtpAuhNn7EIAPHM0JDbJxQzgOox8YI-0uz04ZNaY=.png",
+      "sha256": "f049cab6902e84d9fb10800f1ccd090db27143380ea31f1823ed2ecf4e1935a6"
+    }
+  },
+  "app.pachli": {
+    "source": "https://github.com/pachli/pachli-android",
+    "package": "app.pachli",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/app.pachli/en-US/phoneScreenshots/08.png",
+      "sha256": "3774976fe17971419c902082660ad5715902a97600f5c0b749934b0b7cf94a71"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/app.pachli/en-US/icon_Q-z-zXEaYDS9Ti727f_7KC377-TakKGUjCktzTaNY1w=.png",
+      "sha256": "43ecfecd711a6034bd4e2ef6edfffb282dfbefe4da90a1948c292dcd368d635c"
+    }
+  },
+  "app.plugbrain.android": {
+    "source": "https://github.com/msbelaid/PlugBrain",
+    "package": "app.plugbrain.android",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/app.plugbrain.android/zh-CN/phoneScreenshots/4.png",
+      "sha256": "2e9a7c2339451f314e582798fdc0f60cb60d2ca556af7a33fe6e093e8f7cc55d"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/app.plugbrain.android/en-US/icon_OtJjIbv0lt-D3uQgw1j6GchouQcVzxge3LcLgx6Hsxc=.png",
+      "sha256": "3ad26321bbf496df83dee420c358fa19c868b90715cf181edcb70b831e87b317"
+    }
+  },
+  "app.simple.peri": {
+    "source": "https://github.com/Hamza417/Peristyle",
+    "package": "app.simple.peri",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/app.simple.peri/en-US/phoneScreenshots/06.png",
+      "sha256": "41a8c708dfe6d81620684eb329df72cc481430fd6e6b29c3b3d27be077d8ac11"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/app.simple.peri/en-US/icon_dBVQSr87qfpnluu9wV3URGIUR8X6axAa4gHZyGBZ0Ro=.png",
+      "sha256": "7415504abf3ba9fa6796ebbdc15dd444621447c5fa6b101ae201d9c86059d11a"
+    }
+  },
+  "app.tally.expenses": {
+    "source": "https://github.com/IamAndelib/Tally-android",
+    "package": "app.tally.expenses",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/app.tally.expenses/en-US/phoneScreenshots/6-loan.png",
+      "sha256": "6fa68b461c5e24d469ad3a94837995c15409e7de680a0163ac9dd1dbedf52c9f"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/app.tally.expenses/en-US/icon_IVOYiaqBxMO2PVfpC8Bh8jytpZxRb_38G33CPwM6P74=.png",
+      "sha256": "21539889aa81c4c3b63d57e90bc061f23cada59c516ffdfc1b7dc23f033a3fbe"
+    }
+  },
+  "app.wispar.wispar": {
+    "source": "https://github.com/Scriptbash/Wispar",
+    "package": "app.wispar.wispar",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/app.wispar.wispar/en-US/phoneScreenshots/8_en-US.png",
+      "sha256": "060f1dc9a629cc36b53cbc68ea8ba565cb2ca205c786f4e16501c776b95b65c7"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/app.wispar.wispar/en-US/icon_oQWfA9OnfhWJ8uaPhZSBSG_VgOK57pZ2FDFnKT3FwfM=.png",
+      "sha256": "a1059f03d3a77e1589f2e68f859481486fd580e2b9ee9676143167293dc5c1f3"
+    }
+  },
+  "at.tomtasche.reader": {
+    "source": "https://github.com/opendocument-app/OpenDocument.droid",
+    "package": "at.tomtasche.reader",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/at.tomtasche.reader/en-US/phoneScreenshots/4_en-US.png",
+      "sha256": "8ab5542eb16bce4733c5899c4e5ae918c338cc9319ef8cba8496694b4138a118"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/at.tomtasche.reader/en-US/icon_S5F19CD05mM4VFeJHOGTLJd29z89xHdC5EDIZdJSANE=.png",
+      "sha256": "4b9175f420f4e663385457891ce1932c9776f73f3dc47742e440c865d25200d1"
+    }
+  },
+  "biz.binarysolutions.healthybatterycharging": {
+    "source": "https://github.com/vbresan/HealthyBatteryCharging",
+    "package": "biz.binarysolutions.healthybatterycharging",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/biz.binarysolutions.healthybatterycharging/zh-CN/phoneScreenshots/3.png",
+      "sha256": "14ff47706ffef202e66c40c47d62831927a7874f96febfa75256a4d5448260af"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/biz.binarysolutions.healthybatterycharging/en-US/icon_EKd78MivYTQAMekJ6pOF_mdbtRVJ2Vrd0ctUs6k-zfY=.png",
+      "sha256": "10a77bf0c8af61340031e909ea9385fe675bb51549d95addd1cb54b3a93ecdf6"
+    }
+  },
+  "ca.voiditswarranty.roadtripradar": {
+    "source": "https://github.com/digiexchris/RoadTripRadar",
+    "package": "ca.voiditswarranty.roadtripradar",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/ca.voiditswarranty.roadtripradar/en-US/phoneScreenshots/RoadTripRadar.png",
+      "sha256": "dfba4289dab9a4742dc88dff617261a1d893057b38e9027c28b2ef6e429db9ba"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/ca.voiditswarranty.roadtripradar/en-US/icon_Nrw8KECNxqqJ-Z-AG8uUI9uPsonzgM2_IdgKxrB4r2A=.png",
+      "sha256": "36bc3c28408dc6aa89f99f801bcb9423db8fb289f380cdbf21d80ac6b078af60"
+    }
+  },
+  "cc.skysparkle.fogwave": {
+    "source": "https://github.com/kalarina-bit/Fogwave",
+    "package": "cc.skysparkle.fogwave",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/cc.skysparkle.fogwave/en-US/phoneScreenshots/5.png",
+      "sha256": "ab8f7d2b533e24a87ffa62213dae79e7807769bdda2f16c49c274292c2aa0fa6"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/cc.skysparkle.fogwave/en-US/icon_aRc6RExMuIJCqIhT2o1cwUgaUGBCtyKR8IEGAD93Nnc=.png",
+      "sha256": "69173a444c4cb88242a88853da8d5cc1481a506042b72291f08106003f773677"
+    }
+  },
+  "cc.skysparkle.matewave": {
+    "source": "https://github.com/kalarina-bit/Matewave",
+    "package": "cc.skysparkle.matewave",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/cc.skysparkle.matewave/en-US/phoneScreenshots/5.png",
+      "sha256": "12524f65dd8ef4df714c8ab594771de77530aff8800f11656931b13837cc0575"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/cc.skysparkle.matewave/en-US/icon_t0Jlcc7njZ5WKOFDIy-C6Z5ixV9NZ71Q0EwuY3hgdtk=.png",
+      "sha256": "b7426571cee78d9e5628e143232f82e99e62c55f4d67bd50d04c2e63786076d9"
+    }
+  },
+  "chromahub.rhythm.app": {
+    "source": "https://github.com/cromaguy/Rhythm",
+    "package": "chromahub.rhythm.app",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/chromahub.rhythm.app/en-US/phoneScreenshots/Screenshot_3.png",
+      "sha256": "13609359e1ad162822cc027d3db68fa44ed132763afcd00cd38c5d39126a8150"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/chromahub.rhythm.app/en-US/icon_HopHKQGn7kjBHvf9xc9qdp3u6UrDq6leZ08fwHkpKWc=.png",
+      "sha256": "1e8a472901a7ee48c11ef7fdc5cf6a769deee94ac3aba95e674f1fc079292967"
+    }
+  },
+  "cn.ac.lz233.tarnhelm": {
+    "source": "https://github.com/lz233/Tarnhelm",
+    "package": "cn.ac.lz233.tarnhelm",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/cn.ac.lz233.tarnhelm/en-US/phoneScreenshots/1.png",
+      "sha256": "16dca1f3d64df485787b780bbf86bd3065e03766692b84e9ec9ca91c44a8d13c"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/cn.ac.lz233.tarnhelm/en-US/icon_dEuuwnUWhHGf_5It--IV0cotycwOzfUvhSVGi9FQAdw=.png",
+      "sha256": "744baec2751684719fff922dfbe215d1ca2dc9cc0ecdf52f8525468bd15001dc"
+    }
+  },
+  "cn.super12138.todo": {
+    "source": "https://github.com/Super12138/VerveDo",
+    "package": "cn.super12138.todo",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/cn.super12138.todo/zh-CN/phoneScreenshots/05.png",
+      "sha256": "e61a2a5a247f8ddebbb8d7689e903dcd32795dc8124cf23a31329d08b9eb8a24"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/cn.super12138.todo/en-US/icon_kLSCSdevJyX15PrpsITCmQJ0LCE7m8T1sYXrEpy6gCM=.png",
+      "sha256": "90b48249d7af2725f5e4fae9b084c29902742c213b9bc4f5b185eb129cba8023"
+    }
+  },
+  "cn.yooss.moodiary": {
+    "source": "https://github.com/ZhuJHua/moodiary",
+    "package": "cn.yooss.moodiary",
+    "projectLicense": "AGPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/cn.yooss.moodiary/zh-CN/phoneScreenshots/3-insight.png",
+      "sha256": "0092e8729a04443af4eca836c659ee25beedfad52647c1ecfe7fbfe0b900ed4e"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/cn.yooss.moodiary/en-US/icon_2Xn3yF5heCCbqaysjSMtvUUI8uWvKynjJ5pM7WXtYpI=.png",
+      "sha256": "d979f7c85e6178209ba9acac8d232dbd4508f2e5af2b29e3279a4ced65ed6292"
+    }
+  },
+  "com.StudyDesk.app": {
+    "source": "https://github.com/Limecore-Studio/StudyDesk",
+    "package": "com.StudyDesk.app",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.StudyDesk.app/zh-CN/phoneScreenshots/4.jpg",
+      "sha256": "9be0901d2a77ceb5ddcdf4fce5cd8ecda934d9f49b795795fab07910b19c8c43"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/icons/com.StudyDesk.app.45.png",
+      "sha256": "83ef9763c5da188f81c3ae3e0dcfad0a5b5f31290ee0eb69c574c0a1f30227c2"
+    }
+  },
+  "com.a10miaomiao.bilimiao": {
+    "source": "https://github.com/10miaomiao/bilimiao2",
+    "package": "com.a10miaomiao.bilimiao",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.a10miaomiao.bilimiao/zh-CN/phoneScreenshots/1.jpg",
+      "sha256": "ee4ed68675d476e67f45ff49109a7bdaeb6f404dbca7eb7c6c59cfba75e383ad"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.a10miaomiao.bilimiao/en-US/icon_Wrs0KdHDq5eDCf2-t3v7tdnbgyt3uGVVqaF8jbQGzlM=.png",
+      "sha256": "5abb3429d1c3ab978309fdbeb77bfbb5d9db832b77b86555a9a17c8db406ce53"
+    }
+  },
+  "com.activitymanager": {
+    "source": "https://github.com/sdex/ActivityManager",
+    "package": "com.activitymanager",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.activitymanager/en-US/phoneScreenshots/5_intent_builder.png",
+      "sha256": "e7b56a468b08c088b344999a34a66b2bc3f47ab6fcd526f46ca230b789e69c70"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.activitymanager/en-US/icon_L4mZGIs6T8XSw_YBg-yj9F8GCtPT-EPg72RWrKGJESs=.png",
+      "sha256": "2f8999188b3a4fc5d2c3f60183eca3f45f060ad3d3f843e0ef6456aca189112b"
+    }
+  },
+  "com.agateau.tinywheels.android": {
+    "source": "https://github.com/agateau/pixelwheels",
+    "package": "com.agateau.tinywheels.android",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.agateau.tinywheels.android/en-US/phoneScreenshots/5-championship-finished.png",
+      "sha256": "ba7f90c38cc8aa40d2b287cdfeb493bf4c77c16235a516035ba13cf6021a08f1"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.agateau.tinywheels.android/en-US/icon_tXyk1Nmlkxw9IFl-ExHp98cG0O0IEGx6I9FA_LvVfRU=.png",
+      "sha256": "b57ca4d4d9a5931c3d20597e1311e9f7c706d0ed08106c7a23d140fcbbd57d15"
+    }
+  },
+  "com.aistra.hail": {
+    "source": "https://github.com/aistra0528/Hail",
+    "package": "com.aistra.hail",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.aistra.hail/zh-CN/phoneScreenshots/1.png",
+      "sha256": "cc8956bc30f82e52b82839f9ec13dfd7ae5fd46b7fe47dcd0b05895bfe5698af"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.aistra.hail/en-US/icon_u7CvMjol4AxutWwPnkgLTgF6bDaYPwlp576Xa283b0M=.png",
+      "sha256": "bbb0af323a25e00c6eb56c0f9e480b4e017a6c36983f0969e7be976b6f376f43"
+    }
+  },
+  "com.amaze.filemanager": {
+    "source": "https://github.com/TeamAmaze/AmazeFileManager",
+    "package": "com.amaze.filemanager",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.amaze.filemanager/en-US/phoneScreenshots/4.png",
+      "sha256": "f80bf295a83a26ae5043746a974a036aa629abf09d2f6f652eec398de9c6b938"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.amaze.filemanager/en-US/icon_i3rTEKkXiH92mYX6P1GxarVBABrjy-ROmWeb5h0XEFQ=.png",
+      "sha256": "8b7ad310a917887f769985fa3f51b16ab541001ae3cbe44e99679be61d171054"
+    }
+  },
+  "com.ammar.sharing": {
+    "source": "https://github.com/Ammar64/Sharing",
+    "package": "com.ammar.sharing",
+    "projectLicense": "AGPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.ammar.sharing/en-US/phoneScreenshots/7.png",
+      "sha256": "82c7da70c1689dbfb189e6c937aade2e876f5b717e46dcd5c2c434ea8cf18821"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.ammar.sharing/en-US/icon_hUodTFBfWxqrP3yIDVdYxUMRsgDVuKC7Q2_l-VXPqQo=.png",
+      "sha256": "854a1d4c505f5b1aab3f7c880d5758c54311b200d5b8a0bb436fe5f955cfa90a"
+    }
+  },
+  "com.android.gpstest.osmdroid": {
+    "source": "https://github.com/barbeau/gpstest",
+    "package": "com.android.gpstest.osmdroid",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.android.gpstest.osmdroid/en-US/phoneScreenshots/8.jpg",
+      "sha256": "076990ed4fc4bce5802ac2c498ecafc76cf18759df027ca5fcaa677224029653"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.android.gpstest.osmdroid/en-US/icon_rlNPugSjnQ1cQrX45KNE-QpCsmuKzCv7ux1hTQSDJ_A=.png",
+      "sha256": "ae534fba04a39d0d5c42b5f8e4a344f90a42b26b8acc2bfbbb1d614d048327f0"
+    }
+  },
+  "com.andsi.airlyrics": {
+    "source": "https://github.com/AirLyrics/AirLyrics",
+    "package": "com.andsi.airlyrics",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.andsi.airlyrics/zh-CN/phoneScreenshots/8.jpg",
+      "sha256": "c85b99690d1ab633df81865ab57aa218d58722e165de489f19a173733687f9ec"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.andsi.airlyrics/en-US/icon_TO9jUKTFpZ8ZNcqkp7weUAA31wInuivUi35MCZ2qdPs=.png",
+      "sha256": "4cef6350a4c5a59f1935caa4a7bc1e500037d70227ba2bd48b7e4c099daa74fb"
+    }
+  },
+  "com.anindra.messages": {
+    "source": "https://github.com/an1ndra/Messages",
+    "package": "com.anindra.messages",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.anindra.messages/en-US/phoneScreenshots/11-scheduled-dark.png",
+      "sha256": "3d3cf5ab9fe24c776a716a6f0ac8fb1cbd7964c0c20d7be7d55bfdab31a4168e"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.anindra.messages/en-US/icon_y2gz3gf1nsTkY8hBPEBmbRxDbEv7ukx1DgJhk1Ct7Lo=.png",
+      "sha256": "cb6833de07f59ec4e463c8413c40666d1c436c4bfbba4c750e02619350adecba"
+    }
+  },
+  "com.ashkanrafiee.librecontactsbackup": {
+    "source": "https://github.com/AshkanRafiee/Libre-Contacts-Backup",
+    "package": "com.ashkanrafiee.librecontactsbackup",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.ashkanrafiee.librecontactsbackup/en-US/phoneScreenshots/1.jpg",
+      "sha256": "adcf6e310b27a3d30c9d106d89be1aa8c8b72be9ed79726cc4aff892d3e54a27"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.ashkanrafiee.librecontactsbackup/en-US/icon_CyQT0xjA6EjBBNvas2EDfecREt4-HFPwCVb1QeS5_Ik=.png",
+      "sha256": "0b2413d318c0e848c104dbdab361037de71112de3e1c53f00956f541e4b9fc89"
+    }
+  },
+  "com.b44t.messenger": {
+    "source": "https://github.com/deltachat/deltachat-android",
+    "package": "com.b44t.messenger",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.b44t.messenger/en-US/phoneScreenshots/4.png",
+      "sha256": "3f259a92d136447cc41f28d092acb3c9265c48e0b13871fd258a791e21194b76"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.b44t.messenger/en-US/icon_ZflLc7eMvI3Iy6M0mjNBv-jvbkqH3f_rfAUvsMXPNAs=.png",
+      "sha256": "65f94b73b78cbc8dc8cba3349a3341bfe8ef6e4a87ddffeb7c052fb0c5cf340b"
+    }
+  },
+  "com.bartixxx.parked": {
+    "source": "https://github.com/Bartixxx32/Parked",
+    "package": "com.bartixxx.parked",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.bartixxx.parked/zh-CN/phoneScreenshots/5.png",
+      "sha256": "c94b1389e794a2bfff09d55226d291aa623dc54e30b62868a8064a1ac2b5ff44"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.bartixxx.parked/en-US/icon_k9SWp7t0sNuOphJfQwJnkBj_34Sz-hvk3tiq063_bGQ=.png",
+      "sha256": "93d496a7bb74b0db8ea6125f4302679018ffdf84b3fa1be4ded8aad3adff6c64"
+    }
+  },
+  "com.beatbridge": {
+    "source": "https://github.com/brandonp2412/BeatBridge",
+    "package": "com.beatbridge",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.beatbridge/en-US/phoneScreenshots/01_empty_state.png",
+      "sha256": "76754ba79c84081841ac59a094ab126c057428c1505b5211d9d9c1a9a81243fd"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.beatbridge/en-US/icon_ZMkdcuj1TMaEau6Ejnv8Z-v9HQ8eO7cJ1uAUoWNWvLo=.png",
+      "sha256": "64c91d72e8f54cc6846aee848e7bfc67ebfd1d0f1e3bb709d6e014a16356bcba"
+    }
+  },
+  "com.best.deskclock": {
+    "source": "https://github.com/BlackyHawky/Clock",
+    "package": "com.best.deskclock",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.best.deskclock/en-US/phoneScreenshots/01_Alarm.jpg",
+      "sha256": "6e5f259341cc869f5fd279ade218128c8fbc81dda7f5399a8f48de7c5e50fec7"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.best.deskclock/en-US/icon_JSi6bQGhI7bk9AbCKwtjAYdoSKHGqpQ7MY1bIstMENs=.png",
+      "sha256": "2528ba6d01a123b6e4f406c22b0b6301876848a1c6aa943b318d5b22cb4c10db"
+    }
+  },
+  "com.blacksquircle.ui": {
+    "source": "https://github.com/massivemadness/Squircle-CE",
+    "package": "com.blacksquircle.ui",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.blacksquircle.ui/en-US/phoneScreenshots/3.png",
+      "sha256": "9ef2a0562d4a7ff928dc6f40139995bac99c08b3703fb7a043ff7a495bfcae25"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.blacksquircle.ui/en-US/icon_FtV5qpmuJJ3IqYz5WwTDUqsxFK3kUeIONL3_hbDFlLg=.png",
+      "sha256": "16d579aa99ae249dc8a98cf95b04c352ab3114ade451e20e34bdff85b0c594b8"
+    }
+  },
+  "com.blockdrop.game": {
+    "source": "https://github.com/brandonp2412/BlockDrop",
+    "package": "com.blockdrop.game",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.blockdrop.game/en-US/phoneScreenshots/8_en-US.png",
+      "sha256": "b7ca86d1291f37cf83bd8c4b6280080a59f00b80a95a6ac9c94f60ccd275e587"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.blockdrop.game/en-US/icon_c9V7g_5SUzQqhF1wvArFEfMyFniyfvVEBrEBI9xIdqU=.png",
+      "sha256": "73d57b83fe5253342a845d70bc0ac511f3321678b27ef54406b10123dc4876a5"
+    }
+  },
+  "com.bobek.compass": {
+    "source": "https://github.com/Kr0oked/Compass",
+    "package": "com.bobek.compass",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.bobek.compass/zh-CN/phoneScreenshots/3.png",
+      "sha256": "93e8577620b895bebaafdd813e5d8dc25171511f0a94978ad3baae645e697b53"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.bobek.compass/en-US/icon_lEboipXeqSob_Ge48uWVJPcxX0MNO5febb4HRKHHeCY=.png",
+      "sha256": "9446e88a95dea92a1bfc67b8f2e59524f7315f430d3b97de6dbe0744a1c77826"
+    }
+  },
+  "com.bobek.metronome": {
+    "source": "https://github.com/Kr0oked/Metronome",
+    "package": "com.bobek.metronome",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.bobek.metronome/zh-CN/phoneScreenshots/1.png",
+      "sha256": "b258cecb91a6db70a3299e582f7117df62b45ee88df2b6d6c6860e0a04be3068"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.bobek.metronome/en-US/icon_QESB1NA_njOWv7b48EyoxC-rnkV1jmySf1HLj3_TAu8=.png",
+      "sha256": "404481d4d03f9e3396bfb6f8f04ca8c42fab9e45758e6c927f51cb8f7fd302ef"
+    }
+  },
+  "com.bobek.tuner": {
+    "source": "https://github.com/Kr0oked/Tuner",
+    "package": "com.bobek.tuner",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.bobek.tuner/zh-CN/phoneScreenshots/1.png",
+      "sha256": "87d8b7c47282f3eb49d1ca3b3ae915bbc8ffdfe7495868d141c0e852e9513a6b"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.bobek.tuner/en-US/icon_kdcljF6V-TugtcYz9mpGaumJ38NST1Fbk7arYMIOzvU=.png",
+      "sha256": "91d7258c5e95f93ba0b5c633f66a466ae989dfc3524f515b93b6ab60c20ecef5"
+    }
+  },
+  "com.brouken.player": {
+    "source": "https://github.com/moneytoo/Player",
+    "package": "com.brouken.player",
+    "projectLicense": "Unlicense",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.brouken.player/zh-CN/phoneScreenshots/3.png",
+      "sha256": "b8e98755d5bfaa5be49ac45961767da9e4dc3e219a75c85767be1100ba5b9a76"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.brouken.player/en-US/icon_ouHp6y6QCaKaGove62VJTkgiuuiRUIire5BfHJjE5LA=.png",
+      "sha256": "a2e1e9eb2e9009a29a1a8bdeeb65494e4822bae8915088ab7b905f1c98c4e4b0"
+    }
+  },
+  "com.capyreader.app": {
+    "source": "https://github.com/jocmp/capyreader",
+    "package": "com.capyreader.app",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.capyreader.app/en-US/phoneScreenshots/light_list.png",
+      "sha256": "ac10e4158069500fce45bc6cbf4dad9b8dcbb99fca92791bcce972db3dd8f0d8"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.capyreader.app/en-US/icon_tQ3CVaQ8UOUmrdhIo_o8srR1mcj_7d7vDDNjcYnDBgw=.png",
+      "sha256": "b50dc255a43c50e526add848a3fa3cb2b47599c8ffeddeef0c33637189c3060c"
+    }
+  },
+  "com.carriez.flutter_hbb": {
+    "source": "https://github.com/rustdesk/rustdesk",
+    "package": "com.carriez.flutter_hbb",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.carriez.flutter_hbb/en-US/phoneScreenshots/1.png",
+      "sha256": "ab903b400a4fbdbc01d3b4e03bff5286456d11614f197abbb4fd3bb3567b7270"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.carriez.flutter_hbb/en-US/icon_Bb-9xE8gZdmNFh3GBMlw1CPUs7u8Xh_PJFmkIYk-uRY=.png",
+      "sha256": "05bfbdc44f2065d98d161dc604c970d423d4b3bbbc5e1fcf2459a421893eb916"
+    }
+  },
+  "com.chiller3.basicsync": {
+    "source": "https://github.com/chenxiaolong/BasicSync",
+    "package": "com.chiller3.basicsync",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.chiller3.basicsync/en-US/phoneScreenshots/dark.png",
+      "sha256": "a326cd804ad6305854f9320fc8a28b9317544dc46cd20734cd5d8e210e4bb721"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.chiller3.basicsync/en-US/icon_GyEtqbADRySeI1-XBq2tVaJl-oyCUvyeUB66uTQy9Kg=.png",
+      "sha256": "1b212da9b00347249e235f9706adad55a265fa8c8252fc9e501ebab93432f4a8"
+    }
+  },
+  "com.chmouel.liseur": {
+    "source": "https://github.com/chmouel/liseur",
+    "package": "com.chmouel.liseur",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.chmouel.liseur/en-US/phoneScreenshots/7.png",
+      "sha256": "9528649318091e53f7250822226c522970067aabd44f21762f3d4898190e10ec"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.chmouel.liseur/en-US/icon_izAZrDDCAj7o7ZM5w3-f_Pmj9A38_aqwBi78znwFyPo=.png",
+      "sha256": "8b3019ac30c2023ee8ed9339c37f9ffcf9a3f40dfcfdaab0062efcce7c05c8fa"
+    }
+  },
+  "com.codedead.deadhash": {
+    "source": "https://github.com/CodeDead/DeadHash-android",
+    "package": "com.codedead.deadhash",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.codedead.deadhash/en-US/phoneScreenshots/1.png",
+      "sha256": "9f903de38cb18e7d8bc41a0767248321ac883cbe059f228ac93a2942fe0462ba"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.codedead.deadhash/en-US/icon_gVtEpZaHWWyst6WpJipgqf7Viik-MWNlVqH56_MM3RM=.png",
+      "sha256": "815b44a59687596cacb7a5a9262a60a9fed58a293e31636556a1f9ebf30cdd13"
+    }
+  },
+  "com.danhasting.radar": {
+    "source": "https://github.com/dh4/WeatherRadar",
+    "package": "com.danhasting.radar",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.danhasting.radar/en-US/phoneScreenshots/4.png",
+      "sha256": "46c2751863a447871d8850c121166124eededf364eff68ef8685a899b2f0b2b0"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.danhasting.radar/en-US/icon_jvaR8slOcpIe0nCecpChyxRwizVhJona_mIBjDz6Pfw=.png",
+      "sha256": "8ef691f2c94e72921ed2709e7290a1cb14708b35612689dafe62018c3cfa3dfc"
+    }
+  },
+  "com.darkempire78.opencalculator": {
+    "source": "https://github.com/clementwzk/OpenCalc",
+    "package": "com.darkempire78.opencalculator",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.darkempire78.opencalculator/en-US/phoneScreenshots/2.png",
+      "sha256": "11f4bf0192f7c23699caf0f3dfc1959edfe9dae89297c399b7ecf567aad3b68e"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.darkempire78.opencalculator/en-US/icon_dbIkMwJcZPVKJE9anaEnXM4UfhracHYNVoP3aqMP54Q=.png",
+      "sha256": "75b22433025c64f54a244f5a9da1275cce147e1ada70760d5683f76aa30fe784"
+    }
+  },
+  "com.demizo.daily_you": {
+    "source": "https://github.com/Demizo/Daily_You",
+    "package": "com.demizo.daily_you",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.demizo.daily_you/zh-CN/phoneScreenshots/3_stats.png",
+      "sha256": "3e0cbbaaa68380438568713d8d1ed85ddb09e1f22f7a6734e4995f494c7760e7"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.demizo.daily_you/en-US/icon_7pkoQ2_NckYBwppI3bJlHaIjmsx8njFxzfWGdyJcSOQ=.png",
+      "sha256": "ee9928436fcd724601c29a48ddb2651da2239acc7c9e3171cdf58677225c48e4"
+    }
+  },
+  "com.duckduckgo.mobile.android": {
+    "source": "https://github.com/duckduckgo/Android",
+    "package": "com.duckduckgo.mobile.android",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.duckduckgo.mobile.android/en-US/phoneScreenshots/1-Main.jpg",
+      "sha256": "416b23ade01220573f6528f369ca493b13df25f3f34c4c7b0a06631fbeff1238"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.duckduckgo.mobile.android/en-US/icon_QyKhnj_C0Pek3xtJAfPFTvywRXDutsVh7r-9t-doP9E=.png",
+      "sha256": "4322a19e3fc2d0f7a4df1b4901f3c54efcb04570eeb6c561eebfbdb7e7683fd1"
+    }
+  },
+  "com.emanuelef.remote_capture": {
+    "source": "https://github.com/emanuele-f/PCAPdroid",
+    "package": "com.emanuelef.remote_capture",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.emanuelef.remote_capture/en-US/phoneScreenshots/4.png",
+      "sha256": "b3f9eb2f162222bd86c9ea946026ab36105ca9bfd90585d275b9662c6aa74f0b"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.emanuelef.remote_capture/en-US/icon_TJT256J_Rd4v-6FCoLNzys-8hkM0nt5ayiphLs5CEN0=.png",
+      "sha256": "4c94f6e7a27f45de2ffba142a0b373cacfbc8643349ede5aca2a612ece4210dd"
+    }
+  },
+  "com.f0x1d.logfox": {
+    "source": "https://github.com/F0x1d/LogFox",
+    "package": "com.f0x1d.logfox",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.f0x1d.logfox/en-US/phoneScreenshots/3.png",
+      "sha256": "fbf647ceb1acc87e87ff2eec045ca83c995281e44bb806fd94d7d6e3d8bb6811"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.f0x1d.logfox/en-US/icon_F7Frls-uqh4IvRTiNB_6NP--9-7O9oU6P8FY1cMScDA=.png",
+      "sha256": "17b16b96cfaeaa1e08bd14e2341ffa34ffbef7eecef6853a3fc158d5c3127030"
+    }
+  },
+  "com.fearmikey.garage": {
+    "source": "https://github.com/fearmikey/Vectura-Garage",
+    "package": "com.fearmikey.garage",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.fearmikey.garage/en-US/phoneScreenshots/3.png",
+      "sha256": "bcc32da02b72695adb7f4aaa4d82b8f85c067975e38cb714bed16e928b030442"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.fearmikey.garage/en-US/icon_HrLVwqN1VV2CiOpdHcDYSbYai0067Fk5-4e1xeuAx1U=.png",
+      "sha256": "1eb2d5c2a375555d8288ea5d1dc0d849b61a8b4d3aec5939fb87b5c5eb80c755"
+    }
+  },
+  "com.flauschcode.broccoli": {
+    "source": "https://github.com/flauschtrud/broccoli",
+    "package": "com.flauschcode.broccoli",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.flauschcode.broccoli/zh-CN/phoneScreenshots/4_en-US.png",
+      "sha256": "bb2e96bc23c9ebe44b444a859f79c2d1b3db6ccc57d3d7c2b73cc8983fa9e641"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.flauschcode.broccoli/en-US/icon_UrBWueXzizLkaHAjEcR4Gf1vtehglZBdV9cdF6uFMnQ=.png",
+      "sha256": "52b056b9e5f38b32e468702311c47819fd6fb5e86095905d57d71d17ab853274"
+    }
+  },
+  "com.galaxyrio.gracelauncher": {
+    "source": "https://github.com/Galaxy-rio/GraceLauncher",
+    "package": "com.galaxyrio.gracelauncher",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.galaxyrio.gracelauncher/en-US/phoneScreenshots/09-icon-packs.png",
+      "sha256": "f65506be0f213001e9bf279dc54072eef726552ba595ae73de9ab8fc3a7a29ab"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.galaxyrio.gracelauncher/en-US/icon_8AgAJeGAEZg5SVLmTcPuYsxWYUyOyn7ej5RzkRy7dbg=.png",
+      "sha256": "f0080025e1801198394952e64dc3ee62cc56614c8eca7ede8f9473911cbb75b8"
+    }
+  },
+  "com.galaxyrio.sudokusolver": {
+    "source": "https://github.com/Galaxy-rio/SudokuYou",
+    "package": "com.galaxyrio.sudokusolver",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.galaxyrio.sudokusolver/zh-CN/phoneScreenshots/2.png",
+      "sha256": "448d024a3597bf079041d1ec80698c02945662b65df48e27b7ec4ed70a098727"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.galaxyrio.sudokusolver/en-US/icon_-MRhMbxR-ltdfJVxjL435BgCBR2v_czk_C50RPygKV8=.png",
+      "sha256": "f8c46131bc51fa5b5d7c95718cbe37e41802051daffdcce4fc2e7444fca0295f"
+    }
+  },
+  "com.gaurav.avnc": {
+    "source": "https://github.com/gujjwal00/avnc",
+    "package": "com.gaurav.avnc",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.gaurav.avnc/en-US/phoneScreenshots/3.jpg",
+      "sha256": "7ba37c1fb2a7e6acaeeabce13d51003bed4066b4449e73dd02baea5ed6de8c98"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.gaurav.avnc/en-US/icon_9LmTe36jzAZM_2etRyBAbVFt0w8Zkm0qveSF86AqRxk=.png",
+      "sha256": "f4b9937b7ea3cc064cff67ad4720406d516dd30f19926d2abde485f3a02a4719"
+    }
+  },
+  "com.github.andreyasadchy.xtra": {
+    "source": "https://github.com/crackededed/Xtra",
+    "package": "com.github.andreyasadchy.xtra",
+    "projectLicense": "AGPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.github.andreyasadchy.xtra/en-US/phoneScreenshots/4.png",
+      "sha256": "f4ef1623f503db9ba3eacf105378fd599da3ae940580ce8fa0e1ec1193730e14"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.github.andreyasadchy.xtra/en-US/icon_yfnxF0cNrXwFX2a93BUclISVaIQzoRmbOuxtGDAwz28=.png",
+      "sha256": "c9f9f117470dad7c055f66bddc151c948495688433a1199b3aec6d183030cf6f"
+    }
+  },
+  "com.github.ashutoshgngwr.noice": {
+    "source": "https://github.com/trynoice/android-app",
+    "package": "com.github.ashutoshgngwr.noice",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.github.ashutoshgngwr.noice/zh-CN/phoneScreenshots/4.png",
+      "sha256": "dadff0652cf38058449b31feffb9a3b266bfeed7cf1bbe034a71eb6306ab9259"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.github.ashutoshgngwr.noice/en-US/icon_chhTvuAsgmlKLFfgkMK1mUbJ7F0F2a8D6MKZK1f90Rw=.png",
+      "sha256": "721853bee02c82694a2c57e090c2b59946c9ec5d05d9af03e8c2992b57fdd11c"
+    }
+  },
+  "com.github.catfriend1.syncthingfork": {
+    "source": "https://github.com/researchxxl/syncthing-android",
+    "package": "com.github.catfriend1.syncthingfork",
+    "projectLicense": "MPL-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.github.catfriend1.syncthingfork/en-US/phoneScreenshots/5.png",
+      "sha256": "0db8bc3301de7ac09e334d542c404cbfa939d366d932526c28ef6386a6307967"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.github.catfriend1.syncthingfork/en-US/icon_egWOwTWZpQ_1CxmdrwP5wRta5EVmCCuzQWxjI5JTs0w=.png",
+      "sha256": "7a058ec13599a50ff50b199daf03f9c11b5ae44566082bb3416c63239253b34c"
+    }
+  },
+  "com.github.cvzi.screenshottile": {
+    "source": "https://github.com/cvzi/ScreenshotTile",
+    "package": "com.github.cvzi.screenshottile",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.github.cvzi.screenshottile/zh-CN/phoneScreenshots/3_zh-CN.png",
+      "sha256": "a15941e2cbe93e44e243271179633d61ea4e71faa49239fe61aa55973868ac40"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.github.cvzi.screenshottile/en-US/icon_PMosfDVGhpECXwH4y41VXmf4XiuG_JwXvjvrLv0d_hI=.png",
+      "sha256": "3cca2c7c35468691025f01f8cb8d555e67f85e2b86fc9c17be3beb2efd1dfe12"
+    }
+  },
+  "com.github.howeyc.crocgui": {
+    "source": "https://github.com/howeyc/crocgui",
+    "package": "com.github.howeyc.crocgui",
+    "projectLicense": "ISC",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.github.howeyc.crocgui/en-US/phoneScreenshots/2.png",
+      "sha256": "88a17a0fe730cb1ff511e627edc2af8f9f9c603cf688b418e3bf9e5e34cf73ae"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.github.howeyc.crocgui/en-US/icon_7BXFnAb6c2hP4URRrNvss776jSNG82wnqJ37NZ7xM7c=.png",
+      "sha256": "ec15c59c06fa73684fe14451acdbecb3befa8d2346f36c27a89dfb359ef133b7"
+    }
+  },
+  "com.github.muellerma.coffee": {
+    "source": "https://github.com/mueller-ma/Coffee",
+    "package": "com.github.muellerma.coffee",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.github.muellerma.coffee/en-US/phoneScreenshots/1.png",
+      "sha256": "eff4cb2ecdf1dfeb3b9689680f51ca72465fa76e3d4ba612b5dfdede2a859cd1"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.github.muellerma.coffee/en-US/icon_646z4JXrnIG1eXxQhKGiH4GhZU_U24W7MvZ_PDpUB3E=.png",
+      "sha256": "eb8eb3e095eb9c81b5797c5084a1a21f81a1654fd4db85bb32f67f3c3a540771"
+    }
+  },
+  "com.github.muellerma.stopwatch": {
+    "source": "https://github.com/mueller-ma/Stopwatch",
+    "package": "com.github.muellerma.stopwatch",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.github.muellerma.stopwatch/en-US/phoneScreenshots/1.png",
+      "sha256": "b16ea250751b554dd0e9ea73507ba0cb9a9352e4eca358850c3ece5f3011f3c0"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.github.muellerma.stopwatch/en-US/icon_TJPEQDbzzGPO92LtmHDC4dXMHkWRXTvkasA7OryujIU=.png",
+      "sha256": "4c93c44036f3cc63cef762ed9870c2e1d5cc1e45915d3be46ac03b3abcae8c85"
+    }
+  },
+  "com.gmail.blandilyte.silverdict": {
+    "source": "https://github.com/Crissium/SilverDict-mobile",
+    "package": "com.gmail.blandilyte.silverdict",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.gmail.blandilyte.silverdict/zh-CN/phoneScreenshots/6.png",
+      "sha256": "0508dce4925de3785aac85735c42108564fcb3b918f1c90ace15e2bc693d843a"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.gmail.blandilyte.silverdict/en-US/icon_Kq40PX4xOC0wWUaQndMm0azrKG8mFxfCnHv2We8g56s=.png",
+      "sha256": "2aae343d7e31382d305946909dd326d1aceb286f261717c29c7bf659ef20e7ab"
+    }
+  },
+  "com.google.android.stardroid": {
+    "source": "https://github.com/sky-map-team/stardroid",
+    "package": "com.google.android.stardroid",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.google.android.stardroid/zh-CN/phoneScreenshots/1_map_jupiter_1777649534898.png",
+      "sha256": "eaccb45ec451efee076abbc9ed1237a1c4f4c0fd94782905422e0969facb8d7d"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.google.android.stardroid/en-US/icon_qRyqB6kViCsSWMIhK42k_2Y0WxWCULcWkSAJu4e26_I=.png",
+      "sha256": "a91caa07a915882b1258c2212b8da4ff66345b158250b716912009bb87b6ebf2"
+    }
+  },
+  "com.health.openscale": {
+    "source": "https://github.com/oliexdev/openScale",
+    "package": "com.health.openscale",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.health.openscale/en-GB/phoneScreenshots/6_en-GB.png",
+      "sha256": "cd95165bf8d1b6c005c95f3c75e372a1f9cf0288e31da1f4b436b9892dfc9ff9"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.health.openscale/en-GB/icon_jKa2VI-ZFkimJQwdR43QzO4WB93pXXhQFac0ARrQMNE=.png",
+      "sha256": "8ca6b6548f991648a6250c1d478dd0ccee1607dde95d785015a734011ad030d1"
+    }
+  },
+  "com.iakmds.librecamera": {
+    "source": "https://github.com/iakdis/librecamera",
+    "package": "com.iakmds.librecamera",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.iakmds.librecamera/en-US/phoneScreenshots/3.png",
+      "sha256": "c15c15787c4146cb400466d52366ae3dedbd7908d658fe1e4eeef9c1de6d7067"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.iakmds.librecamera/en-US/icon_dWOXpm2GixM5-RqlqBYj_WKJSZj7yV8AvBQjN13TrIs=.png",
+      "sha256": "756397a66d868b1339f91aa5a81623fd62894998fbc95f00bc1423375dd3ac8b"
+    }
+  },
+  "com.iatfei.tsconverter": {
+    "source": "https://github.com/fei0316/OpenCC-android-app",
+    "package": "com.iatfei.tsconverter",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.iatfei.tsconverter/zh-CN/phoneScreenshots/4.png",
+      "sha256": "3b77b2e7b78e1aef431319a76b9580246fa16791f9d92ea4069eb958b20e77cb"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.iatfei.tsconverter/en-US/icon_oyX-90VZkGLoa7dLjdd5jIt84FmXBj3GdSPZeAeNoVM=.png",
+      "sha256": "a325fef745599062e86bb74b8dd7798c8b7ce05997063dc67523d978078da153"
+    }
+  },
+  "com.ismartcoding.plain": {
+    "source": "https://github.com/plainhub/plain-app",
+    "package": "com.ismartcoding.plain",
+    "projectLicense": "AGPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.ismartcoding.plain/en-US/phoneScreenshots/2.png",
+      "sha256": "9acb5776bfadda1ee8a3e2259ca94dba57179d3c76e9fb4200aafb1ca25ce848"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.ismartcoding.plain/en-US/icon_mg0Jp4Y1WFWVDsM3Hn84dZejuiMUunbKxAfx2CzjrZ4=.png",
+      "sha256": "9a0d09a786355855950ec3371e7f387597a3ba2314ba76cac407f1d82ce3ad9e"
+    }
+  },
+  "com.itsfrz.tictactoe": {
+    "source": "https://github.com/Itsfrz/TicTacToe",
+    "package": "com.itsfrz.tictactoe",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.itsfrz.tictactoe/en-US/phoneScreenshots/2.png",
+      "sha256": "53290eae9ddb377e43678d93d856b48cf479e397799fe5e308ae4cd7127fc10b"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.itsfrz.tictactoe/en-US/icon_sxEoCR-4r0pz-2PjBc8weyAVhdF3xTT_9n63OQxE63Y=.png",
+      "sha256": "b31128091fb8af4a73fb63e305cf307b201585d177c534fff67eb7390c44eb76"
+    }
+  },
+  "com.kgurgul.cpuinfo": {
+    "source": "https://github.com/kamgurgul/cpu-info",
+    "package": "com.kgurgul.cpuinfo",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.kgurgul.cpuinfo/en-US/phoneScreenshots/3.png",
+      "sha256": "3ee905ff818293fd8ffb9fd77d76daa1ffe5368faeea35d010804b8c0d468f95"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.kgurgul.cpuinfo/en-US/icon_Ua_e7Jopk5-yU1EtDy3ja_2KHixbjWyxYV3ozAcW68c=.png",
+      "sha256": "51afdeec9a29939fb253512d0f2de36bfd8a1e2c5b8d6cb1615de8cc0716ebc7"
+    }
+  },
+  "com.kunzisoft.keepass.libre": {
+    "source": "https://github.com/Kunzisoft/KeePassDX",
+    "package": "com.kunzisoft.keepass.libre",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.kunzisoft.keepass.libre/en-US/phoneScreenshots/screen3.png",
+      "sha256": "4a75a131026d266717569866e46a2e5460859a332459bb493a12757e27053d1c"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.kunzisoft.keepass.libre/en-US/icon_eLwXEQD9l2URrUS3t8esDXnsKGBaH02E-ddEYhV_i7Q=.png",
+      "sha256": "78bc171100fd976511ad44b7b7c7ac0d79ec28605a1f4d84f9d74462157f8bb4"
+    }
+  },
+  "com.kylecorry.trail_sense": {
+    "source": "https://github.com/kylecorry31/Trail-Sense",
+    "package": "com.kylecorry.trail_sense",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.kylecorry.trail_sense/en-US/phoneScreenshots/5.jpg",
+      "sha256": "3e7ef18943a1644ecd1bfc5903d8b5e34fea585e2765ea5785b364a2a41c4793"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.kylecorry.trail_sense/en-US/icon_6Kqd7Ei7LzwqEy0wE2cpFrpmvRD3_V6i1CrhmP4iyZU=.png",
+      "sha256": "e8aa9dec48bb2f3c2a132d3013672916ba66bd10f7fd5ea2d42ae198fe22c995"
+    }
+  },
+  "com.maelchiotti.localmaterialnotes": {
+    "source": "https://github.com/maelchiotti/LocalMaterialNotes",
+    "package": "com.maelchiotti.localmaterialnotes",
+    "projectLicense": "AGPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.maelchiotti.localmaterialnotes/en-US/phoneScreenshots/3_en-US.png",
+      "sha256": "e791685400214f993acc600f463888916a39741d9c4733cd3be09abcd3a7c49c"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.maelchiotti.localmaterialnotes/en-US/icon_uF0Ig8F6MHm74b1wjtl5wHOLNCioemKy9-DW6F9FDLk=.png",
+      "sha256": "b85d0883c17a3079bbe1bd708ed979c0738b3428a87a62b2f7e0d6e85f450cb9"
+    }
+  },
+  "com.maksimowiczm.foodyou": {
+    "source": "https://github.com/maksimowiczm/FoodYou",
+    "package": "com.maksimowiczm.foodyou",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.maksimowiczm.foodyou/en-US/phoneScreenshots/1.png",
+      "sha256": "2ba8791cd4173aebf35a18bc243d7769f9e9ecf187cf9b49e2ee83d931537acd"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.maksimowiczm.foodyou/en-US/icon_DATRvoNi_z-rt0c3yxBI-hrnjepKGBir88w5Up-rcOk=.png",
+      "sha256": "0c04d1be8362ff3fabb74737cb1048fa1ae78dea4a1818abf3cc39529fab70e9"
+    }
+  },
+  "com.mardous.booming": {
+    "source": "https://github.com/mardous/BoomingMusic",
+    "package": "com.mardous.booming",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.mardous.booming/en-US/phoneScreenshots/9.jpg",
+      "sha256": "2a3741e8900a7fea886c5215a6567524cfc70a45755c945ded1cc94305c15c5c"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.mardous.booming/en-US/icon_FT8onlalmK_f-Y_Cgc134QYSg5SX_EMR_5pOx6W-A-M=.png",
+      "sha256": "153f289e56a598afdff98fc281cd77e10612839497fc4311ff9a4ec7a5be03e3"
+    }
+  },
+  "com.nkls.nekovideo": {
+    "source": "https://github.com/FellipitoPV/NekoVideo",
+    "package": "com.nkls.nekovideo",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.nkls.nekovideo/en-US/phoneScreenshots/02.jpg",
+      "sha256": "1d57870c094956b53ae25d3666d46a2ad145b3bd46b09be005c82ab3c506bf0b"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.nkls.nekovideo/en-US/icon_QYA5gqKrfQQYJtGfwAx7P_B0Y4cxhKMTmJlto_RJ630=.png",
+      "sha256": "41803982a2ab7d041826d19fc00c7b3ff07463873184a31398996da3f449eb7d"
+    }
+  },
+  "com.noty.app": {
+    "source": "https://github.com/usamaiqb/noty",
+    "package": "com.noty.app",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.noty.app/en-US/phoneScreenshots/3.png",
+      "sha256": "7b18ec1b399d877a65afdf49c4bff50cc4801dac136b2ac093471a1ad521fab7"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.noty.app/en-US/icon_fdsVAlam6YkIyaU871ZP2mM39ELtdHAu74IFPdB19VM=.png",
+      "sha256": "7ddb150256a6e98908c9a53cef564fda6337f442ed74702eef82053dd075f553"
+    }
+  },
+  "com.omelan.cofi": {
+    "source": "https://github.com/rozPierog/Cofi",
+    "package": "com.omelan.cofi",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.omelan.cofi/en-US/phoneScreenshots/4_en-US.png",
+      "sha256": "dcbb48dea4d29a4a93a3d154974dc5d6467a049e075b2b954b70ab28fb496860"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.omelan.cofi/en-US/icon_NLCBaoq0y2OeOH8XR1g2kyBSSiLpotQrA6XZgql7yts=.jpg",
+      "sha256": "34b0816a8ab4cb639e387f174758369320524a22e9a2d42b03a5d982a97bcadb"
+    }
+  },
+  "com.owncloud.android": {
+    "source": "https://github.com/owncloud/android",
+    "package": "com.owncloud.android",
+    "projectLicense": "GPL-2.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.owncloud.android/en-US/phoneScreenshots/7_share.png",
+      "sha256": "6d768c2734aa23166a6449222e78d287126b2f03b2ae699afe91088a11f67f1a"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.owncloud.android/en-US/icon_6r2w-X9xPAwqyWiBHu7dpK19Cp85g7sNhg4AHXxVulM=.png",
+      "sha256": "eabdb0f97f713c0c2ac968811eeedda4ad7d0a9f3983bb0d860e001d7c55ba53"
+    }
+  },
+  "com.paperknifeplus.app": {
+    "source": "https://github.com/potatameister/PaperKnifePlus",
+    "package": "com.paperknifeplus.app",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.paperknifeplus.app/en-US/phoneScreenshots/4.jpg",
+      "sha256": "e05a9158d70b88582afef20e5ccf0b49f6fba34106a96b114cd78e5b7d1d26b5"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.paperknifeplus.app/en-US/icon_ChmuvaTNjJY39Ti2J93oKaRo6fkbumLJl3tJQeXEcDM=.png",
+      "sha256": "0a19aebda4cd8c9637f538b627dde829a468e9f91bba62c9977b4941e5c47033"
+    }
+  },
+  "com.prangesoftwaresolutions.audioanchor": {
+    "source": "https://github.com/flackbash/AudioAnchor",
+    "package": "com.prangesoftwaresolutions.audioanchor",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.prangesoftwaresolutions.audioanchor/en-US/phoneScreenshots/50ShowBookmarks.jpg",
+      "sha256": "c0401964d185f3279a9c7d0b981baa3a950acb5dae4ca0866f9568c260d987b0"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.prangesoftwaresolutions.audioanchor/en-US/icon_yTiED2NjzT0O3QuIciUzYEG4A253GGiQCH_H-bQbSXM=.png",
+      "sha256": "c938840f6363cd3d0edd0b887225336041b8036e77186890087fc7f9b41b4973"
+    }
+  },
+  "com.presley.flexify": {
+    "source": "https://github.com/brandonp2412/Flex",
+    "package": "com.presley.flexify",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.presley.flexify/zh-CN/phoneScreenshots/8_zh-CN.png",
+      "sha256": "b45fdf01c022b5c7487f563e601812a4adbd387fb363cd40cca2712b4937658e"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.presley.flexify/en-US/icon_BBeJtKPePtGO8WiLmL6LHNQKPk9RX3_wjR-NipOxmNw=.png",
+      "sha256": "041789b4a3de3ed18ef1688b98be8b1cd40a3e4f515f7ff08d1f8d8a93b198dc"
+    }
+  },
+  "com.samco.trackandgraph": {
+    "source": "https://github.com/SamAmco/track-and-graph",
+    "package": "com.samco.trackandgraph",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.samco.trackandgraph/de-DE/phoneScreenshots/8_de-DE.png",
+      "sha256": "26ec6ebeaa66d0f3214fc033b79bbf02b18d4298306ca55c2b5d87661f123168"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.samco.trackandgraph/en-GB/icon_urVUFNWADj-yqcLtIjTFfWqaTNkEzIDmtSlhsKScDVg=.png",
+      "sha256": "bab55414d5800e3fb2a9c2ed2234c57d6a9a4cd904cc80e6b52961b0a49c0d58"
+    }
+  },
+  "com.samthegliderpilot.godroid": {
+    "source": "https://github.com/samthegliderpilot/GoDroid",
+    "package": "com.samthegliderpilot.godroid",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.samthegliderpilot.godroid/en-US/phoneScreenshots/2.png",
+      "sha256": "5d8412a7ae1881eb9661c5784b3be703c18411849fda4c5131c743d335e61589"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.samthegliderpilot.godroid/en-US/icon_bSBodUJxyfoJ5AD4ks3zUpaSwXFqSzczc1ga6cqe4O0=.png",
+      "sha256": "6d2068754271c9fa09e400f892cdf3529692c1716a4b373373581ae9ca9ee0ed"
+    }
+  },
+  "com.santiagorodriguez.countaway": {
+    "source": "https://github.com/santirodriguez/CountAway",
+    "package": "com.santiagorodriguez.countaway",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.santiagorodriguez.countaway/zh-CN/phoneScreenshots/2.png",
+      "sha256": "ba085e2cd599951eb563f19bbc402335e39fc09102848391d8e01f204308bdb4"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.santiagorodriguez.countaway/en-US/icon_sxZNuSKWgqe0mxvWk71FKsTcmGZgv1GUvp2pW5ozUdw=.png",
+      "sha256": "b3164db9229682a7b49b1bd693bd452ac4dc986660bf5194be9da95b9a3351dc"
+    }
+  },
+  "com.skyd.anivu": {
+    "source": "https://github.com/SkyD666/PodAura",
+    "package": "com.skyd.anivu",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.skyd.anivu/zh-CN/phoneScreenshots/7.jpg",
+      "sha256": "9b37765a767545986963d6936edbe4b3d66070d74f5c2f7ec3659ff5672ea91a"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.skyd.anivu/en-US/icon_UvpjQOSRfJtNXoXQeJw-VJml93j2oE2D0PLoqVI4_io=.png",
+      "sha256": "52fa6340e4917c9b4d5e85d0789c3e5499a5f778f6a04d83d0f2e8a95238fe2a"
+    }
+  },
+  "com.vicolo.chrono": {
+    "source": "https://github.com/vicolo-dev/chrono",
+    "package": "com.vicolo.chrono",
+    "projectLicense": "GPL-3.0-or-later",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.vicolo.chrono/en-US/phoneScreenshots/7.png",
+      "sha256": "05de878db54e34be292f546e70646316e99f57bde2bb3464c9d187a90ec8a284"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.vicolo.chrono/en-US/icon_KJ7swoGa9nTj811HxagjyxqqinOLywmo12bmmXKQjQY=.png",
+      "sha256": "289eecc2819af674e3f35d47c5a823cb1aaa8a738bcb09a8d766e69972908d06"
+    }
+  },
+  "com.vrem.wifianalyzer": {
+    "source": "https://github.com/VREMSoftwareDevelopment/WifiAnalyzer",
+    "package": "com.vrem.wifianalyzer",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/com.vrem.wifianalyzer/en-US/phoneScreenshots/07.png",
+      "sha256": "05e6647f6498506e5041c4c2637dd523eec5a9a9d25b86cd6739ad4ffd1e2df3"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/com.vrem.wifianalyzer/en-US/icon_B-8mijiFxN76HnwJkJfVB5gvwpb4fHmg12L0qW3Y030=.png",
+      "sha256": "07ef268a3885c4defa1e7c099097d507982fc296f87c79a0d762f4a96dd8d37d"
+    }
+  },
+  "cool.jiyue.jiyue_mobile": {
+    "source": "https://github.com/limitcool/jiyue",
+    "package": "cool.jiyue.jiyue_mobile",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/cool.jiyue.jiyue_mobile/zh-CN/phoneScreenshots/3.png",
+      "sha256": "d2a6aaac564682918552b702a1068f356615c7d0cb307ecef7b08e1261b80d13"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/cool.jiyue.jiyue_mobile/en-US/icon_JO6W3FXjORlIDKaYTCw0nGGu8tYSnrahU849YHr2rBM=.png",
+      "sha256": "24ee96dc55e33919480ca6984c2c349c61aef2d6129eb6a153ce3d607af6ac13"
+    }
+  },
+  "de.markusfisch.android.binaryeye": {
+    "source": "https://github.com/markusfisch/BinaryEye",
+    "package": "de.markusfisch.android.binaryeye",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/de.markusfisch.android.binaryeye/en-US/phoneScreenshots/screencap-compose-barcode.png",
+      "sha256": "3e9dd2bb9af6ea4b82e71c98c49b7212448e2c8633860b3a578b2019fbc3deee"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/de.markusfisch.android.binaryeye/en-US/icon_JCQAH6daJAEg6038ZyKnweYEAYfbht0wrM_VejEpLxg=.png",
+      "sha256": "2424001fa75a240120eb4dfc6722a7c1e6040187db86dd30accfd57a31292f18"
+    }
+  },
+  "de.markusfisch.android.shadereditor": {
+    "source": "https://github.com/markusfisch/ShaderEditor",
+    "package": "de.markusfisch.android.shadereditor",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/de.markusfisch.android.shadereditor/en-US/phoneScreenshots/screencap-main.png",
+      "sha256": "ce31990f652c51b116d0677fb2e769871ee0ec09fdcc17fbe610bf4e0f51b58c"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/de.markusfisch.android.shadereditor/en-US/icon_GfO-FZwqaEDSV0-USEBwj554zeBcWvDRgkLjcRsHJkQ=.png",
+      "sha256": "19f3be159c2a6840d2574f944840708f9e78cde05c5af0d18242e3711b072644"
+    }
+  },
+  "de.saschahlusiak.freebloks": {
+    "source": "https://github.com/shlusiak/Freebloks-Android",
+    "package": "de.saschahlusiak.freebloks",
+    "projectLicense": "GPL-2.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/de.saschahlusiak.freebloks/en-US/phoneScreenshots/shot_90.jpg",
+      "sha256": "70a3dd8740ca6050b01f2244091f37b002f7c781c67780fe01c0726213b43efb"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/de.saschahlusiak.freebloks/en-US/icon_Fyu4CyiusRn4f55SpE0fmxvQmZVmgOwM8hrbOd7Miok=.png",
+      "sha256": "172bb80b28aeb119f87f9e52a44d1f9b1bd099956680ec0cf21adb39decc8a89"
+    }
+  },
+  "de.westnordost.streetcomplete": {
+    "source": "https://github.com/streetcomplete/StreetComplete",
+    "package": "de.westnordost.streetcomplete",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/de.westnordost.streetcomplete/cs/phoneScreenshots/8_statistics.png",
+      "sha256": "e1c1c90374736a0378b7089161046cdc3a8251afe6092eba2a676cd66ee7065c"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/de.westnordost.streetcomplete/en/icon_c5kyb3mNYbAXLMH-TgXBTgn2BigTsobs06_a41nQuWQ=.png",
+      "sha256": "7399326f798d61b0172cc1fe4e05c14e09f6062813b286ecd3afdae359d0b964"
+    }
+  },
+  "deckers.thibault.aves.libre": {
+    "source": "https://github.com/deckerst/aves",
+    "package": "deckers.thibault.aves.libre",
+    "projectLicense": "BSD-3-Clause",
+    "shot": {
+      "url": "https://f-droid.org/repo/deckers.thibault.aves.libre/zh-CN/phoneScreenshots/5.png",
+      "sha256": "bf8a371b65fddf92204b09b66b1034721dc090131639913d28a865efce9e0f17"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/deckers.thibault.aves.libre/en-US/icon_GH5gV0fwEdeDoKaG3fRGgig1tdXzVQ9W7ULgoCprtEg=.png",
+      "sha256": "187e605747f011d783a0a686ddf446822835b5d5f3550f56ed42e0a02a6bb448"
+    }
+  },
+  "dev.tn3w.shelf": {
+    "source": "https://github.com/shelf-books/android",
+    "package": "dev.tn3w.shelf",
+    "projectLicense": "MIT",
+    "shot": {
+      "url": "https://f-droid.org/repo/dev.tn3w.shelf/zh-CN/phoneScreenshots/2_listen.jpg",
+      "sha256": "123f8aebf74747ec1ae3e7927619d22413ae019fab802d60205049a0eb393a6e"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/dev.tn3w.shelf/en-US/icon_WRaHC2X4064Xu7L0LhhzohJ90agfnRJtkP9ENzVGC0g=.png",
+      "sha256": "5916870b65f8d3ae17bbb2f42e1873a2127dd1a81f9d126d90ff443735460b48"
+    }
+  },
+  "eu.darken.myperm": {
+    "source": "https://github.com/d4rken-org/permission-pilot",
+    "package": "eu.darken.myperm",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/eu.darken.myperm/zh-CN/phoneScreenshots/6_watcher.png",
+      "sha256": "902aac76f3d3d87f1b2eb28d31306e13b4bd2580a8adfeb9c1637c398d6ca141"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/eu.darken.myperm/en-US/icon_S3jHTt0ipi1sPdRX3eSc4OxbD63eQpqIKyP1B2ulfoI=.png",
+      "sha256": "4b78c74edd22a62d6c3dd457dde49ce0ec5b0fadde429a882b23f5076ba57e82"
+    }
+  },
+  "eu.darken.sdmse": {
+    "source": "https://github.com/d4rken-org/sdmaid-se",
+    "package": "eu.darken.sdmse",
+    "projectLicense": "GPL-3.0-only",
+    "shot": {
+      "url": "https://f-droid.org/repo/eu.darken.sdmse/zh-CN/phoneScreenshots/7.png",
+      "sha256": "18500509b5920a8104ac04dfc61f6fcac30aca105b7f24a36ca29167d2c945ac"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/eu.darken.sdmse/en-US/icon_LGvKddFDyozDbsnnU6nNki9bSsyuPUhYgm_vyxqYIEE=.png",
+      "sha256": "2c6bca75d143ca8cc36ec9e753a9cd922f5b4accae3d4858826fefcb1a982041"
+    }
+  },
+  "zed.rainxch.githubstore": {
+    "source": "https://github.com/komi-store/komi-store",
+    "package": "zed.rainxch.githubstore",
+    "projectLicense": "Apache-2.0",
+    "shot": {
+      "url": "https://f-droid.org/repo/zed.rainxch.githubstore/en-US/phoneScreenshots/settings.png",
+      "sha256": "9707402ca0421d9e0cadedd78e63c0d6f428ec00e829e453c91fa653890f8010"
+    },
+    "icon": {
+      "url": "https://f-droid.org/repo/zed.rainxch.githubstore/en-US/icon_PMu-W9EJSA_l4_FVLNw-RjzT6XVZK-l7gmJANbBxzlY=.png",
+      "sha256": "3ccbbe5bd109480fe5e3f1552cdc3e463cd3e975592be97b82624035b071ce56"
+    }
+  }
+}

@@ -1,4 +1,6 @@
-<resources><style name="Hub" parent="android:style/Theme.Material.NoActionBar">
-<item name="android:fontFamily">sans</item><item name="android:colorAccent">#64E5BF</item>
-<item name="android:windowBackground">#0C1421</item><item name="android:navigationBarColor">#0C1421</item>
-<item name="android:statusBarColor">#0C1421</item></style></resources>
+<resources><style name="Hub" parent="android:style/Theme.Material.Light.NoActionBar">
+<item name="android:fontFamily">sans</item><item name="android:colorAccent">#BD3127</item>
+<item name="android:windowBackground">#FAF8F3</item><item name="android:navigationBarColor">#211F1C</item>
+<item name="android:statusBarColor">#FAF8F3</item><item name="android:windowLightStatusBar">true</item>
+
+</style></resources>

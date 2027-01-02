@@ -20,7 +20,7 @@ public class HubTest {
         for(String[] app:PhoneCatalog.select("全部","","")){
             assertEquals(5,app.length);assertTrue(GitHub.repo(app[1]));assertTrue(names.add(app[1]));
         }
-        assertEquals(16,names.size());
+        assertTrue(names.size()>100);
     }
     @Test public void localSearchAndPinRespectCategory(){
         assertEquals("GitHub Hub",PhoneCatalog.select("全部","","George01230123/github-hub").get(0)[0]);
@@ -127,5 +127,68 @@ public class HubTest {
         assertEquals("dir/a%20b",PublicTree.encode("dir/a b"));
         assertThrows(IOException.class,()->PublicTree.parse("<html></html>"));
     }
+    @Test public void storeCounts(){
+        assertEquals("—",MainActivity.compact(-1));
+        assertEquals("0",MainActivity.compact(0));
+        assertEquals("1k",MainActivity.compact(1000));
+        assertEquals("8.1k",MainActivity.compact(8199));
+        assertEquals("19M",MainActivity.compact(19096708));
+    }
+    @Test public void catalogStatistics() throws Exception {
+        JSONObject rows=new JSONObject(new String(Files.readAllBytes(Paths.get("src/main/assets/store.json")),StandardCharsets.UTF_8)).getJSONObject("rows");
+        for(String[] app:PhoneCatalog.select("全部","","")){
+            JSONObject row=rows.getJSONObject(app[1]);
+            assertTrue(row.getLong("downloads")>=0);
+            assertTrue(row.getLong("stars")>=0);
+            assertTrue(Files.size(Paths.get("src/main/assets/catalog",app[4]+".shot"))>100);
+            assertTrue(app[3].matches(".*[一-龥].*"));
+            java.time.Instant.parse(row.getString("pushed"));
+        }
+    }
+    @Test public void updateVersions(){
+        assertEquals(1,PhoneCatalog.compareVersion("2.2.3-rc0","v2.3.0-rc0"));
+        assertEquals(-2,PhoneCatalog.compareVersion("2.2.3","v2.3.0-rc0"));
+        assertEquals(1,PhoneCatalog.compareVersion("1.9.9","v1.10.0"));
+        assertEquals(-1,PhoneCatalog.compareVersion("0.13.6-preview","v0.13.5"));
+        assertEquals(1,PhoneCatalog.compareVersion("0.13.6-preview","v0.13.6"));
+        assertEquals(0,PhoneCatalog.compareVersion("v1.2","1.2.0"));
+        assertEquals(-2,PhoneCatalog.compareVersion("dev","v2.0"));
+        assertEquals(-2,PhoneCatalog.compareVersion("1.2",""));
+    }
+    @Test public void authorExclusion() throws Exception {
+        List<String[]> apps=PhoneCatalog.featured("全部","","George01230123/github-hub");
+        assertTrue(apps.size()>100);
+        for(String[] a:apps)assertFalse(PhoneCatalog.byAuthor(a[1]));
+        assertTrue(PhoneCatalog.featured("全部","栖读","").isEmpty());
+        JSONArray projects=new JSONArray(new String(Files.readAllBytes(Paths.get("src/main/assets/author.json")),StandardCharsets.UTF_8));
+        assertEquals(8,projects.length());
+    }
+    @Test public void catalogInterval(){
+        long h=DailyCatalog.HOUR;
+        assertTrue(DailyCatalog.due(100*h,76*h,76*h));
+        assertFalse(DailyCatalog.due(100*h,77*h,77*h));
+        assertFalse(DailyCatalog.due(100*h,60*h,100*h-1));
+        assertTrue(DailyCatalog.due(100*h,0,0));
+    }
+    @Test public void validatesPublicFeed() throws Exception{
+        JSONObject feed=new JSONObject(new String(Files.readAllBytes(Paths.get("../catalog/seed.json")),StandardCharsets.UTF_8));
+        JSONObject top=new JSONObject().put("schema",1).put("date","2027-01-02").put("rows",feed);
+        assertEquals(115,DailyCatalog.parse(top.toString(),"2027-01-02").getJSONObject("rows").length());
+        assertThrows(IOException.class,()->DailyCatalog.parse(top.toString(),"2027-01-03"));
+        feed.put("George01230123/github-hub",feed.get("localsend/localsend"));
+        assertThrows(IOException.class,()->DailyCatalog.parse(top.toString(),""));
+        top.put("rows",new JSONObject());
+        assertThrows(IOException.class,()->DailyCatalog.parse(top.toString(),""));
+    }
+    @Test public void personalizedOrder(){
+        String[] reading={"Reader","r/reader","阅读"},player={"Player","p/player","影音"};
+        Map<String,Integer> signal=Collections.singletonMap("阅读",2);
+        int target=DailyCatalog.relevance(reading,signal,Collections.emptySet(),null,400);
+        assertTrue(target>DailyCatalog.relevance(player,signal,Collections.emptySet(),null,400));
+        assertEquals(-1,DailyCatalog.relevance(reading,signal,Collections.singleton("r/reader"),null,400));
+    }
+    @Test public void categories(){
+        for(String g:PhoneCatalog.GROUPS)if(!g.equals("本作者项目"))assertFalse(PhoneCatalog.select(g,"","").isEmpty());
+        assertTrue(PhoneCatalog.select("音频","","").size()>3);
+    }
 }
-

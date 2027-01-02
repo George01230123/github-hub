@@ -10,7 +10,7 @@ import java.io.*;
 import org.json.*;
 
 public final class HubJobs extends JobService {
-    static final int WATCH=1;
+    static final int WATCH=1,CATALOG=2;
     static final ExecutorService workers=Executors.newFixedThreadPool(3);
     static final Map<Integer,Future<?>> running=new ConcurrentHashMap<>();
     static final Set<Integer> busy=ConcurrentHashMap.newKeySet();
@@ -20,9 +20,10 @@ public final class HubJobs extends JobService {
     static void schedule(Context c,int id){
         SharedPreferences p=prefs(c);
         JobInfo.Builder b=new JobInfo.Builder(id,new ComponentName(c,HubJobs.class))
-            .setPersisted(true).setRequiredNetworkType(id!=WATCH && p.getBoolean("wifi"+id,true)
+            .setPersisted(true).setRequiredNetworkType(id!=WATCH && id!=CATALOG && p.getBoolean("wifi"+id,true)
                 ?JobInfo.NETWORK_TYPE_UNMETERED:JobInfo.NETWORK_TYPE_ANY);
-        if(id==WATCH) b.setPeriodic(6*3600000L);
+        if(id==CATALOG)b.setPeriodic(24*3600000L);
+        else if(id==WATCH) b.setPeriodic(6*3600000L);
         else b.setBackoffCriteria(30000,JobInfo.BACKOFF_POLICY_EXPONENTIAL);
         if(scheduler(c).schedule(b.build())!=JobScheduler.RESULT_SUCCESS) throw new IllegalStateException("系统未接受后台任务");
     }
@@ -52,7 +53,10 @@ public final class HubJobs extends JobService {
             try{latest=GitHub.latestTag(repo);}catch(Exception unavailable){failed++;continue;}
             if(!p.contains(key)) continue;
             String old=p.getString(key,"");
-            if(old.isEmpty()) p.edit().putString(key,latest).apply();
+            if(latest.equals(p.getString("ignore:"+repo,""))){
+                    p.edit().remove("new:"+repo).apply();checked++;continue;
+                }
+                if(old.isEmpty()) p.edit().putString(key,latest).apply();
             else if(!old.equals(latest)){
                 if(!latest.equals(p.getString("new:"+repo,""))) notify(c,WATCH,"发现新正式版",repo+" · "+latest);
                 p.edit().putString("new:"+repo,latest).apply();
@@ -75,7 +79,8 @@ public final class HubJobs extends JobService {
             boolean retry=false;
             SharedPreferences p=prefs(this);
             try {
-                if(id==WATCH) p.edit().putString("watchResult",check(this)).apply();
+                if(id==CATALOG)DailyCatalog.sync(this,true);
+                else if(id==WATCH) p.edit().putString("watchResult",check(this)).apply();
                 else {
                     JSONObject a=new JSONObject(p.getString("job"+id,""));
                     String name=a.getString("name"),url=a.getString("url");
@@ -89,7 +94,8 @@ public final class HubJobs extends JobService {
                     notify(this,id,"下载完成，等待审阅",name);
                 }
             } catch(Exception e){
-                if(id==WATCH) p.edit().putString("watchResult","检查失败 · "+e.getMessage()).apply();
+                if(id==CATALOG)retry=e instanceof IOException;
+                else if(id==WATCH) p.edit().putString("watchResult","检查失败 · "+e.getMessage()).apply();
                 else if(running.containsKey(id)){
                     int tries=p.getInt("tries"+id,0)+1;
                     retry=e instanceof IOException && !(e instanceof Transfer.Invalid) && tries<4;

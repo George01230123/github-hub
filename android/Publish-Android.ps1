@@ -8,7 +8,7 @@ Push-Location $PSScriptRoot
 try {
     $options=@('assembleRelease')
     if($Offline){ $options+='--offline' }
-    $name='GitHubHub-0.13.5-universal.apk'
+    $name='GitHubHub-0.13.6-universal.apk'
     if($UpgradeFixture){
         $options+=@('-PhubCode=1199','-PhubVersion=0.12.0-rc')
         $name='upgrade-fixture.apk'
